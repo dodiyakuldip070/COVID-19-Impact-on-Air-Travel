@@ -1,0 +1,5936 @@
+location,date,new_cases,new_cases_smoothed
+United States,2019-12-01,1038,1038
+United States,2019-12-02,659,848
+United States,2019-12-03,1680,1125
+United States,2019-12-04,867,1061
+United States,2019-12-05,854,1019
+United States,2019-12-06,993,1015
+United States,2019-12-07,900,998
+United States,2019-12-08,307,894
+United States,2019-12-09,1096,956
+United States,2019-12-10,204,745
+United States,2019-12-11,1147,785
+United States,2019-12-12,1953,942
+United States,2019-12-13,1425,1004
+United States,2019-12-14,868,1000
+United States,2019-12-15,1170,1123
+United States,2019-12-16,1585,1193
+United States,2019-12-17,1206,1336
+United States,2019-12-18,773,1282
+United States,2019-12-19,1472,1214
+United States,2019-12-20,1866,1277
+United States,2019-12-21,763,1262
+United States,2019-12-22,1885,1364
+United States,2019-12-23,998,1280
+United States,2019-12-24,921,1239
+United States,2019-12-25,1264,1309
+United States,2019-12-26,863,1222
+United States,2019-12-27,749,1063
+United States,2019-12-28,1555,1176
+United States,2019-12-29,1284,1090
+United States,2019-12-30,1045,1097
+United States,2019-12-31,734,1070
+United States,2020-01-01,1301,1075
+United States,2020-01-02,910,1082
+United States,2020-01-03,1161,1141
+United States,2020-01-04,979,1059
+United States,2020-01-05,345,925
+United States,2020-01-06,674,872
+United States,2020-01-07,768,876
+United States,2020-01-08,1570,915
+United States,2020-01-09,722,888
+United States,2020-01-10,930,855
+United States,2020-01-11,1021,861
+United States,2020-01-12,1191,982
+United States,2020-01-13,952,1022
+United States,2020-01-14,1624,1144
+United States,2020-01-15,1092,1076
+United States,2020-01-16,1119,1132
+United States,2020-01-17,1222,1174
+United States,2020-01-18,1159,1194
+United States,2020-01-19,785,1136
+United States,2020-01-20,1564,1223
+United States,2020-01-21,1165,1158
+United States,2020-01-22,1527,1220
+United States,2020-01-23,1030,1207
+United States,2020-01-24,407,1091
+United States,2020-01-25,1816,1184
+United States,2020-01-26,1949,1351
+United States,2020-01-27,568,1208
+United States,2020-01-28,1187,1212
+United States,2020-01-29,1382,1191
+United States,2020-01-30,1263,1224
+United States,2020-01-31,1020,1312
+United States,2020-02-01,668,1148
+United States,2020-02-02,936,1003
+United States,2020-02-03,1100,1079
+United States,2020-02-04,1443,1116
+United States,2020-02-05,870,1042
+United States,2020-02-06,1258,1042
+United States,2020-02-07,547,974
+United States,2020-02-08,1041,1027
+United States,2020-02-09,1465,1103
+United States,2020-02-10,1321,1135
+United States,2020-02-11,702,1029
+United States,2020-02-12,977,1044
+United States,2020-02-13,1451,1072
+United States,2020-02-14,976,1133
+United States,2020-02-15,970,1123
+United States,2020-02-16,808,1029
+United States,2020-02-17,838,960
+United States,2020-02-18,945,995
+United States,2020-02-19,1410,1056
+United States,2020-02-20,1141,1012
+United States,2020-02-21,781,984
+United States,2020-02-22,1478,1057
+United States,2020-02-23,1103,1099
+United States,2020-02-24,1460,1188
+United States,2020-02-25,1005,1196
+United States,2020-02-26,1218,1169
+United States,2020-02-27,1187,1176
+United States,2020-02-28,1091,1220
+United States,2020-02-29,1204,1181
+United States,2020-03-01,1177,1191
+United States,2020-03-02,906,1112
+United States,2020-03-03,1320,1157
+United States,2020-03-04,1042,1132
+United States,2020-03-05,1102,1120
+United States,2020-03-06,948,1099
+United States,2020-03-07,1212,1101
+United States,2020-03-08,1535,1152
+United States,2020-03-09,1762,1274
+United States,2020-03-10,1290,1270
+United States,2020-03-11,553,1200
+United States,2020-03-12,1176,1210
+United States,2020-03-13,946,1210
+United States,2020-03-14,1539,1257
+United States,2020-03-15,967,1176
+United States,2020-03-16,1065,1076
+United States,2020-03-17,405,950
+United States,2020-03-18,902,1000
+United States,2020-03-19,306,875
+United States,2020-03-20,1425,944
+United States,2020-03-21,796,838
+United States,2020-03-22,865,823
+United States,2020-03-23,1464,880
+United States,2020-03-24,672,918
+United States,2020-03-25,1279,972
+United States,2020-03-26,631,1018
+United States,2020-03-27,1190,985
+United States,2020-03-28,791,984
+United States,2020-03-29,969,999
+United States,2020-03-30,1067,942
+United States,2020-03-31,1171,1014
+United States,2020-04-01,813,947
+United States,2020-04-02,1193,1027
+United States,2020-04-03,732,962
+United States,2020-04-04,1022,995
+United States,2020-04-05,1208,1029
+United States,2020-04-06,585,960
+United States,2020-04-07,1073,946
+United States,2020-04-08,1348,1023
+United States,2020-04-09,630,942
+United States,2020-04-10,564,918
+United States,2020-04-11,1385,970
+United States,2020-04-12,1188,967
+United States,2020-04-13,1895,1154
+United States,2020-04-14,1391,1200
+United States,2020-04-15,1361,1202
+United States,2020-04-16,1149,1276
+United States,2020-04-17,857,1318
+United States,2020-04-18,982,1260
+United States,2020-04-19,1367,1286
+United States,2020-04-20,683,1112
+United States,2020-04-21,797,1028
+United States,2020-04-22,481,902
+United States,2020-04-23,1197,909
+United States,2020-04-24,1068,939
+United States,2020-04-25,499,870
+United States,2020-04-26,1103,832
+United States,2020-04-27,1666,973
+United States,2020-04-28,887,985
+United States,2020-04-29,1336,1108
+United States,2020-04-30,429,998
+United States,2020-05-01,1491,1058
+United States,2020-05-02,915,1118
+United States,2020-05-03,1228,1136
+United States,2020-05-04,1537,1117
+United States,2020-05-05,976,1130
+United States,2020-05-06,1425,1143
+United States,2020-05-07,1133,1243
+United States,2020-05-08,1421,1233
+United States,2020-05-09,637,1193
+United States,2020-05-10,1190,1188
+United States,2020-05-11,1092,1124
+United States,2020-05-12,477,1053
+United States,2020-05-13,1482,1061
+United States,2020-05-14,1335,1090
+United States,2020-05-15,1693,1129
+United States,2020-05-16,679,1135
+United States,2020-05-17,749,1072
+United States,2020-05-18,1392,1115
+United States,2020-05-19,556,1126
+United States,2020-05-20,1354,1108
+United States,2020-05-21,794,1031
+United States,2020-05-22,684,886
+United States,2020-05-23,1458,998
+United States,2020-05-24,892,1018
+United States,2020-05-25,455,884
+United States,2020-05-26,1281,988
+United States,2020-05-27,1139,957
+United States,2020-05-28,1243,1021
+United States,2020-05-29,1797,1180
+United States,2020-05-30,1002,1115
+United States,2020-05-31,917,1119
+United States,2020-06-01,1157,1219
+United States,2020-06-02,1420,1239
+United States,2020-06-03,784,1188
+United States,2020-06-04,910,1141
+United States,2020-06-05,1210,1057
+United States,2020-06-06,1066,1066
+United States,2020-06-07,612,1022
+United States,2020-06-08,1258,1037
+United States,2020-06-09,780,945
+United States,2020-06-10,993,975
+United States,2020-06-11,551,924
+United States,2020-06-12,735,856
+United States,2020-06-13,683,801
+United States,2020-06-14,1060,865
+United States,2020-06-15,1216,859
+United States,2020-06-16,582,831
+United States,2020-06-17,918,820
+United States,2020-06-18,1222,916
+United States,2020-06-19,1123,972
+United States,2020-06-20,182,900
+United States,2020-06-21,1396,948
+United States,2020-06-22,1043,923
+United States,2020-06-23,485,909
+United States,2020-06-24,908,908
+United States,2020-06-25,910,863
+United States,2020-06-26,563,783
+United States,2020-06-27,1330,947
+United States,2020-06-28,1409,949
+United States,2020-06-29,1417,1003
+United States,2020-06-30,839,1053
+United States,2020-07-01,953,1060
+United States,2020-07-02,558,1009
+United States,2020-07-03,640,1020
+United States,2020-07-04,484,900
+United States,2020-07-05,728,802
+United States,2020-07-06,1037,748
+United States,2020-07-07,855,750
+United States,2020-07-08,900,743
+United States,2020-07-09,1421,866
+United States,2020-07-10,1403,975
+United States,2020-07-11,1301,1092
+United States,2020-07-12,987,1129
+United States,2020-07-13,1392,1179
+United States,2020-07-14,880,1183
+United States,2020-07-15,864,1178
+United States,2020-07-16,524,1050
+United States,2020-07-17,267,887
+United States,2020-07-18,1020,847
+United States,2020-07-19,1168,873
+United States,2020-07-20,927,807
+United States,2020-07-21,1489,894
+United States,2020-07-22,548,849
+United States,2020-07-23,1047,923
+United States,2020-07-24,1501,1100
+United States,2020-07-25,1348,1146
+United States,2020-07-26,1248,1158
+United States,2020-07-27,310,1070
+United States,2020-07-28,731,961
+United States,2020-07-29,1488,1096
+United States,2020-07-30,899,1075
+United States,2020-07-31,985,1001
+United States,2020-08-01,919,940
+United States,2020-08-02,981,901
+United States,2020-08-03,1541,1077
+United States,2020-08-04,923,1105
+United States,2020-08-05,1604,1121
+United States,2020-08-06,850,1114
+United States,2020-08-07,1345,1166
+United States,2020-08-08,1388,1233
+United States,2020-08-09,676,1189
+United States,2020-08-10,986,1110
+United States,2020-08-11,984,1119
+United States,2020-08-12,892,1017
+United States,2020-08-13,394,952
+United States,2020-08-14,344,809
+United States,2020-08-15,1149,775
+United States,2020-08-16,529,754
+United States,2020-08-17,718,715
+United States,2020-08-18,585,658
+United States,2020-08-19,931,664
+United States,2020-08-20,1452,815
+United States,2020-08-21,846,887
+United States,2020-08-22,1111,881
+United States,2020-08-23,414,865
+United States,2020-08-24,826,880
+United States,2020-08-25,1079,951
+United States,2020-08-26,371,871
+United States,2020-08-27,1110,822
+United States,2020-08-28,975,840
+United States,2020-08-29,847,803
+United States,2020-08-30,1645,979
+United States,2020-08-31,1291,1045
+United States,2020-09-01,1542,1111
+United States,2020-09-02,984,1199
+United States,2020-09-03,1328,1230
+United States,2020-09-04,1014,1235
+United States,2020-09-05,1017,1260
+United States,2020-09-06,1341,1216
+United States,2020-09-07,1155,1197
+United States,2020-09-08,927,1109
+United States,2020-09-09,344,1018
+United States,2020-09-10,1779,1082
+United States,2020-09-11,539,1014
+United States,2020-09-12,817,986
+United States,2020-09-13,1045,943
+United States,2020-09-14,836,898
+United States,2020-09-15,769,875
+United States,2020-09-16,905,955
+United States,2020-09-17,837,821
+United States,2020-09-18,1195,914
+United States,2020-09-19,324,844
+United States,2020-09-20,571,776
+United States,2020-09-21,918,788
+United States,2020-09-22,814,794
+United States,2020-09-23,849,786
+United States,2020-09-24,1121,827
+United States,2020-09-25,1218,830
+United States,2020-09-26,1278,967
+United States,2020-09-27,430,946
+United States,2020-09-28,1340,1007
+United States,2020-09-29,1157,1056
+United States,2020-09-30,1069,1087
+United States,2020-10-01,1331,1117
+United States,2020-10-02,695,1042
+United States,2020-10-03,996,1002
+United States,2020-10-04,1099,1098
+United States,2020-10-05,1162,1072
+United States,2020-10-06,913,1037
+United States,2020-10-07,1184,1054
+United States,2020-10-08,671,960
+United States,2020-10-09,1061,1012
+United States,2020-10-10,1597,1098
+United States,2020-10-11,1801,1198
+United States,2020-10-12,1057,1183
+United States,2020-10-13,1148,1217
+United States,2020-10-14,1592,1275
+United States,2020-10-15,615,1267
+United States,2020-10-16,422,1176
+United States,2020-10-17,973,1086
+United States,2020-10-18,963,967
+United States,2020-10-19,885,942
+United States,2020-10-20,1389,977
+United States,2020-10-21,1366,944
+United States,2020-10-22,1424,1060
+United States,2020-10-23,1180,1168
+United States,2020-10-24,1302,1215
+United States,2020-10-25,762,1186
+United States,2020-10-26,1507,1275
+United States,2020-10-27,868,1201
+United States,2020-10-28,1365,1201
+United States,2020-10-29,905,1127
+United States,2020-10-30,806,1073
+United States,2020-10-31,824,1005
+United States,2020-11-01,402,953
+United States,2020-11-02,1198,909
+United States,2020-11-03,710,887
+United States,2020-11-04,1013,836
+United States,2020-11-05,813,823
+United States,2020-11-06,242,743
+United States,2020-11-07,895,753
+United States,2020-11-08,286,736
+United States,2020-11-09,1332,755
+United States,2020-11-10,479,722
+United States,2020-11-11,1010,722
+United States,2020-11-12,974,745
+United States,2020-11-13,1152,875
+United States,2020-11-14,1296,932
+United States,2020-11-15,1516,1108
+United States,2020-11-16,914,1048
+United States,2020-11-17,1105,1138
+United States,2020-11-18,853,1115
+United States,2020-11-19,575,1058
+United States,2020-11-20,836,1013
+United States,2020-11-21,703,928
+United States,2020-11-22,560,792
+United States,2020-11-23,955,798
+United States,2020-11-24,1405,841
+United States,2020-11-25,931,852
+United States,2020-11-26,702,870
+United States,2020-11-27,1084,905
+United States,2020-11-28,1005,948
+United States,2020-11-29,276,908
+United States,2020-11-30,912,902
+United States,2020-12-01,743,807
+United States,2020-12-02,196,702
+United States,2020-12-03,964,740
+United States,2020-12-04,560,665
+United States,2020-12-05,1289,705
+United States,2020-12-06,192,693
+United States,2020-12-07,449,627
+United States,2020-12-08,1161,687
+United States,2020-12-09,1296,844
+United States,2020-12-10,1214,880
+United States,2020-12-11,861,923
+United States,2020-12-12,1230,914
+United States,2020-12-13,841,1007
+United States,2020-12-14,1451,1150
+United States,2020-12-15,748,1091
+United States,2020-12-16,1462,1115
+United States,2020-12-17,482,1010
+United States,2020-12-18,949,1023
+United States,2020-12-19,742,953
+United States,2020-12-20,782,945
+United States,2020-12-21,1219,912
+United States,2020-12-22,919,936
+United States,2020-12-23,1554,949
+United States,2020-12-24,1021,1026
+United States,2020-12-25,799,1005
+United States,2020-12-26,746,1005
+United States,2020-12-27,526,969
+United States,2020-12-28,1336,985
+United States,2020-12-29,177,879
+United States,2020-12-30,463,724
+United States,2020-12-31,1210,751
+United States,2021-01-01,853,758
+United States,2021-01-02,780,763
+United States,2021-01-03,1210,861
+United States,2021-01-04,1440,876
+United States,2021-01-05,759,959
+United States,2021-01-06,1161,1059
+United States,2021-01-07,267,924
+United States,2021-01-08,946,937
+United States,2021-01-09,1217,1000
+United States,2021-01-10,958,964
+United States,2021-01-11,335,806
+United States,2021-01-12,1358,891
+United States,2021-01-13,394,782
+United States,2021-01-14,1369,939
+United States,2021-01-15,1224,979
+United States,2021-01-16,1589,1032
+United States,2021-01-17,1078,1049
+United States,2021-01-18,1007,1145
+United States,2021-01-19,875,1076
+United States,2021-01-20,1334,1210
+United States,2021-01-21,1375,1211
+United States,2021-01-22,654,1130
+United States,2021-01-23,1534,1122
+United States,2021-01-24,566,1049
+United States,2021-01-25,577,987
+United States,2021-01-26,1078,1016
+United States,2021-01-27,738,931
+United States,2021-01-28,745,841
+United States,2021-01-29,783,860
+United States,2021-01-30,819,758
+United States,2021-01-31,681,774
+United States,2021-02-01,1080,846
+United States,2021-02-02,798,806
+United States,2021-02-03,579,783
+United States,2021-02-04,1504,892
+United States,2021-02-05,82,791
+United States,2021-02-06,1146,838
+United States,2021-02-07,864,864
+United States,2021-02-08,774,821
+United States,2021-02-09,732,811
+United States,2021-02-10,380,783
+United States,2021-02-11,380,622
+United States,2021-02-12,854,732
+United States,2021-02-13,816,685
+United States,2021-02-14,1356,756
+United States,2021-02-15,541,722
+United States,2021-02-16,675,714
+United States,2021-02-17,963,797
+United States,2021-02-18,1035,891
+United States,2021-02-19,437,831
+United States,2021-02-20,533,791
+United States,2021-02-21,818,714
+United States,2021-02-22,1443,843
+United States,2021-02-23,666,842
+United States,2021-02-24,375,758
+United States,2021-02-25,384,665
+United States,2021-02-26,1281,785
+United States,2021-02-27,1089,865
+United States,2021-02-28,1117,907
+United States,2021-03-01,1312,889
+United States,2021-03-02,910,924
+United States,2021-03-03,1295,1055
+United States,2021-03-04,545,1078
+United States,2021-03-05,1412,1097
+United States,2021-03-06,796,1055
+United States,2021-03-07,1145,1059
+United States,2021-03-08,818,988
+United States,2021-03-09,847,979
+United States,2021-03-10,294,836
+United States,2021-03-11,436,821
+United States,2021-03-12,1134,781
+United States,2021-03-13,649,760
+United States,2021-03-14,1369,792
+United States,2021-03-15,766,785
+United States,2021-03-16,1113,823
+United States,2021-03-17,760,889
+United States,2021-03-18,1207,999
+United States,2021-03-19,1026,984
+United States,2021-03-20,593,976
+United States,2021-03-21,413,839
+United States,2021-03-22,578,812
+United States,2021-03-23,736,759
+United States,2021-03-24,938,784
+United States,2021-03-25,714,714
+United States,2021-03-26,1539,787
+United States,2021-03-27,1171,869
+United States,2021-03-28,1250,989
+United States,2021-03-29,1297,1092
+United States,2021-03-30,1061,1138
+United States,2021-03-31,786,1116
+United States,2021-04-01,420,1074
+United States,2021-04-02,878,980
+United States,2021-04-03,857,935
+United States,2021-04-04,1083,911
+United States,2021-04-05,1658,963
+United States,2021-04-06,310,856
+United States,2021-04-07,730,848
+United States,2021-04-08,1140,950
+United States,2021-04-09,1556,1047
+United States,2021-04-10,1078,1079
+United States,2021-04-11,599,1010
+United States,2021-04-12,931,906
+United States,2021-04-13,1388,1060
+United States,2021-04-14,1188,1125
+United States,2021-04-15,863,1086
+United States,2021-04-16,1072,1017
+United States,2021-04-17,980,1003
+United States,2021-04-18,1206,1089
+United States,2021-04-19,780,1068
+United States,2021-04-20,911,1000
+United States,2021-04-21,839,950
+United States,2021-04-22,869,951
+United States,2021-04-23,1344,989
+United States,2021-04-24,734,954
+United States,2021-04-25,730,886
+United States,2021-04-26,954,911
+United States,2021-04-27,1050,931
+United States,2021-04-28,1074,965
+United States,2021-04-29,1017,986
+United States,2021-04-30,866,917
+United States,2021-05-01,165,836
+United States,2021-05-02,1184,901
+United States,2021-05-03,708,866
+United States,2021-05-04,1290,900
+United States,2021-05-05,848,868
+United States,2021-05-06,490,793
+United States,2021-05-07,563,749
+United States,2021-05-08,1070,879
+United States,2021-05-09,1332,900
+United States,2021-05-10,1041,947
+United States,2021-05-11,1121,923
+United States,2021-05-12,927,934
+United States,2021-05-13,469,931
+United States,2021-05-14,561,931
+United States,2021-05-15,691,877
+United States,2021-05-16,813,803
+United States,2021-05-17,895,782
+United States,2021-05-18,808,737
+United States,2021-05-19,996,747
+United States,2021-05-20,1149,844
+United States,2021-05-21,697,864
+United States,2021-05-22,874,890
+United States,2021-05-23,272,813
+United States,2021-05-24,965,823
+United States,2021-05-25,1322,896
+United States,2021-05-26,1122,914
+United States,2021-05-27,1127,911
+United States,2021-05-28,1259,991
+United States,2021-05-29,367,919
+United States,2021-05-30,936,1014
+United States,2021-05-31,580,959
+United States,2021-06-01,1051,920
+United States,2021-06-02,1314,947
+United States,2021-06-03,1704,1030
+United States,2021-06-04,940,984
+United States,2021-06-05,440,995
+United States,2021-06-06,452,925
+United States,2021-06-07,401,900
+United States,2021-06-08,929,882
+United States,2021-06-09,664,790
+United States,2021-06-10,536,623
+United States,2021-06-11,927,621
+United States,2021-06-12,438,621
+United States,2021-06-13,1217,730
+United States,2021-06-14,1207,845
+United States,2021-06-15,719,815
+United States,2021-06-16,993,862
+United States,2021-06-17,527,861
+United States,2021-06-18,94,742
+United States,2021-06-19,661,774
+United States,2021-06-20,684,697
+United States,2021-06-21,508,598
+United States,2021-06-22,1027,642
+United States,2021-06-23,556,579
+United States,2021-06-24,1152,668
+United States,2021-06-25,641,747
+United States,2021-06-26,524,727
+United States,2021-06-27,1270,811
+United States,2021-06-28,580,821
+United States,2021-06-29,898,803
+United States,2021-06-30,458,789
+United States,2021-07-01,1378,821
+United States,2021-07-02,619,818
+United States,2021-07-03,639,834
+United States,2021-07-04,633,743
+United States,2021-07-05,1087,816
+United States,2021-07-06,1233,863
+United States,2021-07-07,542,875
+United States,2021-07-08,1142,842
+United States,2021-07-09,836,873
+United States,2021-07-10,1019,927
+United States,2021-07-11,359,888
+United States,2021-07-12,1347,925
+United States,2021-07-13,545,827
+United States,2021-07-14,1065,901
+United States,2021-07-15,1069,891
+United States,2021-07-16,1217,945
+United States,2021-07-17,445,863
+United States,2021-07-18,1312,1000
+United States,2021-07-19,759,916
+United States,2021-07-20,174,863
+United States,2021-07-21,814,827
+United States,2021-07-22,307,718
+United States,2021-07-23,815,660
+United States,2021-07-24,291,638
+United States,2021-07-25,829,569
+United States,2021-07-26,640,552
+United States,2021-07-27,916,658
+United States,2021-07-28,383,597
+United States,2021-07-29,822,670
+United States,2021-07-30,1271,736
+United States,2021-07-31,904,823
+United States,2021-08-01,454,770
+United States,2021-08-02,540,755
+United States,2021-08-03,1102,782
+United States,2021-08-04,262,765
+United States,2021-08-05,1439,853
+United States,2021-08-06,739,777
+United States,2021-08-07,1231,823
+United States,2021-08-08,46,765
+United States,2021-08-09,635,779
+United States,2021-08-10,766,731
+United States,2021-08-11,583,777
+United States,2021-08-12,226,603
+United States,2021-08-13,754,605
+United States,2021-08-14,490,500
+United States,2021-08-15,719,596
+United States,2021-08-16,860,628
+United States,2021-08-17,790,631
+United States,2021-08-18,234,581
+United States,2021-08-19,1218,723
+United States,2021-08-20,1097,772
+United States,2021-08-21,666,797
+United States,2021-08-22,1009,839
+United States,2021-08-23,810,832
+United States,2021-08-24,413,778
+United States,2021-08-25,1234,921
+United States,2021-08-26,847,868
+United States,2021-08-27,764,820
+United States,2021-08-28,825,843
+United States,2021-08-29,631,789
+United States,2021-08-30,781,785
+United States,2021-08-31,213,756
+United States,2021-09-01,963,717
+United States,2021-09-02,480,665
+United States,2021-09-03,437,618
+United States,2021-09-04,577,583
+United States,2021-09-05,14,495
+United States,2021-09-06,451,447
+United States,2021-09-07,590,501
+United States,2021-09-08,206,393
+United States,2021-09-09,515,398
+United States,2021-09-10,1048,485
+United States,2021-09-11,229,436
+United States,2021-09-12,1320,622
+United States,2021-09-13,983,698
+United States,2021-09-14,822,731
+United States,2021-09-15,710,803
+United States,2021-09-16,665,825
+United States,2021-09-17,735,780
+United States,2021-09-18,565,828
+United States,2021-09-19,275,679
+United States,2021-09-20,837,658
+United States,2021-09-21,856,663
+United States,2021-09-22,867,685
+United States,2021-09-23,1071,743
+United States,2021-09-24,1027,785
+United States,2021-09-25,324,751
+United States,2021-09-26,236,745
+United States,2021-09-27,909,755
+United States,2021-09-28,164,656
+United States,2021-09-29,1036,681
+United States,2021-09-30,600,613
+United States,2021-10-01,641,558
+United States,2021-10-02,904,641
+United States,2021-10-03,1038,756
+United States,2021-10-04,874,751
+United States,2021-10-05,580,810
+United States,2021-10-06,844,783
+United States,2021-10-07,704,797
+United States,2021-10-08,1105,864
+United States,2021-10-09,895,862
+United States,2021-10-10,817,831
+United States,2021-10-11,603,792
+United States,2021-10-12,852,831
+United States,2021-10-13,1096,867
+United States,2021-10-14,872,891
+United States,2021-10-15,1547,954
+United States,2021-10-16,158,849
+United States,2021-10-17,466,799
+United States,2021-10-18,1166,879
+United States,2021-10-19,783,869
+United States,2021-10-20,473,780
+United States,2021-10-21,1166,822
+United States,2021-10-22,770,711
+United States,2021-10-23,369,741
+United States,2021-10-24,858,797
+United States,2021-10-25,1390,829
+United States,2021-10-26,630,808
+United States,2021-10-27,455,805
+United States,2021-10-28,1362,833
+United States,2021-10-29,972,862
+United States,2021-10-30,330,856
+United States,2021-10-31,534,810
+United States,2021-11-01,1001,754
+United States,2021-11-02,600,750
+United States,2021-11-03,1123,846
+United States,2021-11-04,398,708
+United States,2021-11-05,941,703
+United States,2021-11-06,1158,822
+United States,2021-11-07,0,745
+United States,2021-11-08,485,672
+United States,2021-11-09,1028,733
+United States,2021-11-10,459,638
+United States,2021-11-11,838,701
+United States,2021-11-12,1423,770
+United States,2021-11-13,938,738
+United States,2021-11-14,0,738
+United States,2021-11-15,639,760
+United States,2021-11-16,428,675
+United States,2021-11-17,760,718
+United States,2021-11-18,652,691
+United States,2021-11-19,962,625
+United States,2021-11-20,1040,640
+United States,2021-11-21,597,725
+United States,2021-11-22,557,713
+United States,2021-11-23,1341,844
+United States,2021-11-24,692,834
+United States,2021-11-25,1256,920
+United States,2021-11-26,922,915
+United States,2021-11-27,415,825
+United States,2021-11-28,1185,909
+United States,2021-11-29,772,940
+United States,2021-11-30,771,859
+United States,2021-12-01,618,848
+United States,2021-12-02,1322,857
+United States,2021-12-03,745,832
+United States,2021-12-04,784,885
+United States,2021-12-05,979,855
+United States,2021-12-06,409,804
+United States,2021-12-07,685,791
+United States,2021-12-08,957,840
+United States,2021-12-09,1114,810
+United States,2021-12-10,516,777
+United States,2021-12-11,959,802
+United States,2021-12-12,1113,821
+United States,2021-12-13,303,806
+United States,2021-12-14,946,844
+United States,2021-12-15,416,766
+United States,2021-12-16,662,702
+United States,2021-12-17,558,708
+United States,2021-12-18,1238,748
+United States,2021-12-19,737,694
+United States,2021-12-20,476,719
+United States,2021-12-21,912,714
+United States,2021-12-22,1230,830
+United States,2021-12-23,119,752
+United States,2021-12-24,0,673
+United States,2021-12-25,446,560
+United States,2021-12-26,1069,607
+United States,2021-12-27,980,679
+United States,2021-12-28,469,616
+United States,2021-12-29,0,440
+United States,2021-12-30,1155,588
+United States,2021-12-31,394,644
+United States,2022-01-01,398,637
+United States,2022-01-02,128,503
+United States,2022-01-03,1209,536
+United States,2022-01-04,537,545
+United States,2022-01-05,1355,739
+United States,2022-01-06,1016,719
+United States,2022-01-07,115,679
+United States,2022-01-08,453,687
+United States,2022-01-09,455,734
+United States,2022-01-10,664,656
+United States,2022-01-11,1205,751
+United States,2022-01-12,1074,711
+United States,2022-01-13,339,615
+United States,2022-01-14,231,631
+United States,2022-01-15,649,659
+United States,2022-01-16,971,733
+United States,2022-01-17,246,673
+United States,2022-01-18,819,618
+United States,2022-01-19,826,583
+United States,2022-01-20,251,570
+United States,2022-01-21,858,660
+United States,2022-01-22,344,616
+United States,2022-01-23,668,573
+United States,2022-01-24,618,626
+United States,2022-01-25,297,551
+United States,2022-01-26,551,512
+United States,2022-01-27,481,545
+United States,2022-01-28,560,502
+United States,2022-01-29,926,585
+United States,2022-01-30,1278,673
+United States,2022-01-31,728,688
+United States,2022-02-01,24,649
+United States,2022-02-02,671,666
+United States,2022-02-03,466,664
+United States,2022-02-04,587,668
+United States,2022-02-05,1242,713
+United States,2022-02-06,640,622
+United States,2022-02-07,706,619
+United States,2022-02-08,261,653
+United States,2022-02-09,1035,705
+United States,2022-02-10,1057,789
+United States,2022-02-11,593,790
+United States,2022-02-12,391,669
+United States,2022-02-13,373,630
+United States,2022-02-14,1357,723
+United States,2022-02-15,925,818
+United States,2022-02-16,682,768
+United States,2022-02-17,1245,795
+United States,2022-02-18,294,752
+United States,2022-02-19,843,817
+United States,2022-02-20,989,905
+United States,2022-02-21,692,810
+United States,2022-02-22,547,756
+United States,2022-02-23,900,787
+United States,2022-02-24,796,723
+United States,2022-02-25,1074,834
+United States,2022-02-26,14,716
+United States,2022-02-27,507,647
+United States,2022-02-28,1207,720
+United States,2022-03-01,668,738
+United States,2022-03-02,330,656
+United States,2022-03-03,795,656
+United States,2022-03-04,496,573
+United States,2022-03-05,1103,729
+United States,2022-03-06,943,791
+United States,2022-03-07,831,738
+United States,2022-03-08,1092,798
+United States,2022-03-09,818,868
+United States,2022-03-10,1528,973
+United States,2022-03-11,844,1022
+United States,2022-03-12,378,919
+United States,2022-03-13,794,897
+United States,2022-03-14,217,810
+United States,2022-03-15,812,770
+United States,2022-03-16,982,793
+United States,2022-03-17,980,715
+United States,2022-03-18,924,726
+United States,2022-03-19,1105,830
+United States,2022-03-20,649,809
+United States,2022-03-21,736,884
+United States,2022-03-22,1069,920
+United States,2022-03-23,1054,931
+United States,2022-03-24,836,910
+United States,2022-03-25,683,876
+United States,2022-03-26,1148,882
+United States,2022-03-27,158,812
+United States,2022-03-28,373,760
+United States,2022-03-29,381,661
+United States,2022-03-30,729,615
+United States,2022-03-31,715,598
+United States,2022-04-01,725,604
+United States,2022-04-02,1381,637
+United States,2022-04-03,283,655
+United States,2022-04-04,661,696
+United States,2022-04-05,584,725
+United States,2022-04-06,358,672
+United States,2022-04-07,755,678
+United States,2022-04-08,487,644
+United States,2022-04-09,627,536
+United States,2022-04-10,1029,643
+United States,2022-04-11,259,585
+United States,2022-04-12,541,579
+United States,2022-04-13,438,590
+United States,2022-04-14,636,573
+United States,2022-04-15,503,576
+United States,2022-04-16,589,570
+United States,2022-04-17,354,474
+United States,2022-04-18,429,498
+United States,2022-04-19,465,487
+United States,2022-04-20,856,547
+United States,2022-04-21,603,542
+United States,2022-04-22,596,556
+United States,2022-04-23,589,556
+United States,2022-04-24,1108,663
+United States,2022-04-25,1294,787
+United States,2022-04-26,1360,915
+United States,2022-04-27,1363,987
+United States,2022-04-28,1079,1055
+United States,2022-04-29,542,1047
+United States,2022-04-30,204,992
+United States,2022-05-01,1350,1027
+United States,2022-05-02,459,908
+United States,2022-05-03,1098,870
+United States,2022-05-04,663,770
+United States,2022-05-05,244,651
+United States,2022-05-06,639,665
+United States,2022-05-07,696,735
+United States,2022-05-08,755,650
+United States,2022-05-09,818,701
+United States,2022-05-10,681,642
+United States,2022-05-11,376,601
+United States,2022-05-12,0,566
+United States,2022-05-13,1477,686
+United States,2022-05-14,719,689
+United States,2022-05-15,680,678
+United States,2022-05-16,709,663
+United States,2022-05-17,349,615
+United States,2022-05-18,1106,720
+United States,2022-05-19,1044,869
+United States,2022-05-20,822,775
+United States,2022-05-21,1074,826
+United States,2022-05-22,1019,874
+United States,2022-05-23,735,878
+United States,2022-05-24,1059,979
+United States,2022-05-25,1387,1020
+United States,2022-05-26,723,974
+United States,2022-05-27,763,965
+United States,2022-05-28,818,929
+United States,2022-05-29,343,832
+United States,2022-05-30,1177,895
+United States,2022-05-31,325,790
+United States,2022-06-01,489,662
+United States,2022-06-02,910,689
+United States,2022-06-03,589,664
+United States,2022-06-04,241,582
+United States,2022-06-05,340,581
+United States,2022-06-06,1080,567
+United States,2022-06-07,906,650
+United States,2022-06-08,1136,743
+United States,2022-06-09,599,698
+United States,2022-06-10,572,696
+United States,2022-06-11,904,791
+United States,2022-06-12,549,820
+United States,2022-06-13,356,717
+United States,2022-06-14,709,689
+United States,2022-06-15,504,599
+United States,2022-06-16,651,606
+United States,2022-06-17,626,614
+United States,2022-06-18,689,583
+United States,2022-06-19,794,618
+United States,2022-06-20,898,695
+United States,2022-06-21,518,668
+United States,2022-06-22,538,673
+United States,2022-06-23,715,682
+United States,2022-06-24,536,669
+United States,2022-06-25,1053,721
+United States,2022-06-26,664,703
+United States,2022-06-27,1209,747
+United States,2022-06-28,379,727
+United States,2022-06-29,999,793
+United States,2022-06-30,204,720
+United States,2022-07-01,345,693
+United States,2022-07-02,0,542
+United States,2022-07-03,859,570
+United States,2022-07-04,276,437
+United States,2022-07-05,897,511
+United States,2022-07-06,873,493
+United States,2022-07-07,1073,617
+United States,2022-07-08,773,678
+United States,2022-07-09,541,756
+United States,2022-07-10,515,706
+United States,2022-07-11,599,753
+United States,2022-07-12,871,749
+United States,2022-07-13,1212,797
+United States,2022-07-14,658,738
+United States,2022-07-15,393,684
+United States,2022-07-16,1019,752
+United States,2022-07-17,867,802
+United States,2022-07-18,106,732
+United States,2022-07-19,610,695
+United States,2022-07-20,811,637
+United States,2022-07-21,315,588
+United States,2022-07-22,667,627
+United States,2022-07-23,578,564
+United States,2022-07-24,340,489
+United States,2022-07-25,550,553
+United States,2022-07-26,768,575
+United States,2022-07-27,1153,624
+United States,2022-07-28,1274,761
+United States,2022-07-29,1203,838
+United States,2022-07-30,1020,901
+United States,2022-07-31,701,952
+United States,2022-08-01,957,1010
+United States,2022-08-02,487,970
+United States,2022-08-03,0,806
+United States,2022-08-04,797,737
+United States,2022-08-05,491,636
+United States,2022-08-06,382,545
+United States,2022-08-07,817,561
+United States,2022-08-08,356,475
+United States,2022-08-09,838,525
+United States,2022-08-10,90,538
+United States,2022-08-11,538,501
+United States,2022-08-12,1047,581
+United States,2022-08-13,713,628
+United States,2022-08-14,338,560
+United States,2022-08-15,1345,701
+United States,2022-08-16,1245,759
+United States,2022-08-17,920,878
+United States,2022-08-18,840,921
+United States,2022-08-19,192,799
+United States,2022-08-20,1022,843
+United States,2022-08-21,990,936
+United States,2022-08-22,192,771
+United States,2022-08-23,1227,769
+United States,2022-08-24,361,689
+United States,2022-08-25,840,689
+United States,2022-08-26,181,687
+United States,2022-08-27,942,676
+United States,2022-08-28,627,624
+United States,2022-08-29,1131,758
+United States,2022-08-30,377,637
+United States,2022-08-31,1197,756
+United States,2022-09-01,1164,802
+United States,2022-09-02,0,776
+United States,2022-09-03,629,732
+United States,2022-09-04,0,642
+United States,2022-09-05,1105,638
+United States,2022-09-06,930,717
+United States,2022-09-07,172,571
+United States,2022-09-08,953,541
+United States,2022-09-09,337,589
+United States,2022-09-10,497,570
+United States,2022-09-11,812,686
+United States,2022-09-12,571,610
+United States,2022-09-13,1110,636
+United States,2022-09-14,0,611
+United States,2022-09-15,1495,688
+United States,2022-09-16,764,749
+United States,2022-09-17,358,730
+United States,2022-09-18,817,730
+United States,2022-09-19,1322,838
+United States,2022-09-20,954,815
+United States,2022-09-21,667,911
+United States,2022-09-22,833,816
+United States,2022-09-23,615,795
+United States,2022-09-24,454,808
+United States,2022-09-25,720,795
+United States,2022-09-26,294,648
+United States,2022-09-27,1337,702
+United States,2022-09-28,401,664
+United States,2022-09-29,829,664
+United States,2022-09-30,421,636
+United States,2022-10-01,303,615
+United States,2022-10-02,865,635
+United States,2022-10-03,947,729
+United States,2022-10-04,671,633
+United States,2022-10-05,397,633
+United States,2022-10-06,314,559
+United States,2022-10-07,688,597
+United States,2022-10-08,830,673
+United States,2022-10-09,1321,738
+United States,2022-10-10,215,633
+United States,2022-10-11,0,537
+United States,2022-10-12,271,519
+United States,2022-10-13,887,601
+United States,2022-10-14,718,606
+United States,2022-10-15,508,560
+United States,2022-10-16,611,458
+United States,2022-10-17,225,460
+United States,2022-10-18,199,488
+United States,2022-10-19,672,545
+United States,2022-10-20,351,469
+United States,2022-10-21,0,366
+United States,2022-10-22,486,363
+United States,2022-10-23,520,350
+United States,2022-10-24,1034,466
+United States,2022-10-25,611,524
+United States,2022-10-26,687,527
+United States,2022-10-27,1052,627
+United States,2022-10-28,644,719
+United States,2022-10-29,1021,795
+United States,2022-10-30,797,835
+United States,2022-10-31,1103,845
+United States,2022-11-01,662,852
+United States,2022-11-02,767,863
+United States,2022-11-03,582,796
+United States,2022-11-04,805,819
+United States,2022-11-05,1186,843
+United States,2022-11-06,1058,880
+United States,2022-11-07,637,813
+United States,2022-11-08,449,783
+United States,2022-11-09,1245,851
+United States,2022-11-10,406,826
+United States,2022-11-11,1043,860
+United States,2022-11-12,878,816
+United States,2022-11-13,176,690
+United States,2022-11-14,508,672
+United States,2022-11-15,375,661
+United States,2022-11-16,1076,637
+United States,2022-11-17,34,584
+United States,2022-11-18,0,435
+United States,2022-11-19,887,436
+United States,2022-11-20,1441,617
+United States,2022-11-21,678,641
+United States,2022-11-22,1015,733
+United States,2022-11-23,540,656
+United States,2022-11-24,540,728
+United States,2022-11-25,707,829
+United States,2022-11-26,622,791
+United States,2022-11-27,894,713
+United States,2022-11-28,1014,761
+United States,2022-11-29,216,647
+United States,2022-11-30,174,595
+United States,2022-12-01,1098,675
+United States,2022-12-02,1075,727
+United States,2022-12-03,738,744
+United States,2022-12-04,474,684
+United States,2022-12-05,796,653
+United States,2022-12-06,771,732
+United States,2022-12-07,876,832
+United States,2022-12-08,1100,832
+United States,2022-12-09,0,679
+United States,2022-12-10,0,573
+United States,2022-12-11,710,607
+United States,2022-12-12,509,566
+United States,2022-12-13,1011,600
+United States,2022-12-14,1122,636
+United States,2022-12-15,950,614
+United States,2022-12-16,370,667
+United States,2022-12-17,684,765
+United States,2022-12-18,390,719
+United States,2022-12-19,494,717
+United States,2022-12-20,236,606
+United States,2022-12-21,603,532
+United States,2022-12-22,3,397
+United States,2022-12-23,86,356
+United States,2022-12-24,625,348
+United States,2022-12-25,1019,438
+United States,2022-12-26,576,449
+United States,2022-12-27,267,454
+United States,2022-12-28,1021,513
+United States,2022-12-29,435,575
+United States,2022-12-30,324,609
+United States,2022-12-31,553,599
+United States,2023-01-01,967,591
+United States,2023-01-02,655,603
+United States,2023-01-03,667,660
+United States,2023-01-04,261,551
+United States,2023-01-05,505,561
+United States,2023-01-06,1097,672
+United States,2023-01-07,909,723
+United States,2023-01-08,773,695
+United States,2023-01-09,900,730
+United States,2023-01-10,1006,778
+United States,2023-01-11,712,843
+United States,2023-01-12,457,836
+United States,2023-01-13,441,742
+United States,2023-01-14,598,698
+United States,2023-01-15,746,694
+United States,2023-01-16,0,565
+United States,2023-01-17,0,422
+United States,2023-01-18,722,423
+United States,2023-01-19,170,382
+United States,2023-01-20,565,400
+United States,2023-01-21,686,412
+United States,2023-01-22,476,374
+United States,2023-01-23,442,437
+United States,2023-01-24,727,541
+United States,2023-01-25,1062,589
+United States,2023-01-26,797,679
+United States,2023-01-27,0,598
+United States,2023-01-28,0,500
+United States,2023-01-29,841,552
+United States,2023-01-30,0,489
+United States,2023-01-31,1193,556
+United States,2023-02-01,681,501
+United States,2023-02-02,616,475
+United States,2023-02-03,295,518
+United States,2023-02-04,879,643
+United States,2023-02-05,554,602
+United States,2023-02-06,218,633
+United States,2023-02-07,1333,653
+United States,2023-02-08,397,613
+United States,2023-02-09,639,616
+United States,2023-02-10,230,607
+United States,2023-02-11,516,555
+United States,2023-02-12,734,581
+United States,2023-02-13,603,636
+United States,2023-02-14,661,540
+United States,2023-02-15,1135,645
+United States,2023-02-16,1169,721
+United States,2023-02-17,457,753
+United States,2023-02-18,336,727
+United States,2023-02-19,569,704
+United States,2023-02-20,358,669
+United States,2023-02-21,833,693
+United States,2023-02-22,150,553
+United States,2023-02-23,878,511
+United States,2023-02-24,720,549
+United States,2023-02-25,0,501
+United States,2023-02-26,873,544
+United States,2023-02-27,119,510
+United States,2023-02-28,398,448
+United States,2023-03-01,276,466
+India,2019-12-01,1253,1253
+India,2019-12-02,1125,1189
+India,2019-12-03,1391,1256
+India,2019-12-04,1883,1413
+India,2019-12-05,1621,1454
+India,2019-12-06,1884,1526
+India,2019-12-07,1360,1502
+India,2019-12-08,1607,1553
+India,2019-12-09,859,1515
+India,2019-12-10,1392,1515
+India,2019-12-11,1865,1512
+India,2019-12-12,1650,1516
+India,2019-12-13,812,1363
+India,2019-12-14,1182,1338
+India,2019-12-15,1191,1278
+India,2019-12-16,1841,1419
+India,2019-12-17,1792,1476
+India,2019-12-18,957,1346
+India,2019-12-19,1649,1346
+India,2019-12-20,1226,1405
+India,2019-12-21,848,1357
+India,2019-12-22,1438,1393
+India,2019-12-23,2080,1427
+India,2019-12-24,1917,1445
+India,2019-12-25,1540,1528
+India,2019-12-26,1890,1562
+India,2019-12-27,1750,1637
+India,2019-12-28,1570,1740
+India,2019-12-29,1740,1783
+India,2019-12-30,1330,1676
+India,2019-12-31,980,1542
+India,2020-01-01,1452,1530
+India,2020-01-02,1741,1509
+India,2020-01-03,1559,1481
+India,2020-01-04,928,1390
+India,2020-01-05,2148,1448
+India,2020-01-06,2199,1572
+India,2020-01-07,2077,1729
+India,2020-01-08,1966,1802
+India,2020-01-09,1395,1753
+India,2020-01-10,1809,1788
+India,2020-01-11,1771,1909
+India,2020-01-12,1600,1831
+India,2020-01-13,1288,1700
+India,2020-01-14,1434,1609
+India,2020-01-15,1692,1569
+India,2020-01-16,1169,1537
+India,2020-01-17,1857,1544
+India,2020-01-18,1830,1552
+India,2020-01-19,1045,1473
+India,2020-01-20,1610,1519
+India,2020-01-21,1452,1522
+India,2020-01-22,1213,1453
+India,2020-01-23,1009,1430
+India,2020-01-24,1181,1334
+India,2020-01-25,1270,1254
+India,2020-01-26,1633,1338
+India,2020-01-27,2002,1394
+India,2020-01-28,966,1324
+India,2020-01-29,1485,1363
+India,2020-01-30,1675,1458
+India,2020-01-31,1784,1545
+India,2020-02-01,1173,1531
+India,2020-02-02,1777,1551
+India,2020-02-03,1849,1529
+India,2020-02-04,848,1513
+India,2020-02-05,1176,1468
+India,2020-02-06,1591,1456
+India,2020-02-07,1758,1453
+India,2020-02-08,1764,1537
+India,2020-02-09,1405,1484
+India,2020-02-10,1292,1404
+India,2020-02-11,1275,1465
+India,2020-02-12,860,1420
+India,2020-02-13,1216,1367
+India,2020-02-14,1362,1310
+India,2020-02-15,1822,1318
+India,2020-02-16,902,1247
+India,2020-02-17,1505,1277
+India,2020-02-18,1648,1330
+India,2020-02-19,1428,1411
+India,2020-02-20,1537,1457
+India,2020-02-21,1744,1512
+India,2020-02-22,1224,1426
+India,2020-02-23,900,1426
+India,2020-02-24,1213,1384
+India,2020-02-25,1851,1413
+India,2020-02-26,1944,1487
+India,2020-02-27,1851,1532
+India,2020-02-28,1656,1519
+India,2020-02-29,1504,1559
+India,2020-03-01,1662,1668
+India,2020-03-02,1652,1731
+India,2020-03-03,1474,1677
+India,2020-03-04,1648,1635
+India,2020-03-05,1105,1528
+India,2020-03-06,1101,1449
+India,2020-03-07,1320,1423
+India,2020-03-08,1163,1351
+India,2020-03-09,471,1183
+India,2020-03-10,1871,1239
+India,2020-03-11,1408,1205
+India,2020-03-12,1024,1194
+India,2020-03-13,1081,1191
+India,2020-03-14,1638,1236
+India,2020-03-15,1508,1285
+India,2020-03-16,1406,1419
+India,2020-03-17,784,1264
+India,2020-03-18,1301,1248
+India,2020-03-19,951,1238
+India,2020-03-20,1598,1312
+India,2020-03-21,1195,1249
+India,2020-03-22,1527,1251
+India,2020-03-23,1176,1218
+India,2020-03-24,1902,1378
+India,2020-03-25,1175,1360
+India,2020-03-26,1974,1506
+India,2020-03-27,970,1417
+India,2020-03-28,1277,1428
+India,2020-03-29,1964,1491
+India,2020-03-30,1380,1520
+India,2020-03-31,627,1338
+India,2020-04-01,1520,1387
+India,2020-04-02,1840,1368
+India,2020-04-03,2182,1541
+India,2020-04-04,998,1501
+India,2020-04-05,1727,1467
+India,2020-04-06,717,1373
+India,2020-04-07,1129,1444
+India,2020-04-08,1075,1381
+India,2020-04-09,614,1206
+India,2020-04-10,1345,1086
+India,2020-04-11,1202,1115
+India,2020-04-12,742,974
+India,2020-04-13,1344,1064
+India,2020-04-14,1290,1087
+India,2020-04-15,1611,1164
+India,2020-04-16,1722,1322
+India,2020-04-17,1641,1364
+India,2020-04-18,1111,1351
+India,2020-04-19,1533,1464
+India,2020-04-20,1502,1487
+India,2020-04-21,1590,1530
+India,2020-04-22,1407,1500
+India,2020-04-23,1226,1430
+India,2020-04-24,1593,1423
+India,2020-04-25,1496,1478
+India,2020-04-26,1969,1540
+India,2020-04-27,1909,1598
+India,2020-04-28,1710,1615
+India,2020-04-29,1340,1606
+India,2020-04-30,1018,1576
+India,2020-05-01,1559,1571
+India,2020-05-02,1888,1627
+India,2020-05-03,1470,1556
+India,2020-05-04,1181,1452
+India,2020-05-05,971,1346
+India,2020-05-06,1222,1329
+India,2020-05-07,976,1323
+India,2020-05-08,1533,1320
+India,2020-05-09,1008,1194
+India,2020-05-10,1919,1258
+India,2020-05-11,1150,1254
+India,2020-05-12,1712,1360
+India,2020-05-13,1250,1364
+India,2020-05-14,1694,1466
+India,2020-05-15,1449,1454
+India,2020-05-16,644,1402
+India,2020-05-17,1560,1351
+India,2020-05-18,1343,1378
+India,2020-05-19,1675,1373
+India,2020-05-20,1234,1371
+India,2020-05-21,1460,1337
+India,2020-05-22,1305,1317
+India,2020-05-23,2051,1518
+India,2020-05-24,1167,1462
+India,2020-05-25,1947,1548
+India,2020-05-26,1403,1509
+India,2020-05-27,1624,1565
+India,2020-05-28,1277,1539
+India,2020-05-29,1340,1544
+India,2020-05-30,1133,1413
+India,2020-05-31,1016,1391
+India,2020-06-01,1303,1299
+India,2020-06-02,1262,1279
+India,2020-06-03,1469,1257
+India,2020-06-04,1194,1245
+India,2020-06-05,1610,1283
+India,2020-06-06,1707,1365
+India,2020-06-07,1337,1411
+India,2020-06-08,1947,1503
+India,2020-06-09,850,1444
+India,2020-06-10,1641,1469
+India,2020-06-11,1423,1502
+India,2020-06-12,919,1403
+India,2020-06-13,1282,1342
+India,2020-06-14,771,1261
+India,2020-06-15,1683,1224
+India,2020-06-16,971,1241
+India,2020-06-17,1218,1181
+India,2020-06-18,1253,1156
+India,2020-06-19,1364,1220
+India,2020-06-20,1718,1282
+India,2020-06-21,1001,1315
+India,2020-06-22,719,1177
+India,2020-06-23,1550,1260
+India,2020-06-24,1628,1319
+India,2020-06-25,868,1264
+India,2020-06-26,1858,1334
+India,2020-06-27,906,1218
+India,2020-06-28,1422,1278
+India,2020-06-29,1075,1329
+India,2020-06-30,1588,1335
+India,2020-07-01,1192,1272
+India,2020-07-02,1025,1295
+India,2020-07-03,1469,1239
+India,2020-07-04,954,1246
+India,2020-07-05,1965,1324
+India,2020-07-06,1468,1380
+India,2020-07-07,731,1257
+India,2020-07-08,789,1200
+India,2020-07-09,962,1191
+India,2020-07-10,1725,1227
+India,2020-07-11,1004,1234
+India,2020-07-12,1841,1217
+India,2020-07-13,1811,1266
+India,2020-07-14,1314,1349
+India,2020-07-15,1088,1392
+India,2020-07-16,1521,1472
+India,2020-07-17,1782,1480
+India,2020-07-18,1110,1495
+India,2020-07-19,976,1371
+India,2020-07-20,652,1206
+India,2020-07-21,1389,1216
+India,2020-07-22,967,1199
+India,2020-07-23,859,1105
+India,2020-07-24,1397,1050
+India,2020-07-25,1111,1050
+India,2020-07-26,908,1040
+India,2020-07-27,937,1081
+India,2020-07-28,1474,1093
+India,2020-07-29,1519,1172
+India,2020-07-30,1504,1264
+India,2020-07-31,1689,1306
+India,2020-08-01,1055,1298
+India,2020-08-02,1525,1386
+India,2020-08-03,1110,1410
+India,2020-08-04,1524,1418
+India,2020-08-05,1062,1352
+India,2020-08-06,1691,1379
+India,2020-08-07,1284,1321
+India,2020-08-08,752,1278
+India,2020-08-09,1723,1306
+India,2020-08-10,1679,1387
+India,2020-08-11,860,1293
+India,2020-08-12,996,1283
+India,2020-08-13,857,1164
+India,2020-08-14,997,1123
+India,2020-08-15,1856,1281
+India,2020-08-16,1328,1224
+India,2020-08-17,734,1089
+India,2020-08-18,1655,1203
+India,2020-08-19,1689,1302
+India,2020-08-20,1209,1352
+India,2020-08-21,1089,1365
+India,2020-08-22,1420,1303
+India,2020-08-23,774,1224
+India,2020-08-24,1533,1338
+India,2020-08-25,1618,1333
+India,2020-08-26,992,1233
+India,2020-08-27,1380,1258
+India,2020-08-28,828,1220
+India,2020-08-29,1209,1190
+India,2020-08-30,1276,1262
+India,2020-08-31,1030,1190
+India,2020-09-01,1063,1111
+India,2020-09-02,883,1095
+India,2020-09-03,1651,1134
+India,2020-09-04,1464,1225
+India,2020-09-05,1513,1268
+India,2020-09-06,874,1211
+India,2020-09-07,1562,1287
+India,2020-09-08,1847,1399
+India,2020-09-09,1375,1469
+India,2020-09-10,1365,1428
+India,2020-09-11,1183,1388
+India,2020-09-12,637,1263
+India,2020-09-13,1877,1406
+India,2020-09-14,1780,1437
+India,2020-09-15,1024,1320
+India,2020-09-16,976,1263
+India,2020-09-17,1038,1216
+India,2020-09-18,1469,1257
+India,2020-09-19,1068,1318
+India,2020-09-20,1502,1265
+India,2020-09-21,1375,1207
+India,2020-09-22,981,1201
+India,2020-09-23,697,1161
+India,2020-09-24,1539,1233
+India,2020-09-25,1354,1216
+India,2020-09-26,365,1116
+India,2020-09-27,1979,1184
+India,2020-09-28,955,1124
+India,2020-09-29,1840,1247
+India,2020-09-30,873,1272
+India,2020-10-01,952,1188
+India,2020-10-02,918,1126
+India,2020-10-03,1002,1217
+India,2020-10-04,1231,1110
+India,2020-10-05,1494,1187
+India,2020-10-06,1476,1135
+India,2020-10-07,613,1098
+India,2020-10-08,863,1085
+India,2020-10-09,913,1084
+India,2020-10-10,1378,1138
+India,2020-10-11,689,1060
+India,2020-10-12,1049,997
+India,2020-10-13,1480,997
+India,2020-10-14,952,1046
+India,2020-10-15,1239,1100
+India,2020-10-16,1344,1161
+India,2020-10-17,575,1046
+India,2020-10-18,1650,1184
+India,2020-10-19,728,1138
+India,2020-10-20,1215,1100
+India,2020-10-21,1335,1155
+India,2020-10-22,744,1084
+India,2020-10-23,932,1025
+India,2020-10-24,1476,1154
+India,2020-10-25,1273,1100
+India,2020-10-26,1527,1214
+India,2020-10-27,720,1143
+India,2020-10-28,1606,1182
+India,2020-10-29,564,1156
+India,2020-10-30,1242,1201
+India,2020-10-31,1506,1205
+India,2020-11-01,1735,1271
+India,2020-11-02,1396,1252
+India,2020-11-03,1308,1336
+India,2020-11-04,926,1239
+India,2020-11-05,1959,1438
+India,2020-11-06,1150,1425
+India,2020-11-07,1803,1468
+India,2020-11-08,1042,1369
+India,2020-11-09,884,1296
+India,2020-11-10,1331,1299
+India,2020-11-11,947,1302
+India,2020-11-12,1520,1239
+India,2020-11-13,1762,1327
+India,2020-11-14,1310,1256
+India,2020-11-15,1558,1330
+India,2020-11-16,1215,1377
+India,2020-11-17,1146,1351
+India,2020-11-18,609,1302
+India,2020-11-19,1801,1343
+India,2020-11-20,1249,1269
+India,2020-11-21,548,1160
+India,2020-11-22,842,1058
+India,2020-11-23,1177,1053
+India,2020-11-24,1721,1135
+India,2020-11-25,1493,1261
+India,2020-11-26,1451,1211
+India,2020-11-27,1339,1224
+India,2020-11-28,1922,1420
+India,2020-11-29,1486,1512
+India,2020-11-30,1275,1526
+India,2020-12-01,743,1387
+India,2020-12-02,1451,1381
+India,2020-12-03,970,1312
+India,2020-12-04,1035,1268
+India,2020-12-05,1176,1162
+India,2020-12-06,1143,1113
+India,2020-12-07,719,1033
+India,2020-12-08,1538,1147
+India,2020-12-09,1032,1087
+India,2020-12-10,1029,1096
+India,2020-12-11,1238,1125
+India,2020-12-12,1306,1143
+India,2020-12-13,1650,1216
+India,2020-12-14,1696,1355
+India,2020-12-15,859,1258
+India,2020-12-16,1601,1339
+India,2020-12-17,1013,1337
+India,2020-12-18,933,1294
+India,2020-12-19,1782,1362
+India,2020-12-20,1433,1331
+India,2020-12-21,1856,1353
+India,2020-12-22,1565,1454
+India,2020-12-23,903,1355
+India,2020-12-24,1223,1385
+India,2020-12-25,1293,1436
+India,2020-12-26,1380,1379
+India,2020-12-27,1535,1393
+India,2020-12-28,487,1198
+India,2020-12-29,1064,1126
+India,2020-12-30,1455,1205
+India,2020-12-31,841,1150
+India,2021-01-01,1180,1134
+India,2021-01-02,1391,1136
+India,2021-01-03,1488,1129
+India,2021-01-04,1130,1221
+India,2021-01-05,1487,1281
+India,2021-01-06,543,1151
+India,2021-01-07,1427,1235
+India,2021-01-08,1289,1250
+India,2021-01-09,1670,1290
+India,2021-01-10,1224,1252
+India,2021-01-11,701,1191
+India,2021-01-12,1678,1218
+India,2021-01-13,867,1265
+India,2021-01-14,1246,1239
+India,2021-01-15,1438,1260
+India,2021-01-16,759,1130
+India,2021-01-17,1705,1199
+India,2021-01-18,1656,1335
+India,2021-01-19,900,1224
+India,2021-01-20,808,1216
+India,2021-01-21,1389,1236
+India,2021-01-22,1649,1266
+India,2021-01-23,771,1268
+India,2021-01-24,1047,1174
+India,2021-01-25,837,1057
+India,2021-01-26,1107,1086
+India,2021-01-27,1392,1170
+India,2021-01-28,1229,1147
+India,2021-01-29,1590,1139
+India,2021-01-30,1651,1264
+India,2021-01-31,1585,1341
+India,2021-02-01,1504,1436
+India,2021-02-02,1100,1435
+India,2021-02-03,889,1364
+India,2021-02-04,1404,1389
+India,2021-02-05,1006,1305
+India,2021-02-06,1488,1282
+India,2021-02-07,1026,1202
+India,2021-02-08,529,1063
+India,2021-02-09,817,1022
+India,2021-02-10,842,1016
+India,2021-02-11,1321,1004
+India,2021-02-12,1310,1047
+India,2021-02-13,828,953
+India,2021-02-14,1260,986
+India,2021-02-15,1260,1091
+India,2021-02-16,1460,1183
+India,2021-02-17,869,1186
+India,2021-02-18,1492,1211
+India,2021-02-19,1522,1241
+India,2021-02-20,1045,1272
+India,2021-02-21,1170,1259
+India,2021-02-22,1001,1222
+India,2021-02-23,1512,1230
+India,2021-02-24,706,1206
+India,2021-02-25,1471,1203
+India,2021-02-26,944,1121
+India,2021-02-27,795,1085
+India,2021-02-28,1668,1156
+India,2021-03-01,746,1120
+India,2021-03-02,1070,1057
+India,2021-03-03,913,1086
+India,2021-03-04,893,1004
+India,2021-03-05,1480,1080
+India,2021-03-06,1202,1138
+India,2021-03-07,1105,1058
+India,2021-03-08,841,1072
+India,2021-03-09,1550,1140
+India,2021-03-10,907,1139
+India,2021-03-11,1074,1165
+India,2021-03-12,1127,1115
+India,2021-03-13,1043,1092
+India,2021-03-14,933,1067
+India,2021-03-15,681,1045
+India,2021-03-16,1774,1077
+India,2021-03-17,978,1087
+India,2021-03-18,1350,1126
+India,2021-03-19,1401,1165
+India,2021-03-20,903,1145
+India,2021-03-21,1115,1171
+India,2021-03-22,817,1191
+India,2021-03-23,1543,1158
+India,2021-03-24,1249,1196
+India,2021-03-25,695,1103
+India,2021-03-26,796,1016
+India,2021-03-27,512,961
+India,2021-03-28,959,938
+India,2021-03-29,701,922
+India,2021-03-30,1529,920
+India,2021-03-31,1079,895
+India,2021-04-01,682,894
+India,2021-04-02,568,861
+India,2021-04-03,1061,939
+India,2021-04-04,1238,979
+India,2021-04-05,582,962
+India,2021-04-06,682,841
+India,2021-04-07,905,816
+India,2021-04-08,1147,883
+India,2021-04-09,1238,979
+India,2021-04-10,139,847
+India,2021-04-11,1004,813
+India,2021-04-12,1472,941
+India,2021-04-13,1100,1000
+India,2021-04-14,842,991
+India,2021-04-15,902,956
+India,2021-04-16,941,914
+India,2021-04-17,1483,1106
+India,2021-04-18,1729,1209
+India,2021-04-19,555,1078
+India,2021-04-20,705,1022
+India,2021-04-21,803,1016
+India,2021-04-22,1245,1065
+India,2021-04-23,732,1036
+India,2021-04-24,845,944
+India,2021-04-25,1206,870
+India,2021-04-26,627,880
+India,2021-04-27,992,921
+India,2021-04-28,785,918
+India,2021-04-29,1072,894
+India,2021-04-30,692,888
+India,2021-05-01,1485,979
+India,2021-05-02,1114,966
+India,2021-05-03,1333,1067
+India,2021-05-04,1311,1113
+India,2021-05-05,889,1128
+India,2021-05-06,839,1094
+India,2021-05-07,1591,1223
+India,2021-05-08,1346,1203
+India,2021-05-09,423,1104
+India,2021-05-10,686,1012
+India,2021-05-11,1032,972
+India,2021-05-12,1240,1022
+India,2021-05-13,722,1005
+India,2021-05-14,725,882
+India,2021-05-15,1114,848
+India,2021-05-16,781,900
+India,2021-05-17,1282,985
+India,2021-05-18,1306,1024
+India,2021-05-19,813,963
+India,2021-05-20,1418,1062
+India,2021-05-21,713,1061
+India,2021-05-22,1468,1111
+India,2021-05-23,1482,1211
+India,2021-05-24,572,1110
+India,2021-05-25,1300,1109
+India,2021-05-26,902,1122
+India,2021-05-27,868,1043
+India,2021-05-28,1408,1142
+India,2021-05-29,1370,1128
+India,2021-05-30,901,1045
+India,2021-05-31,1050,1114
+India,2021-06-01,1437,1133
+India,2021-06-02,1467,1214
+India,2021-06-03,1289,1274
+India,2021-06-04,1238,1250
+India,2021-06-05,782,1166
+India,2021-06-06,852,1159
+India,2021-06-07,1158,1174
+India,2021-06-08,810,1085
+India,2021-06-09,1408,1076
+India,2021-06-10,1504,1107
+India,2021-06-11,1251,1109
+India,2021-06-12,1368,1193
+India,2021-06-13,1101,1228
+India,2021-06-14,1213,1236
+India,2021-06-15,1195,1291
+India,2021-06-16,1249,1268
+India,2021-06-17,1079,1208
+India,2021-06-18,1087,1184
+India,2021-06-19,1318,1177
+India,2021-06-20,1508,1235
+India,2021-06-21,745,1168
+India,2021-06-22,1355,1191
+India,2021-06-23,1503,1227
+India,2021-06-24,932,1206
+India,2021-06-25,1565,1275
+India,2021-06-26,544,1164
+India,2021-06-27,1006,1092
+India,2021-06-28,844,1107
+India,2021-06-29,512,986
+India,2021-06-30,1131,933
+India,2021-07-01,1056,951
+India,2021-07-02,695,826
+India,2021-07-03,1345,941
+India,2021-07-04,1724,1043
+India,2021-07-05,1032,1070
+India,2021-07-06,574,1079
+India,2021-07-07,1388,1116
+India,2021-07-08,1099,1122
+India,2021-07-09,1122,1183
+India,2021-07-10,844,1111
+India,2021-07-11,1171,1032
+India,2021-07-12,990,1026
+India,2021-07-13,562,1025
+India,2021-07-14,943,961
+India,2021-07-15,850,926
+India,2021-07-16,830,884
+India,2021-07-17,802,878
+India,2021-07-18,1052,861
+India,2021-07-19,916,850
+India,2021-07-20,1751,1020
+India,2021-07-21,743,992
+India,2021-07-22,542,948
+India,2021-07-23,793,942
+India,2021-07-24,649,920
+India,2021-07-25,508,843
+India,2021-07-26,1355,905
+India,2021-07-27,1338,846
+India,2021-07-28,832,859
+India,2021-07-29,1292,966
+India,2021-07-30,1095,1009
+India,2021-07-31,589,1001
+India,2021-08-01,874,1053
+India,2021-08-02,725,963
+India,2021-08-03,1023,918
+India,2021-08-04,1211,972
+India,2021-08-05,491,858
+India,2021-08-06,787,814
+India,2021-08-07,741,836
+India,2021-08-08,1128,872
+India,2021-08-09,326,815
+India,2021-08-10,796,782
+India,2021-08-11,948,745
+India,2021-08-12,1505,890
+India,2021-08-13,343,826
+India,2021-08-14,680,818
+India,2021-08-15,271,695
+India,2021-08-16,888,775
+India,2021-08-17,1355,855
+India,2021-08-18,1358,914
+India,2021-08-19,1305,885
+India,2021-08-20,1557,1059
+India,2021-08-21,876,1087
+India,2021-08-22,643,1140
+India,2021-08-23,612,1100
+India,2021-08-24,242,941
+India,2021-08-25,1224,922
+India,2021-08-26,1339,927
+India,2021-08-27,1380,902
+India,2021-08-28,1418,979
+India,2021-08-29,1187,1057
+India,2021-08-30,1157,1135
+India,2021-08-31,1376,1297
+India,2021-09-01,1180,1291
+India,2021-09-02,623,1188
+India,2021-09-03,1692,1233
+India,2021-09-04,1291,1215
+India,2021-09-05,921,1177
+India,2021-09-06,1487,1224
+India,2021-09-07,1718,1273
+India,2021-09-08,586,1188
+India,2021-09-09,1002,1242
+India,2021-09-10,604,1087
+India,2021-09-11,752,1010
+India,2021-09-12,1039,1026
+India,2021-09-13,820,931
+India,2021-09-14,963,823
+India,2021-09-15,799,854
+India,2021-09-16,707,812
+India,2021-09-17,1004,869
+India,2021-09-18,385,816
+India,2021-09-19,1361,862
+India,2021-09-20,1221,920
+India,2021-09-21,607,869
+India,2021-09-22,1155,920
+India,2021-09-23,1205,991
+India,2021-09-24,1230,1023
+India,2021-09-25,1278,1151
+India,2021-09-26,797,1070
+India,2021-09-27,915,1026
+India,2021-09-28,1596,1168
+India,2021-09-29,1204,1175
+India,2021-09-30,615,1090
+India,2021-10-01,942,1049
+India,2021-10-02,505,939
+India,2021-10-03,967,963
+India,2021-10-04,770,942
+India,2021-10-05,462,780
+India,2021-10-06,1130,770
+India,2021-10-07,1039,830
+India,2021-10-08,1648,931
+India,2021-10-09,892,986
+India,2021-10-10,775,959
+India,2021-10-11,552,928
+India,2021-10-12,621,951
+India,2021-10-13,600,875
+India,2021-10-14,893,854
+India,2021-10-15,1442,825
+India,2021-10-16,413,756
+India,2021-10-17,1214,819
+India,2021-10-18,1293,925
+India,2021-10-19,1218,1010
+India,2021-10-20,812,1040
+India,2021-10-21,1393,1112
+India,2021-10-22,1443,1112
+India,2021-10-23,664,1148
+India,2021-10-24,1483,1186
+India,2021-10-25,1697,1244
+India,2021-10-26,626,1159
+India,2021-10-27,1018,1189
+India,2021-10-28,638,1081
+India,2021-10-29,1229,1050
+India,2021-10-30,929,1088
+India,2021-10-31,1178,1045
+India,2021-11-01,533,878
+India,2021-11-02,774,899
+India,2021-11-03,779,865
+India,2021-11-04,1433,979
+India,2021-11-05,1386,1001
+India,2021-11-06,827,987
+India,2021-11-07,997,961
+India,2021-11-08,615,973
+India,2021-11-09,574,944
+India,2021-11-10,1348,1025
+India,2021-11-11,519,895
+India,2021-11-12,1138,859
+India,2021-11-13,569,822
+India,2021-11-14,673,776
+India,2021-11-15,957,825
+India,2021-11-16,776,854
+India,2021-11-17,1091,817
+India,2021-11-18,962,880
+India,2021-11-19,1295,903
+India,2021-11-20,847,943
+India,2021-11-21,749,953
+India,2021-11-22,229,849
+India,2021-11-23,1301,924
+India,2021-11-24,512,842
+India,2021-11-25,1146,868
+India,2021-11-26,1264,864
+India,2021-11-27,1094,899
+India,2021-11-28,959,929
+India,2021-11-29,1301,1082
+India,2021-11-30,1189,1066
+India,2021-12-01,786,1105
+India,2021-12-02,535,1018
+India,2021-12-03,1159,1003
+India,2021-12-04,1243,1024
+India,2021-12-05,1142,1050
+India,2021-12-06,1155,1029
+India,2021-12-07,1430,1064
+India,2021-12-08,1165,1118
+India,2021-12-09,467,1108
+India,2021-12-10,1514,1159
+India,2021-12-11,742,1087
+India,2021-12-12,1076,1078
+India,2021-12-13,1707,1157
+India,2021-12-14,1154,1117
+India,2021-12-15,456,1016
+India,2021-12-16,710,1051
+India,2021-12-17,880,960
+India,2021-12-18,918,985
+India,2021-12-19,674,928
+India,2021-12-20,423,745
+India,2021-12-21,342,629
+India,2021-12-22,1069,716
+India,2021-12-23,1103,772
+India,2021-12-24,1287,830
+India,2021-12-25,586,783
+India,2021-12-26,796,800
+India,2021-12-27,942,875
+India,2021-12-28,866,949
+India,2021-12-29,438,859
+India,2021-12-30,900,830
+India,2021-12-31,800,761
+India,2022-01-01,771,787
+India,2022-01-02,1511,889
+India,2022-01-03,938,889
+India,2022-01-04,1056,916
+India,2022-01-05,542,931
+India,2022-01-06,848,923
+India,2022-01-07,923,941
+India,2022-01-08,1404,1031
+India,2022-01-09,577,898
+India,2022-01-10,752,871
+India,2022-01-11,1393,919
+India,2022-01-12,1127,1003
+India,2022-01-13,1214,1055
+India,2022-01-14,527,999
+India,2022-01-15,1215,972
+India,2022-01-16,1558,1112
+India,2022-01-17,985,1145
+India,2022-01-18,573,1028
+India,2022-01-19,930,1000
+India,2022-01-20,1188,996
+India,2022-01-21,392,977
+India,2022-01-22,696,903
+India,2022-01-23,695,779
+India,2022-01-24,823,756
+India,2022-01-25,849,796
+India,2022-01-26,1177,831
+India,2022-01-27,713,763
+India,2022-01-28,1389,906
+India,2022-01-29,1385,1004
+India,2022-01-30,685,1003
+India,2022-01-31,804,1000
+India,2022-02-01,1606,1108
+India,2022-02-02,1577,1165
+India,2022-02-03,950,1199
+India,2022-02-04,825,1118
+India,2022-02-05,358,972
+India,2022-02-06,1401,1074
+India,2022-02-07,590,1043
+India,2022-02-08,943,949
+India,2022-02-09,1733,971
+India,2022-02-10,728,939
+India,2022-02-11,1012,966
+India,2022-02-12,723,1018
+India,2022-02-13,1010,962
+India,2022-02-14,491,948
+India,2022-02-15,864,937
+India,2022-02-16,872,814
+India,2022-02-17,265,748
+India,2022-02-18,1174,771
+India,2022-02-19,580,750
+India,2022-02-20,936,740
+India,2022-02-21,1179,838
+India,2022-02-22,502,786
+India,2022-02-23,1348,854
+India,2022-02-24,1084,971
+India,2022-02-25,494,874
+India,2022-02-26,887,918
+India,2022-02-27,893,912
+India,2022-02-28,979,883
+India,2022-03-01,953,948
+India,2022-03-02,1236,932
+India,2022-03-03,822,894
+India,2022-03-04,449,888
+India,2022-03-05,543,839
+India,2022-03-06,1244,889
+India,2022-03-07,739,855
+India,2022-03-08,198,747
+India,2022-03-09,394,627
+India,2022-03-10,1326,699
+India,2022-03-11,688,733
+India,2022-03-12,515,729
+India,2022-03-13,406,609
+India,2022-03-14,423,564
+India,2022-03-15,1200,707
+India,2022-03-16,91,664
+India,2022-03-17,1234,651
+India,2022-03-18,1320,741
+India,2022-03-19,124,685
+India,2022-03-20,756,735
+India,2022-03-21,850,796
+India,2022-03-22,780,736
+India,2022-03-23,414,782
+India,2022-03-24,1384,804
+India,2022-03-25,1172,782
+India,2022-03-26,756,873
+India,2022-03-27,911,895
+India,2022-03-28,1018,919
+India,2022-03-29,1124,968
+India,2022-03-30,391,965
+India,2022-03-31,632,857
+India,2022-04-01,835,809
+India,2022-04-02,509,774
+India,2022-04-03,1371,840
+India,2022-04-04,875,819
+India,2022-04-05,1218,833
+India,2022-04-06,646,869
+India,2022-04-07,744,885
+India,2022-04-08,844,886
+India,2022-04-09,1047,963
+India,2022-04-10,1156,932
+India,2022-04-11,804,922
+India,2022-04-12,957,885
+India,2022-04-13,553,872
+India,2022-04-14,927,898
+India,2022-04-15,1189,947
+India,2022-04-16,654,891
+India,2022-04-17,814,842
+India,2022-04-18,102,742
+India,2022-04-19,310,649
+India,2022-04-20,1407,771
+India,2022-04-21,913,769
+India,2022-04-22,742,706
+India,2022-04-23,768,722
+India,2022-04-24,949,741
+India,2022-04-25,655,820
+India,2022-04-26,387,831
+India,2022-04-27,1282,813
+India,2022-04-28,1391,882
+India,2022-04-29,1234,952
+India,2022-04-30,1311,1029
+India,2022-05-01,546,972
+India,2022-05-02,1019,1024
+India,2022-05-03,310,1013
+India,2022-05-04,1500,1044
+India,2022-05-05,1426,1049
+India,2022-05-06,208,902
+India,2022-05-07,1462,924
+India,2022-05-08,1036,994
+India,2022-05-09,1487,1061
+India,2022-05-10,525,1092
+India,2022-05-11,182,903
+India,2022-05-12,343,749
+India,2022-05-13,871,843
+India,2022-05-14,970,773
+India,2022-05-15,880,751
+India,2022-05-16,783,650
+India,2022-05-17,624,664
+India,2022-05-18,1217,812
+India,2022-05-19,562,843
+India,2022-05-20,922,851
+India,2022-05-21,17,715
+India,2022-05-22,961,726
+India,2022-05-23,1064,766
+India,2022-05-24,992,819
+India,2022-05-25,694,744
+India,2022-05-26,771,774
+India,2022-05-27,444,706
+India,2022-05-28,488,773
+India,2022-05-29,1158,801
+India,2022-05-30,642,741
+India,2022-05-31,590,683
+India,2022-06-01,363,636
+India,2022-06-02,1248,704
+India,2022-06-03,483,710
+India,2022-06-04,1425,844
+India,2022-06-05,1200,850
+India,2022-06-06,457,823
+India,2022-06-07,932,872
+India,2022-06-08,863,944
+India,2022-06-09,923,897
+India,2022-06-10,508,901
+India,2022-06-11,297,740
+India,2022-06-12,878,694
+India,2022-06-13,602,714
+India,2022-06-14,755,689
+India,2022-06-15,643,658
+India,2022-06-16,1017,671
+India,2022-06-17,504,670
+India,2022-06-18,465,694
+India,2022-06-19,592,654
+India,2022-06-20,1040,716
+India,2022-06-21,248,644
+India,2022-06-22,1339,743
+India,2022-06-23,388,653
+India,2022-06-24,344,630
+India,2022-06-25,1014,709
+India,2022-06-26,1251,803
+India,2022-06-27,611,742
+India,2022-06-28,571,788
+India,2022-06-29,1024,743
+India,2022-06-30,575,770
+India,2022-07-01,750,828
+India,2022-07-02,585,766
+India,2022-07-03,374,641
+India,2022-07-04,1155,719
+India,2022-07-05,935,771
+India,2022-07-06,476,692
+India,2022-07-07,568,691
+India,2022-07-08,754,692
+India,2022-07-09,462,674
+India,2022-07-10,331,668
+India,2022-07-11,696,603
+India,2022-07-12,607,556
+India,2022-07-13,192,515
+India,2022-07-14,769,544
+India,2022-07-15,587,520
+India,2022-07-16,789,567
+India,2022-07-17,360,571
+India,2022-07-18,970,610
+India,2022-07-19,418,583
+India,2022-07-20,903,685
+India,2022-07-21,760,683
+India,2022-07-22,806,715
+India,2022-07-23,626,691
+India,2022-07-24,340,689
+India,2022-07-25,1035,698
+India,2022-07-26,607,725
+India,2022-07-27,943,731
+India,2022-07-28,643,714
+India,2022-07-29,99,613
+India,2022-07-30,282,564
+India,2022-07-31,456,580
+India,2022-08-01,1050,582
+India,2022-08-02,651,589
+India,2022-08-03,795,568
+India,2022-08-04,939,610
+India,2022-08-05,1405,796
+India,2022-08-06,1076,910
+India,2022-08-07,748,952
+India,2022-08-08,631,892
+India,2022-08-09,1092,955
+India,2022-08-10,1203,1013
+India,2022-08-11,903,1008
+India,2022-08-12,894,935
+India,2022-08-13,1032,929
+India,2022-08-14,885,948
+India,2022-08-15,1099,1015
+India,2022-08-16,819,976
+India,2022-08-17,691,903
+India,2022-08-18,832,893
+India,2022-08-19,666,860
+India,2022-08-20,748,820
+India,2022-08-21,690,792
+India,2022-08-22,320,680
+India,2022-08-23,1254,743
+India,2022-08-24,221,675
+India,2022-08-25,305,600
+India,2022-08-26,1105,663
+India,2022-08-27,0,556
+India,2022-08-28,755,565
+India,2022-08-29,809,635
+India,2022-08-30,872,581
+India,2022-08-31,736,654
+India,2022-09-01,335,658
+India,2022-09-02,1124,661
+India,2022-09-03,1181,830
+India,2022-09-04,958,859
+India,2022-09-05,272,782
+India,2022-09-06,330,705
+India,2022-09-07,993,741
+India,2022-09-08,771,804
+India,2022-09-09,697,743
+India,2022-09-10,954,710
+India,2022-09-11,1154,738
+India,2022-09-12,479,768
+India,2022-09-13,339,769
+India,2022-09-14,391,683
+India,2022-09-15,920,704
+India,2022-09-16,940,739
+India,2022-09-17,250,639
+India,2022-09-18,1360,668
+India,2022-09-19,294,642
+India,2022-09-20,2,593
+India,2022-09-21,823,655
+India,2022-09-22,675,620
+India,2022-09-23,296,528
+India,2022-09-24,916,623
+India,2022-09-25,1033,577
+India,2022-09-26,832,653
+India,2022-09-27,312,698
+India,2022-09-28,863,703
+India,2022-09-29,496,678
+India,2022-09-30,824,753
+India,2022-10-01,504,694
+India,2022-10-02,592,631
+India,2022-10-03,95,526
+India,2022-10-04,592,566
+India,2022-10-05,494,513
+India,2022-10-06,311,487
+India,2022-10-07,1125,530
+India,2022-10-08,254,494
+India,2022-10-09,1244,587
+India,2022-10-10,594,659
+India,2022-10-11,763,683
+India,2022-10-12,1005,756
+India,2022-10-13,963,849
+India,2022-10-14,747,795
+India,2022-10-15,1207,931
+India,2022-10-16,169,778
+India,2022-10-17,174,718
+India,2022-10-18,874,734
+India,2022-10-19,175,615
+India,2022-10-20,1046,627
+India,2022-10-21,740,626
+India,2022-10-22,693,553
+India,2022-10-23,1466,738
+India,2022-10-24,1435,918
+India,2022-10-25,976,933
+India,2022-10-26,593,992
+India,2022-10-27,865,966
+India,2022-10-28,1057,1012
+India,2022-10-29,263,950
+India,2022-10-30,492,811
+India,2022-10-31,607,693
+India,2022-11-01,136,573
+India,2022-11-02,772,598
+India,2022-11-03,799,589
+India,2022-11-04,404,496
+India,2022-11-05,274,497
+India,2022-11-06,705,528
+India,2022-11-07,228,474
+India,2022-11-08,1109,613
+India,2022-11-09,781,614
+India,2022-11-10,825,618
+India,2022-11-11,1027,707
+India,2022-11-12,631,758
+India,2022-11-13,446,721
+India,2022-11-14,333,736
+India,2022-11-15,562,657
+India,2022-11-16,363,598
+India,2022-11-17,817,597
+India,2022-11-18,845,571
+India,2022-11-19,651,573
+India,2022-11-20,984,650
+India,2022-11-21,803,717
+India,2022-11-22,129,656
+India,2022-11-23,1366,799
+India,2022-11-24,333,730
+India,2022-11-25,48,616
+India,2022-11-26,380,577
+India,2022-11-27,743,543
+India,2022-11-28,307,472
+India,2022-11-29,295,496
+India,2022-11-30,1140,463
+India,2022-12-01,1025,562
+India,2022-12-02,749,662
+India,2022-12-03,799,722
+India,2022-12-04,848,737
+India,2022-12-05,174,718
+India,2022-12-06,499,747
+India,2022-12-07,354,635
+India,2022-12-08,709,590
+India,2022-12-09,1234,659
+India,2022-12-10,829,663
+India,2022-12-11,0,542
+India,2022-12-12,1007,661
+India,2022-12-13,503,662
+India,2022-12-14,539,688
+India,2022-12-15,1131,749
+India,2022-12-16,11,574
+India,2022-12-17,500,527
+India,2022-12-18,912,657
+India,2022-12-19,525,588
+India,2022-12-20,163,540
+India,2022-12-21,466,529
+India,2022-12-22,1199,539
+India,2022-12-23,145,558
+India,2022-12-24,825,605
+India,2022-12-25,971,613
+India,2022-12-26,1052,688
+India,2022-12-27,484,734
+India,2022-12-28,1035,815
+India,2022-12-29,238,678
+India,2022-12-30,874,782
+India,2022-12-31,441,727
+India,2023-01-01,166,612
+India,2023-01-02,744,568
+India,2023-01-03,244,534
+India,2023-01-04,219,418
+India,2023-01-05,163,407
+India,2023-01-06,1054,433
+India,2023-01-07,422,430
+India,2023-01-08,849,527
+India,2023-01-09,734,526
+India,2023-01-10,744,597
+India,2023-01-11,596,651
+India,2023-01-12,1416,830
+India,2023-01-13,713,782
+India,2023-01-14,851,843
+India,2023-01-15,530,797
+India,2023-01-16,1124,853
+India,2023-01-17,824,864
+India,2023-01-18,1014,924
+India,2023-01-19,629,812
+India,2023-01-20,1005,853
+India,2023-01-21,49,739
+India,2023-01-22,279,703
+India,2023-01-23,422,603
+India,2023-01-24,1363,680
+India,2023-01-25,1167,702
+India,2023-01-26,498,683
+India,2023-01-27,868,663
+India,2023-01-28,874,781
+India,2023-01-29,115,758
+India,2023-01-30,623,786
+India,2023-01-31,549,670
+India,2023-02-01,371,556
+India,2023-02-02,688,584
+India,2023-02-03,494,530
+India,2023-02-04,1431,610
+India,2023-02-05,1398,793
+India,2023-02-06,660,798
+India,2023-02-07,1579,945
+India,2023-02-08,148,914
+India,2023-02-09,805,930
+India,2023-02-10,580,943
+India,2023-02-11,492,808
+India,2023-02-12,80,620
+India,2023-02-13,991,667
+India,2023-02-14,1058,593
+India,2023-02-15,81,583
+India,2023-02-16,1043,617
+India,2023-02-17,250,570
+India,2023-02-18,292,542
+India,2023-02-19,514,604
+India,2023-02-20,540,539
+India,2023-02-21,402,446
+India,2023-02-22,496,505
+India,2023-02-23,777,467
+India,2023-02-24,1112,590
+India,2023-02-25,844,669
+India,2023-02-26,527,671
+India,2023-02-27,780,705
+India,2023-02-28,327,694
+India,2023-03-01,1028,770
+Brazil,2019-12-01,906,906
+Brazil,2019-12-02,1027,966
+Brazil,2019-12-03,996,976
+Brazil,2019-12-04,841,942
+Brazil,2019-12-05,978,949
+Brazil,2019-12-06,347,849
+Brazil,2019-12-07,1085,882
+Brazil,2019-12-08,982,893
+Brazil,2019-12-09,763,856
+Brazil,2019-12-10,955,850
+Brazil,2019-12-11,754,837
+Brazil,2019-12-12,151,719
+Brazil,2019-12-13,1180,838
+Brazil,2019-12-14,200,712
+Brazil,2019-12-15,771,682
+Brazil,2019-12-16,848,694
+Brazil,2019-12-17,1045,707
+Brazil,2019-12-18,1644,834
+Brazil,2019-12-19,890,939
+Brazil,2019-12-20,344,820
+Brazil,2019-12-21,526,866
+Brazil,2019-12-22,1027,903
+Brazil,2019-12-23,1134,944
+Brazil,2019-12-24,912,925
+Brazil,2019-12-25,1007,834
+Brazil,2019-12-26,1128,868
+Brazil,2019-12-27,405,877
+Brazil,2019-12-28,831,920
+Brazil,2019-12-29,991,915
+Brazil,2019-12-30,121,770
+Brazil,2019-12-31,560,720
+Brazil,2020-01-01,363,628
+Brazil,2020-01-02,602,553
+Brazil,2020-01-03,995,637
+Brazil,2020-01-04,283,559
+Brazil,2020-01-05,725,521
+Brazil,2020-01-06,816,620
+Brazil,2020-01-07,904,669
+Brazil,2020-01-08,1010,762
+Brazil,2020-01-09,873,800
+Brazil,2020-01-10,620,747
+Brazil,2020-01-11,656,800
+Brazil,2020-01-12,384,751
+Brazil,2020-01-13,778,746
+Brazil,2020-01-14,149,638
+Brazil,2020-01-15,366,546
+Brazil,2020-01-16,1691,663
+Brazil,2020-01-17,844,695
+Brazil,2020-01-18,800,716
+Brazil,2020-01-19,709,762
+Brazil,2020-01-20,874,776
+Brazil,2020-01-21,1211,927
+Brazil,2020-01-22,740,981
+Brazil,2020-01-23,461,805
+Brazil,2020-01-24,725,788
+Brazil,2020-01-25,372,727
+Brazil,2020-01-26,1116,785
+Brazil,2020-01-27,1030,807
+Brazil,2020-01-28,680,732
+Brazil,2020-01-29,931,759
+Brazil,2020-01-30,234,726
+Brazil,2020-01-31,165,646
+Brazil,2020-02-01,455,658
+Brazil,2020-02-02,740,605
+Brazil,2020-02-03,229,490
+Brazil,2020-02-04,1125,554
+Brazil,2020-02-05,1040,569
+Brazil,2020-02-06,496,607
+Brazil,2020-02-07,959,720
+Brazil,2020-02-08,392,711
+Brazil,2020-02-09,820,723
+Brazil,2020-02-10,624,779
+Brazil,2020-02-11,6,619
+Brazil,2020-02-12,687,569
+Brazil,2020-02-13,984,638
+Brazil,2020-02-14,1012,646
+Brazil,2020-02-15,531,666
+Brazil,2020-02-16,813,665
+Brazil,2020-02-17,1473,786
+Brazil,2020-02-18,489,855
+Brazil,2020-02-19,789,870
+Brazil,2020-02-20,903,858
+Brazil,2020-02-21,748,820
+Brazil,2020-02-22,1390,943
+Brazil,2020-02-23,957,964
+Brazil,2020-02-24,346,803
+Brazil,2020-02-25,1070,886
+Brazil,2020-02-26,581,856
+Brazil,2020-02-27,410,786
+Brazil,2020-02-28,977,818
+Brazil,2020-02-29,715,722
+Brazil,2020-03-01,432,647
+Brazil,2020-03-02,642,689
+Brazil,2020-03-03,1312,724
+Brazil,2020-03-04,429,702
+Brazil,2020-03-05,793,757
+Brazil,2020-03-06,1535,836
+Brazil,2020-03-07,1024,881
+Brazil,2020-03-08,427,880
+Brazil,2020-03-09,1091,944
+Brazil,2020-03-10,1231,932
+Brazil,2020-03-11,497,942
+Brazil,2020-03-12,1198,1000
+Brazil,2020-03-13,464,847
+Brazil,2020-03-14,12,702
+Brazil,2020-03-15,507,714
+Brazil,2020-03-16,569,639
+Brazil,2020-03-17,1026,610
+Brazil,2020-03-18,368,592
+Brazil,2020-03-19,714,522
+Brazil,2020-03-20,664,551
+Brazil,2020-03-21,517,623
+Brazil,2020-03-22,277,590
+Brazil,2020-03-23,828,627
+Brazil,2020-03-24,448,545
+Brazil,2020-03-25,537,569
+Brazil,2020-03-26,828,585
+Brazil,2020-03-27,706,591
+Brazil,2020-03-28,791,630
+Brazil,2020-03-29,629,681
+Brazil,2020-03-30,1410,764
+Brazil,2020-03-31,658,794
+Brazil,2020-04-01,94,730
+Brazil,2020-04-02,801,727
+Brazil,2020-04-03,1215,799
+Brazil,2020-04-04,573,768
+Brazil,2020-04-05,603,764
+Brazil,2020-04-06,819,680
+Brazil,2020-04-07,217,617
+Brazil,2020-04-08,922,735
+Brazil,2020-04-09,652,714
+Brazil,2020-04-10,680,638
+Brazil,2020-04-11,114,572
+Brazil,2020-04-12,759,594
+Brazil,2020-04-13,187,504
+Brazil,2020-04-14,658,567
+Brazil,2020-04-15,331,483
+Brazil,2020-04-16,1032,537
+Brazil,2020-04-17,564,520
+Brazil,2020-04-18,1102,661
+Brazil,2020-04-19,811,669
+Brazil,2020-04-20,521,717
+Brazil,2020-04-21,882,749
+Brazil,2020-04-22,509,774
+Brazil,2020-04-23,787,739
+Brazil,2020-04-24,443,722
+Brazil,2020-04-25,821,682
+Brazil,2020-04-26,373,619
+Brazil,2020-04-27,1261,725
+Brazil,2020-04-28,1066,751
+Brazil,2020-04-29,956,815
+Brazil,2020-04-30,382,757
+Brazil,2020-05-01,482,763
+Brazil,2020-05-02,534,722
+Brazil,2020-05-03,998,811
+Brazil,2020-05-04,241,665
+Brazil,2020-05-05,1298,698
+Brazil,2020-05-06,747,668
+Brazil,2020-05-07,1048,764
+Brazil,2020-05-08,810,810
+Brazil,2020-05-09,794,848
+Brazil,2020-05-10,468,772
+Brazil,2020-05-11,507,810
+Brazil,2020-05-12,751,732
+Brazil,2020-05-13,797,739
+Brazil,2020-05-14,360,641
+Brazil,2020-05-15,924,657
+Brazil,2020-05-16,411,602
+Brazil,2020-05-17,780,647
+Brazil,2020-05-18,868,698
+Brazil,2020-05-19,204,620
+Brazil,2020-05-20,205,536
+Brazil,2020-05-21,104,499
+Brazil,2020-05-22,470,434
+Brazil,2020-05-23,405,433
+Brazil,2020-05-24,593,407
+Brazil,2020-05-25,618,371
+Brazil,2020-05-26,888,469
+Brazil,2020-05-27,528,515
+Brazil,2020-05-28,571,581
+Brazil,2020-05-29,112,530
+Brazil,2020-05-30,526,548
+Brazil,2020-05-31,1318,651
+Brazil,2020-06-01,1145,726
+Brazil,2020-06-02,478,668
+Brazil,2020-06-03,1174,760
+Brazil,2020-06-04,1228,854
+Brazil,2020-06-05,631,928
+Brazil,2020-06-06,1223,1028
+Brazil,2020-06-07,470,907
+Brazil,2020-06-08,1026,890
+Brazil,2020-06-09,290,863
+Brazil,2020-06-10,392,751
+Brazil,2020-06-11,1146,739
+Brazil,2020-06-12,986,790
+Brazil,2020-06-13,732,720
+Brazil,2020-06-14,743,759
+Brazil,2020-06-15,1047,762
+Brazil,2020-06-16,1057,871
+Brazil,2020-06-17,1108,974
+Brazil,2020-06-18,461,876
+Brazil,2020-06-19,1185,904
+Brazil,2020-06-20,1316,988
+Brazil,2020-06-21,760,990
+Brazil,2020-06-22,564,921
+Brazil,2020-06-23,352,820
+Brazil,2020-06-24,562,742
+Brazil,2020-06-25,1016,822
+Brazil,2020-06-26,283,693
+Brazil,2020-06-27,174,530
+Brazil,2020-06-28,621,510
+Brazil,2020-06-29,1360,624
+Brazil,2020-06-30,524,648
+Brazil,2020-07-01,802,682
+Brazil,2020-07-02,944,672
+Brazil,2020-07-03,872,756
+Brazil,2020-07-04,445,795
+Brazil,2020-07-05,688,805
+Brazil,2020-07-06,928,743
+Brazil,2020-07-07,1080,822
+Brazil,2020-07-08,484,777
+Brazil,2020-07-09,912,772
+Brazil,2020-07-10,474,715
+Brazil,2020-07-11,507,724
+Brazil,2020-07-12,960,763
+Brazil,2020-07-13,280,671
+Brazil,2020-07-14,1098,673
+Brazil,2020-07-15,1205,776
+Brazil,2020-07-16,852,768
+Brazil,2020-07-17,1077,854
+Brazil,2020-07-18,1380,978
+Brazil,2020-07-19,526,916
+Brazil,2020-07-20,320,922
+Brazil,2020-07-21,1526,983
+Brazil,2020-07-22,705,912
+Brazil,2020-07-23,714,892
+Brazil,2020-07-24,243,773
+Brazil,2020-07-25,206,605
+Brazil,2020-07-26,1161,696
+Brazil,2020-07-27,208,680
+Brazil,2020-07-28,659,556
+Brazil,2020-07-29,1054,606
+Brazil,2020-07-30,522,579
+Brazil,2020-07-31,285,585
+Brazil,2020-08-01,874,680
+Brazil,2020-08-02,275,553
+Brazil,2020-08-03,415,583
+Brazil,2020-08-04,20,492
+Brazil,2020-08-05,722,444
+Brazil,2020-08-06,848,491
+Brazil,2020-08-07,192,478
+Brazil,2020-08-08,341,401
+Brazil,2020-08-09,439,425
+Brazil,2020-08-10,221,397
+Brazil,2020-08-11,319,440
+Brazil,2020-08-12,118,354
+Brazil,2020-08-13,953,369
+Brazil,2020-08-14,217,372
+Brazil,2020-08-15,0,323
+Brazil,2020-08-16,910,391
+Brazil,2020-08-17,533,435
+Brazil,2020-08-18,684,487
+Brazil,2020-08-19,330,518
+Brazil,2020-08-20,941,516
+Brazil,2020-08-21,455,550
+Brazil,2020-08-22,1122,710
+Brazil,2020-08-23,868,704
+Brazil,2020-08-24,410,687
+Brazil,2020-08-25,710,690
+Brazil,2020-08-26,467,710
+Brazil,2020-08-27,1408,777
+Brazil,2020-08-28,428,773
+Brazil,2020-08-29,452,677
+Brazil,2020-08-30,1133,715
+Brazil,2020-08-31,541,734
+Brazil,2020-09-01,660,727
+Brazil,2020-09-02,141,680
+Brazil,2020-09-03,675,575
+Brazil,2020-09-04,952,650
+Brazil,2020-09-05,866,709
+Brazil,2020-09-06,629,637
+Brazil,2020-09-07,441,623
+Brazil,2020-09-08,242,563
+Brazil,2020-09-09,1149,707
+Brazil,2020-09-10,1434,816
+Brazil,2020-09-11,0,680
+Brazil,2020-09-12,840,676
+Brazil,2020-09-13,769,696
+Brazil,2020-09-14,732,738
+Brazil,2020-09-15,1052,853
+Brazil,2020-09-16,195,717
+Brazil,2020-09-17,234,546
+Brazil,2020-09-18,586,629
+Brazil,2020-09-19,187,536
+Brazil,2020-09-20,1219,600
+Brazil,2020-09-21,643,588
+Brazil,2020-09-22,246,472
+Brazil,2020-09-23,571,526
+Brazil,2020-09-24,848,614
+Brazil,2020-09-25,750,637
+Brazil,2020-09-26,1111,769
+Brazil,2020-09-27,1098,752
+Brazil,2020-09-28,842,780
+Brazil,2020-09-29,714,847
+Brazil,2020-09-30,817,882
+Brazil,2020-10-01,545,839
+Brazil,2020-10-02,1116,891
+Brazil,2020-10-03,571,814
+Brazil,2020-10-04,507,730
+Brazil,2020-10-05,611,697
+Brazil,2020-10-06,816,711
+Brazil,2020-10-07,1301,781
+Brazil,2020-10-08,335,751
+Brazil,2020-10-09,0,591
+Brazil,2020-10-10,496,580
+Brazil,2020-10-11,976,647
+Brazil,2020-10-12,299,603
+Brazil,2020-10-13,308,530
+Brazil,2020-10-14,645,437
+Brazil,2020-10-15,563,469
+Brazil,2020-10-16,56,477
+Brazil,2020-10-17,1063,558
+Brazil,2020-10-18,730,523
+Brazil,2020-10-19,626,570
+Brazil,2020-10-20,351,576
+Brazil,2020-10-21,469,551
+Brazil,2020-10-22,1275,652
+Brazil,2020-10-23,767,754
+Brazil,2020-10-24,922,734
+Brazil,2020-10-25,390,685
+Brazil,2020-10-26,522,670
+Brazil,2020-10-27,890,747
+Brazil,2020-10-28,263,718
+Brazil,2020-10-29,1056,687
+Brazil,2020-10-30,258,614
+Brazil,2020-10-31,168,506
+Brazil,2020-11-01,116,467
+Brazil,2020-11-02,302,436
+Brazil,2020-11-03,611,396
+Brazil,2020-11-04,0,358
+Brazil,2020-11-05,1053,358
+Brazil,2020-11-06,158,344
+Brazil,2020-11-07,281,360
+Brazil,2020-11-08,441,406
+Brazil,2020-11-09,347,413
+Brazil,2020-11-10,379,379
+Brazil,2020-11-11,593,464
+Brazil,2020-11-12,946,449
+Brazil,2020-11-13,836,546
+Brazil,2020-11-14,651,599
+Brazil,2020-11-15,1098,692
+Brazil,2020-11-16,194,671
+Brazil,2020-11-17,986,757
+Brazil,2020-11-18,416,732
+Brazil,2020-11-19,732,701
+Brazil,2020-11-20,0,582
+Brazil,2020-11-21,752,596
+Brazil,2020-11-22,963,577
+Brazil,2020-11-23,346,599
+Brazil,2020-11-24,540,535
+Brazil,2020-11-25,1112,635
+Brazil,2020-11-26,970,669
+Brazil,2020-11-27,644,761
+Brazil,2020-11-28,589,737
+Brazil,2020-11-29,384,655
+Brazil,2020-11-30,1320,794
+Brazil,2020-12-01,330,764
+Brazil,2020-12-02,161,628
+Brazil,2020-12-03,1097,646
+Brazil,2020-12-04,596,639
+Brazil,2020-12-05,883,681
+Brazil,2020-12-06,1075,780
+Brazil,2020-12-07,751,699
+Brazil,2020-12-08,1049,801
+Brazil,2020-12-09,164,802
+Brazil,2020-12-10,114,661
+Brazil,2020-12-11,1136,738
+Brazil,2020-12-12,277,652
+Brazil,2020-12-13,1326,688
+Brazil,2020-12-14,0,580
+Brazil,2020-12-15,1032,578
+Brazil,2020-12-16,533,631
+Brazil,2020-12-17,536,691
+Brazil,2020-12-18,449,593
+Brazil,2020-12-19,1052,704
+Brazil,2020-12-20,488,584
+Brazil,2020-12-21,866,708
+Brazil,2020-12-22,948,696
+Brazil,2020-12-23,591,704
+Brazil,2020-12-24,871,752
+Brazil,2020-12-25,506,760
+Brazil,2020-12-26,859,732
+Brazil,2020-12-27,497,734
+Brazil,2020-12-28,318,655
+Brazil,2020-12-29,707,621
+Brazil,2020-12-30,97,550
+Brazil,2020-12-31,260,463
+Brazil,2021-01-01,409,449
+Brazil,2021-01-02,540,404
+Brazil,2021-01-03,1106,491
+Brazil,2021-01-04,775,556
+Brazil,2021-01-05,253,491
+Brazil,2021-01-06,1070,630
+Brazil,2021-01-07,519,667
+Brazil,2021-01-08,732,713
+Brazil,2021-01-09,1293,821
+Brazil,2021-01-10,1097,819
+Brazil,2021-01-11,933,842
+Brazil,2021-01-12,507,878
+Brazil,2021-01-13,1055,876
+Brazil,2021-01-14,654,895
+Brazil,2021-01-15,1271,972
+Brazil,2021-01-16,1121,948
+Brazil,2021-01-17,911,921
+Brazil,2021-01-18,472,855
+Brazil,2021-01-19,184,809
+Brazil,2021-01-20,112,675
+Brazil,2021-01-21,398,638
+Brazil,2021-01-22,973,595
+Brazil,2021-01-23,495,506
+Brazil,2021-01-24,872,500
+Brazil,2021-01-25,1154,598
+Brazil,2021-01-26,156,594
+Brazil,2021-01-27,920,709
+Brazil,2021-01-28,293,694
+Brazil,2021-01-29,670,651
+Brazil,2021-01-30,999,723
+Brazil,2021-01-31,151,620
+Brazil,2021-02-01,455,520
+Brazil,2021-02-02,947,633
+Brazil,2021-02-03,37,507
+Brazil,2021-02-04,674,561
+Brazil,2021-02-05,1075,619
+Brazil,2021-02-06,972,615
+Brazil,2021-02-07,831,713
+Brazil,2021-02-08,568,729
+Brazil,2021-02-09,335,641
+Brazil,2021-02-10,232,669
+Brazil,2021-02-11,638,664
+Brazil,2021-02-12,205,540
+Brazil,2021-02-13,363,453
+Brazil,2021-02-14,1138,497
+Brazil,2021-02-15,443,479
+Brazil,2021-02-16,820,548
+Brazil,2021-02-17,1042,664
+Brazil,2021-02-18,238,607
+Brazil,2021-02-19,523,652
+Brazil,2021-02-20,170,624
+Brazil,2021-02-21,446,526
+Brazil,2021-02-22,337,510
+Brazil,2021-02-23,581,476
+Brazil,2021-02-24,1146,491
+Brazil,2021-02-25,241,492
+Brazil,2021-02-26,531,493
+Brazil,2021-02-27,1278,651
+Brazil,2021-02-28,474,655
+Brazil,2021-03-01,219,638
+Brazil,2021-03-02,822,673
+Brazil,2021-03-03,780,620
+Brazil,2021-03-04,1138,748
+Brazil,2021-03-05,1337,864
+Brazil,2021-03-06,476,749
+Brazil,2021-03-07,343,730
+Brazil,2021-03-08,713,801
+Brazil,2021-03-09,934,817
+Brazil,2021-03-10,654,799
+Brazil,2021-03-11,95,650
+Brazil,2021-03-12,236,493
+Brazil,2021-03-13,342,473
+Brazil,2021-03-14,596,510
+Brazil,2021-03-15,348,457
+Brazil,2021-03-16,838,444
+Brazil,2021-03-17,957,487
+Brazil,2021-03-18,1083,628
+Brazil,2021-03-19,797,708
+Brazil,2021-03-20,489,729
+Brazil,2021-03-21,724,748
+Brazil,2021-03-22,247,733
+Brazil,2021-03-23,1118,773
+Brazil,2021-03-24,300,679
+Brazil,2021-03-25,1100,682
+Brazil,2021-03-26,1160,734
+Brazil,2021-03-27,631,754
+Brazil,2021-03-28,0,650
+Brazil,2021-03-29,236,649
+Brazil,2021-03-30,956,626
+Brazil,2021-03-31,698,683
+Brazil,2021-04-01,226,558
+Brazil,2021-04-02,79,403
+Brazil,2021-04-03,483,382
+Brazil,2021-04-04,165,406
+Brazil,2021-04-05,786,484
+Brazil,2021-04-06,480,416
+Brazil,2021-04-07,832,435
+Brazil,2021-04-08,483,472
+Brazil,2021-04-09,792,574
+Brazil,2021-04-10,436,567
+Brazil,2021-04-11,51,551
+Brazil,2021-04-12,430,500
+Brazil,2021-04-13,1016,577
+Brazil,2021-04-14,942,592
+Brazil,2021-04-15,1077,677
+Brazil,2021-04-16,335,612
+Brazil,2021-04-17,783,662
+Brazil,2021-04-18,987,795
+Brazil,2021-04-19,373,787
+Brazil,2021-04-20,253,678
+Brazil,2021-04-21,657,637
+Brazil,2021-04-22,665,579
+Brazil,2021-04-23,300,574
+Brazil,2021-04-24,561,542
+Brazil,2021-04-25,442,464
+Brazil,2021-04-26,431,472
+Brazil,2021-04-27,506,508
+Brazil,2021-04-28,840,535
+Brazil,2021-04-29,551,518
+Brazil,2021-04-30,341,524
+Brazil,2021-05-01,268,482
+Brazil,2021-05-02,319,465
+Brazil,2021-05-03,113,419
+Brazil,2021-05-04,887,474
+Brazil,2021-05-05,465,420
+Brazil,2021-05-06,929,474
+Brazil,2021-05-07,1004,569
+Brazil,2021-05-08,448,595
+Brazil,2021-05-09,260,586
+Brazil,2021-05-10,314,615
+Brazil,2021-05-11,663,583
+Brazil,2021-05-12,624,606
+Brazil,2021-05-13,381,527
+Brazil,2021-05-14,336,432
+Brazil,2021-05-15,659,462
+Brazil,2021-05-16,271,464
+Brazil,2021-05-17,723,522
+Brazil,2021-05-18,525,502
+Brazil,2021-05-19,130,432
+Brazil,2021-05-20,68,387
+Brazil,2021-05-21,299,382
+Brazil,2021-05-22,522,362
+Brazil,2021-05-23,63,332
+Brazil,2021-05-24,333,277
+Brazil,2021-05-25,848,323
+Brazil,2021-05-26,1129,466
+Brazil,2021-05-27,528,531
+Brazil,2021-05-28,891,616
+Brazil,2021-05-29,479,610
+Brazil,2021-05-30,995,743
+Brazil,2021-05-31,559,775
+Brazil,2021-06-01,612,741
+Brazil,2021-06-02,312,625
+Brazil,2021-06-03,496,620
+Brazil,2021-06-04,1145,656
+Brazil,2021-06-05,1167,755
+Brazil,2021-06-06,922,744
+Brazil,2021-06-07,566,745
+Brazil,2021-06-08,686,756
+Brazil,2021-06-09,278,751
+Brazil,2021-06-10,1063,832
+Brazil,2021-06-11,1338,860
+Brazil,2021-06-12,0,693
+Brazil,2021-06-13,1228,737
+Brazil,2021-06-14,246,691
+Brazil,2021-06-15,1132,755
+Brazil,2021-06-16,239,749
+Brazil,2021-06-17,510,670
+Brazil,2021-06-18,792,592
+Brazil,2021-06-19,977,732
+Brazil,2021-06-20,524,631
+Brazil,2021-06-21,797,710
+Brazil,2021-06-22,364,600
+Brazil,2021-06-23,413,625
+Brazil,2021-06-24,335,600
+Brazil,2021-06-25,804,602
+Brazil,2021-06-26,575,544
+Brazil,2021-06-27,1031,617
+Brazil,2021-06-28,791,616
+Brazil,2021-06-29,586,647
+Brazil,2021-06-30,862,712
+Brazil,2021-07-01,604,750
+Brazil,2021-07-02,1200,807
+Brazil,2021-07-03,929,857
+Brazil,2021-07-04,427,771
+Brazil,2021-07-05,122,675
+Brazil,2021-07-06,119,609
+Brazil,2021-07-07,0,485
+Brazil,2021-07-08,710,501
+Brazil,2021-07-09,412,388
+Brazil,2021-07-10,587,339
+Brazil,2021-07-11,375,332
+Brazil,2021-07-12,450,379
+Brazil,2021-07-13,1053,512
+Brazil,2021-07-14,101,526
+Brazil,2021-07-15,459,491
+Brazil,2021-07-16,1242,609
+Brazil,2021-07-17,552,604
+Brazil,2021-07-18,369,603
+Brazil,2021-07-19,599,625
+Brazil,2021-07-20,1112,633
+Brazil,2021-07-21,183,645
+Brazil,2021-07-22,178,605
+Brazil,2021-07-23,177,452
+Brazil,2021-07-24,522,448
+Brazil,2021-07-25,690,494
+Brazil,2021-07-26,108,424
+Brazil,2021-07-27,791,378
+Brazil,2021-07-28,332,399
+Brazil,2021-07-29,848,495
+Brazil,2021-07-30,1298,655
+Brazil,2021-07-31,7,582
+Brazil,2021-08-01,798,597
+Brazil,2021-08-02,1143,745
+Brazil,2021-08-03,886,758
+Brazil,2021-08-04,1043,860
+Brazil,2021-08-05,982,879
+Brazil,2021-08-06,304,737
+Brazil,2021-08-07,177,761
+Brazil,2021-08-08,1086,803
+Brazil,2021-08-09,1224,814
+Brazil,2021-08-10,244,722
+Brazil,2021-08-11,1092,729
+Brazil,2021-08-12,579,672
+Brazil,2021-08-13,236,662
+Brazil,2021-08-14,187,664
+Brazil,2021-08-15,487,578
+Brazil,2021-08-16,256,440
+Brazil,2021-08-17,1060,556
+Brazil,2021-08-18,138,420
+Brazil,2021-08-19,534,414
+Brazil,2021-08-20,674,476
+Brazil,2021-08-21,333,497
+Brazil,2021-08-22,507,500
+Brazil,2021-08-23,354,514
+Brazil,2021-08-24,1051,513
+Brazil,2021-08-25,408,551
+Brazil,2021-08-26,64,484
+Brazil,2021-08-27,107,403
+Brazil,2021-08-28,472,423
+Brazil,2021-08-29,756,458
+Brazil,2021-08-30,970,546
+Brazil,2021-08-31,782,508
+Brazil,2021-09-01,924,582
+Brazil,2021-09-02,399,630
+Brazil,2021-09-03,335,662
+Brazil,2021-09-04,1024,741
+Brazil,2021-09-05,32,638
+Brazil,2021-09-06,386,554
+Brazil,2021-09-07,329,489
+Brazil,2021-09-08,0,357
+Brazil,2021-09-09,298,343
+Brazil,2021-09-10,605,382
+Brazil,2021-09-11,0,235
+Brazil,2021-09-12,623,320
+Brazil,2021-09-13,537,341
+Brazil,2021-09-14,319,340
+Brazil,2021-09-15,309,384
+Brazil,2021-09-16,567,422
+Brazil,2021-09-17,1201,508
+Brazil,2021-09-18,930,640
+Brazil,2021-09-19,244,586
+Brazil,2021-09-20,0,510
+Brazil,2021-09-21,571,546
+Brazil,2021-09-22,169,526
+Brazil,2021-09-23,897,573
+Brazil,2021-09-24,225,433
+Brazil,2021-09-25,157,323
+Brazil,2021-09-26,237,322
+Brazil,2021-09-27,1204,494
+Brazil,2021-09-28,311,457
+Brazil,2021-09-29,364,485
+Brazil,2021-09-30,1235,533
+Brazil,2021-10-01,120,518
+Brazil,2021-10-02,229,528
+Brazil,2021-10-03,0,494
+Brazil,2021-10-04,717,425
+Brazil,2021-10-05,406,438
+Brazil,2021-10-06,669,482
+Brazil,2021-10-07,831,424
+Brazil,2021-10-08,1025,553
+Brazil,2021-10-09,354,571
+Brazil,2021-10-10,933,705
+Brazil,2021-10-11,200,631
+Brazil,2021-10-12,274,612
+Brazil,2021-10-13,1053,667
+Brazil,2021-10-14,366,600
+Brazil,2021-10-15,783,566
+Brazil,2021-10-16,612,603
+Brazil,2021-10-17,631,559
+Brazil,2021-10-18,567,612
+Brazil,2021-10-19,1314,760
+Brazil,2021-10-20,1144,773
+Brazil,2021-10-21,484,790
+Brazil,2021-10-22,1007,822
+Brazil,2021-10-23,638,826
+Brazil,2021-10-24,672,832
+Brazil,2021-10-25,355,802
+Brazil,2021-10-26,0,614
+Brazil,2021-10-27,0,450
+Brazil,2021-10-28,745,488
+Brazil,2021-10-29,1074,497
+Brazil,2021-10-30,451,471
+Brazil,2021-10-31,559,454
+Brazil,2021-11-01,766,513
+Brazil,2021-11-02,178,539
+Brazil,2021-11-03,966,677
+Brazil,2021-11-04,818,687
+Brazil,2021-11-05,1127,695
+Brazil,2021-11-06,488,700
+Brazil,2021-11-07,424,681
+Brazil,2021-11-08,332,619
+Brazil,2021-11-09,1248,771
+Brazil,2021-11-10,0,633
+Brazil,2021-11-11,635,607
+Brazil,2021-11-12,807,562
+Brazil,2021-11-13,13,494
+Brazil,2021-11-14,985,574
+Brazil,2021-11-15,61,535
+Brazil,2021-11-16,946,492
+Brazil,2021-11-17,494,563
+Brazil,2021-11-18,985,613
+Brazil,2021-11-19,418,557
+Brazil,2021-11-20,675,652
+Brazil,2021-11-21,966,649
+Brazil,2021-11-22,291,682
+Brazil,2021-11-23,337,595
+Brazil,2021-11-24,1274,706
+Brazil,2021-11-25,712,667
+Brazil,2021-11-26,982,748
+Brazil,2021-11-27,180,677
+Brazil,2021-11-28,22,542
+Brazil,2021-11-29,347,550
+Brazil,2021-11-30,719,605
+Brazil,2021-12-01,407,481
+Brazil,2021-12-02,765,488
+Brazil,2021-12-03,1034,496
+Brazil,2021-12-04,1039,619
+Brazil,2021-12-05,585,699
+Brazil,2021-12-06,145,670
+Brazil,2021-12-07,740,673
+Brazil,2021-12-08,594,700
+Brazil,2021-12-09,868,715
+Brazil,2021-12-10,898,695
+Brazil,2021-12-11,975,686
+Brazil,2021-12-12,971,741
+Brazil,2021-12-13,800,835
+Brazil,2021-12-14,348,779
+Brazil,2021-12-15,369,747
+Brazil,2021-12-16,287,664
+Brazil,2021-12-17,801,650
+Brazil,2021-12-18,828,629
+Brazil,2021-12-19,1243,668
+Brazil,2021-12-20,974,692
+Brazil,2021-12-21,220,674
+Brazil,2021-12-22,779,733
+Brazil,2021-12-23,75,702
+Brazil,2021-12-24,1046,737
+Brazil,2021-12-25,516,693
+Brazil,2021-12-26,1190,685
+Brazil,2021-12-27,440,609
+Brazil,2021-12-28,932,711
+Brazil,2021-12-29,80,611
+Brazil,2021-12-30,505,672
+Brazil,2021-12-31,734,628
+Brazil,2022-01-01,837,674
+Brazil,2022-01-02,13,505
+Brazil,2022-01-03,780,554
+Brazil,2022-01-04,947,556
+Brazil,2022-01-05,911,675
+Brazil,2022-01-06,633,693
+Brazil,2022-01-07,200,617
+Brazil,2022-01-08,626,587
+Brazil,2022-01-09,450,649
+Brazil,2022-01-10,220,569
+Brazil,2022-01-11,647,526
+Brazil,2022-01-12,1076,550
+Brazil,2022-01-13,884,586
+Brazil,2022-01-14,308,601
+Brazil,2022-01-15,544,589
+Brazil,2022-01-16,738,631
+Brazil,2022-01-17,391,655
+Brazil,2022-01-18,636,653
+Brazil,2022-01-19,454,565
+Brazil,2022-01-20,597,524
+Brazil,2022-01-21,908,609
+Brazil,2022-01-22,224,564
+Brazil,2022-01-23,243,493
+Brazil,2022-01-24,1101,594
+Brazil,2022-01-25,1075,657
+Brazil,2022-01-26,447,656
+Brazil,2022-01-27,1142,734
+Brazil,2022-01-28,0,604
+Brazil,2022-01-29,619,661
+Brazil,2022-01-30,952,762
+Brazil,2022-01-31,574,687
+Brazil,2022-02-01,322,579
+Brazil,2022-02-02,159,538
+Brazil,2022-02-03,592,459
+Brazil,2022-02-04,0,459
+Brazil,2022-02-05,398,428
+Brazil,2022-02-06,646,384
+Brazil,2022-02-07,731,406
+Brazil,2022-02-08,552,439
+Brazil,2022-02-09,100,431
+Brazil,2022-02-10,794,460
+Brazil,2022-02-11,755,568
+Brazil,2022-02-12,0,511
+Brazil,2022-02-13,725,522
+Brazil,2022-02-14,338,466
+Brazil,2022-02-15,392,443
+Brazil,2022-02-16,228,461
+Brazil,2022-02-17,449,412
+Brazil,2022-02-18,997,447
+Brazil,2022-02-19,875,572
+Brazil,2022-02-20,164,491
+Brazil,2022-02-21,770,553
+Brazil,2022-02-22,225,529
+Brazil,2022-02-23,634,587
+Brazil,2022-02-24,208,553
+Brazil,2022-02-25,0,410
+Brazil,2022-02-26,1122,446
+Brazil,2022-02-27,451,487
+Brazil,2022-02-28,238,411
+Brazil,2022-03-01,305,422
+Brazil,2022-03-02,517,405
+Brazil,2022-03-03,492,446
+Brazil,2022-03-04,1216,620
+Brazil,2022-03-05,670,555
+Brazil,2022-03-06,720,594
+Brazil,2022-03-07,908,689
+Brazil,2022-03-08,649,738
+Brazil,2022-03-09,743,771
+Brazil,2022-03-10,0,700
+Brazil,2022-03-11,0,527
+Brazil,2022-03-12,906,560
+Brazil,2022-03-13,862,581
+Brazil,2022-03-14,716,553
+Brazil,2022-03-15,184,487
+Brazil,2022-03-16,452,445
+Brazil,2022-03-17,296,488
+Brazil,2022-03-18,1141,651
+Brazil,2022-03-19,251,557
+Brazil,2022-03-20,588,518
+Brazil,2022-03-21,704,516
+Brazil,2022-03-22,756,598
+Brazil,2022-03-23,820,650
+Brazil,2022-03-24,187,635
+Brazil,2022-03-25,794,585
+Brazil,2022-03-26,689,648
+Brazil,2022-03-27,1067,716
+Brazil,2022-03-28,731,720
+Brazil,2022-03-29,607,699
+Brazil,2022-03-30,0,582
+Brazil,2022-03-31,724,658
+Brazil,2022-04-01,559,625
+Brazil,2022-04-02,724,630
+Brazil,2022-04-03,546,555
+Brazil,2022-04-04,404,509
+Brazil,2022-04-05,655,516
+Brazil,2022-04-06,799,630
+Brazil,2022-04-07,697,626
+Brazil,2022-04-08,991,688
+Brazil,2022-04-09,1045,733
+Brazil,2022-04-10,455,720
+Brazil,2022-04-11,1039,811
+Brazil,2022-04-12,137,737
+Brazil,2022-04-13,800,737
+Brazil,2022-04-14,263,675
+Brazil,2022-04-15,348,583
+Brazil,2022-04-16,136,454
+Brazil,2022-04-17,549,467
+Brazil,2022-04-18,1137,481
+Brazil,2022-04-19,379,516
+Brazil,2022-04-20,307,445
+Brazil,2022-04-21,359,459
+Brazil,2022-04-22,995,551
+Brazil,2022-04-23,324,578
+Brazil,2022-04-24,280,540
+Brazil,2022-04-25,774,488
+Brazil,2022-04-26,279,474
+Brazil,2022-04-27,505,502
+Brazil,2022-04-28,1387,649
+Brazil,2022-04-29,177,532
+Brazil,2022-04-30,750,593
+Brazil,2022-05-01,556,632
+Brazil,2022-05-02,88,534
+Brazil,2022-05-03,923,626
+Brazil,2022-05-04,769,664
+Brazil,2022-05-05,901,594
+Brazil,2022-05-06,1024,715
+Brazil,2022-05-07,506,681
+Brazil,2022-05-08,230,634
+Brazil,2022-05-09,833,740
+Brazil,2022-05-10,629,698
+Brazil,2022-05-11,854,711
+Brazil,2022-05-12,1058,733
+Brazil,2022-05-13,613,674
+Brazil,2022-05-14,334,650
+Brazil,2022-05-15,359,668
+Brazil,2022-05-16,279,589
+Brazil,2022-05-17,986,640
+Brazil,2022-05-18,162,541
+Brazil,2022-05-19,232,423
+Brazil,2022-05-20,563,416
+Brazil,2022-05-21,274,407
+Brazil,2022-05-22,0,356
+Brazil,2022-05-23,494,387
+Brazil,2022-05-24,1137,408
+Brazil,2022-05-25,457,451
+Brazil,2022-05-26,735,522
+Brazil,2022-05-27,1256,621
+Brazil,2022-05-28,606,669
+Brazil,2022-05-29,207,698
+Brazil,2022-05-30,805,743
+Brazil,2022-05-31,113,597
+Brazil,2022-06-01,491,601
+Brazil,2022-06-02,377,550
+Brazil,2022-06-03,62,380
+Brazil,2022-06-04,776,404
+Brazil,2022-06-05,349,424
+Brazil,2022-06-06,1325,499
+Brazil,2022-06-07,781,594
+Brazil,2022-06-08,1018,669
+Brazil,2022-06-09,601,701
+Brazil,2022-06-10,973,831
+Brazil,2022-06-11,0,721
+Brazil,2022-06-12,145,691
+Brazil,2022-06-13,1258,682
+Brazil,2022-06-14,805,685
+Brazil,2022-06-15,453,605
+Brazil,2022-06-16,721,622
+Brazil,2022-06-17,86,495
+Brazil,2022-06-18,213,525
+Brazil,2022-06-19,360,556
+Brazil,2022-06-20,863,500
+Brazil,2022-06-21,49,392
+Brazil,2022-06-22,267,365
+Brazil,2022-06-23,510,335
+Brazil,2022-06-24,647,415
+Brazil,2022-06-25,37,390
+Brazil,2022-06-26,1037,487
+Brazil,2022-06-27,727,467
+Brazil,2022-06-28,453,525
+Brazil,2022-06-29,1236,663
+Brazil,2022-06-30,847,712
+Brazil,2022-07-01,0,619
+Brazil,2022-07-02,264,652
+Brazil,2022-07-03,852,625
+Brazil,2022-07-04,802,636
+Brazil,2022-07-05,958,708
+Brazil,2022-07-06,800,646
+Brazil,2022-07-07,372,578
+Brazil,2022-07-08,817,695
+Brazil,2022-07-09,750,764
+Brazil,2022-07-10,515,716
+Brazil,2022-07-11,0,601
+Brazil,2022-07-12,793,578
+Brazil,2022-07-13,1029,610
+Brazil,2022-07-14,1058,708
+Brazil,2022-07-15,0,592
+Brazil,2022-07-16,442,548
+Brazil,2022-07-17,949,610
+Brazil,2022-07-18,883,736
+Brazil,2022-07-19,1297,808
+Brazil,2022-07-20,278,701
+Brazil,2022-07-21,140,569
+Brazil,2022-07-22,101,584
+Brazil,2022-07-23,545,599
+Brazil,2022-07-24,1285,647
+Brazil,2022-07-25,759,629
+Brazil,2022-07-26,1188,613
+Brazil,2022-07-27,823,691
+Brazil,2022-07-28,338,719
+Brazil,2022-07-29,203,734
+Brazil,2022-07-30,143,677
+Brazil,2022-07-31,520,567
+Brazil,2022-08-01,659,553
+Brazil,2022-08-02,1136,546
+Brazil,2022-08-03,506,500
+Brazil,2022-08-04,487,522
+Brazil,2022-08-05,953,629
+Brazil,2022-08-06,0,608
+Brazil,2022-08-07,354,585
+Brazil,2022-08-08,722,594
+Brazil,2022-08-09,1095,588
+Brazil,2022-08-10,1028,662
+Brazil,2022-08-11,839,713
+Brazil,2022-08-12,148,598
+Brazil,2022-08-13,0,598
+Brazil,2022-08-14,311,591
+Brazil,2022-08-15,1253,667
+Brazil,2022-08-16,752,618
+Brazil,2022-08-17,5,472
+Brazil,2022-08-18,817,469
+Brazil,2022-08-19,0,448
+Brazil,2022-08-20,0,448
+Brazil,2022-08-21,231,436
+Brazil,2022-08-22,977,397
+Brazil,2022-08-23,384,344
+Brazil,2022-08-24,943,478
+Brazil,2022-08-25,716,464
+Brazil,2022-08-26,366,516
+Brazil,2022-08-27,809,632
+Brazil,2022-08-28,439,662
+Brazil,2022-08-29,26,526
+Brazil,2022-08-30,527,546
+Brazil,2022-08-31,964,549
+Brazil,2022-09-01,221,478
+Brazil,2022-09-02,605,513
+Brazil,2022-09-03,784,509
+Brazil,2022-09-04,644,538
+Brazil,2022-09-05,332,582
+Brazil,2022-09-06,639,598
+Brazil,2022-09-07,66,470
+Brazil,2022-09-08,948,574
+Brazil,2022-09-09,297,530
+Brazil,2022-09-10,458,483
+Brazil,2022-09-11,893,519
+Brazil,2022-09-12,742,577
+Brazil,2022-09-13,0,486
+Brazil,2022-09-14,1047,626
+Brazil,2022-09-15,692,589
+Brazil,2022-09-16,314,592
+Brazil,2022-09-17,573,608
+Brazil,2022-09-18,152,502
+Brazil,2022-09-19,762,505
+Brazil,2022-09-20,349,555
+Brazil,2022-09-21,0,406
+Brazil,2022-09-22,491,377
+Brazil,2022-09-23,984,473
+Brazil,2022-09-24,0,391
+Brazil,2022-09-25,921,501
+Brazil,2022-09-26,733,496
+Brazil,2022-09-27,1038,595
+Brazil,2022-09-28,0,595
+Brazil,2022-09-29,176,550
+Brazil,2022-09-30,528,485
+Brazil,2022-10-01,587,569
+Brazil,2022-10-02,353,487
+Brazil,2022-10-03,442,446
+Brazil,2022-10-04,270,336
+Brazil,2022-10-05,1038,484
+Brazil,2022-10-06,552,538
+Brazil,2022-10-07,89,475
+Brazil,2022-10-08,274,431
+Brazil,2022-10-09,1071,533
+Brazil,2022-10-10,172,495
+Brazil,2022-10-11,0,456
+Brazil,2022-10-12,462,374
+Brazil,2022-10-13,992,437
+Brazil,2022-10-14,621,513
+Brazil,2022-10-15,534,550
+Brazil,2022-10-16,1068,549
+Brazil,2022-10-17,1496,739
+Brazil,2022-10-18,25,742
+Brazil,2022-10-19,543,754
+Brazil,2022-10-20,319,658
+Brazil,2022-10-21,557,648
+Brazil,2022-10-22,983,713
+Brazil,2022-10-23,712,662
+Brazil,2022-10-24,517,522
+Brazil,2022-10-25,221,550
+Brazil,2022-10-26,514,546
+Brazil,2022-10-27,1027,647
+Brazil,2022-10-28,581,650
+Brazil,2022-10-29,1052,660
+Brazil,2022-10-30,86,571
+Brazil,2022-10-31,304,540
+Brazil,2022-11-01,703,609
+Brazil,2022-11-02,973,675
+Brazil,2022-11-03,836,647
+Brazil,2022-11-04,818,681
+Brazil,2022-11-05,278,571
+Brazil,2022-11-06,766,668
+Brazil,2022-11-07,190,652
+Brazil,2022-11-08,713,653
+Brazil,2022-11-09,43,520
+Brazil,2022-11-10,520,475
+Brazil,2022-11-11,1065,510
+Brazil,2022-11-12,500,542
+Brazil,2022-11-13,1076,586
+Brazil,2022-11-14,490,629
+Brazil,2022-11-15,12,529
+Brazil,2022-11-16,451,587
+Brazil,2022-11-17,641,605
+Brazil,2022-11-18,183,479
+Brazil,2022-11-19,184,433
+Brazil,2022-11-20,860,403
+Brazil,2022-11-21,403,390
+Brazil,2022-11-22,334,436
+Brazil,2022-11-23,621,460
+Brazil,2022-11-24,751,476
+Brazil,2022-11-25,810,566
+Brazil,2022-11-26,706,640
+Brazil,2022-11-27,734,622
+Brazil,2022-11-28,20,568
+Brazil,2022-11-29,685,618
+Brazil,2022-11-30,176,554
+Brazil,2022-12-01,943,582
+Brazil,2022-12-02,295,508
+Brazil,2022-12-03,872,532
+Brazil,2022-12-04,414,486
+Brazil,2022-12-05,506,555
+Brazil,2022-12-06,1219,632
+Brazil,2022-12-07,323,653
+Brazil,2022-12-08,632,608
+Brazil,2022-12-09,183,592
+Brazil,2022-12-10,573,550
+Brazil,2022-12-11,265,528
+Brazil,2022-12-12,1086,611
+Brazil,2022-12-13,711,539
+Brazil,2022-12-14,463,559
+Brazil,2022-12-15,562,549
+Brazil,2022-12-16,0,522
+Brazil,2022-12-17,874,565
+Brazil,2022-12-18,383,582
+Brazil,2022-12-19,823,545
+Brazil,2022-12-20,1018,589
+Brazil,2022-12-21,839,642
+Brazil,2022-12-22,494,633
+Brazil,2022-12-23,234,666
+Brazil,2022-12-24,507,614
+Brazil,2022-12-25,391,615
+Brazil,2022-12-26,414,556
+Brazil,2022-12-27,803,526
+Brazil,2022-12-28,214,436
+Brazil,2022-12-29,207,395
+Brazil,2022-12-30,535,438
+Brazil,2022-12-31,776,477
+Brazil,2023-01-01,411,480
+Brazil,2023-01-02,795,534
+Brazil,2023-01-03,725,523
+Brazil,2023-01-04,0,492
+Brazil,2023-01-05,565,543
+Brazil,2023-01-06,647,559
+Brazil,2023-01-07,0,449
+Brazil,2023-01-08,376,444
+Brazil,2023-01-09,259,367
+Brazil,2023-01-10,389,319
+Brazil,2023-01-11,0,319
+Brazil,2023-01-12,715,340
+Brazil,2023-01-13,274,287
+Brazil,2023-01-14,996,429
+Brazil,2023-01-15,700,476
+Brazil,2023-01-16,769,549
+Brazil,2023-01-17,602,579
+Brazil,2023-01-18,210,609
+Brazil,2023-01-19,53,514
+Brazil,2023-01-20,332,523
+Brazil,2023-01-21,375,434
+Brazil,2023-01-22,709,435
+Brazil,2023-01-23,656,419
+Brazil,2023-01-24,935,467
+Brazil,2023-01-25,680,534
+Brazil,2023-01-26,592,611
+Brazil,2023-01-27,868,687
+Brazil,2023-01-28,498,705
+Brazil,2023-01-29,167,628
+Brazil,2023-01-30,1040,682
+Brazil,2023-01-31,15,551
+Brazil,2023-02-01,30,458
+Brazil,2023-02-02,150,395
+Brazil,2023-02-03,888,398
+Brazil,2023-02-04,6,328
+Brazil,2023-02-05,1277,486
+Brazil,2023-02-06,249,373
+Brazil,2023-02-07,315,416
+Brazil,2023-02-08,870,536
+Brazil,2023-02-09,81,526
+Brazil,2023-02-10,943,534
+Brazil,2023-02-11,715,635
+Brazil,2023-02-12,371,506
+Brazil,2023-02-13,17,473
+Brazil,2023-02-14,0,428
+Brazil,2023-02-15,315,348
+Brazil,2023-02-16,151,358
+Brazil,2023-02-17,842,344
+Brazil,2023-02-18,244,277
+Brazil,2023-02-19,210,254
+Brazil,2023-02-20,391,307
+Brazil,2023-02-21,263,345
+Brazil,2023-02-22,1058,451
+Brazil,2023-02-23,567,510
+Brazil,2023-02-24,615,478
+Brazil,2023-02-25,975,582
+Brazil,2023-02-26,606,639
+Brazil,2023-02-27,163,606
+Brazil,2023-02-28,833,688
+Brazil,2023-03-01,185,563
+United Kingdom,2019-12-01,1603,1603
+United Kingdom,2019-12-02,997,1300
+United Kingdom,2019-12-03,503,1034
+United Kingdom,2019-12-04,447,887
+United Kingdom,2019-12-05,1382,986
+United Kingdom,2019-12-06,1424,1059
+United Kingdom,2019-12-07,1449,1115
+United Kingdom,2019-12-08,1116,1045
+United Kingdom,2019-12-09,1398,1102
+United Kingdom,2019-12-10,823,1148
+United Kingdom,2019-12-11,484,1153
+United Kingdom,2019-12-12,1571,1180
+United Kingdom,2019-12-13,1119,1137
+United Kingdom,2019-12-14,921,1061
+United Kingdom,2019-12-15,527,977
+United Kingdom,2019-12-16,1161,943
+United Kingdom,2019-12-17,1209,998
+United Kingdom,2019-12-18,909,1059
+United Kingdom,2019-12-19,1552,1056
+United Kingdom,2019-12-20,1064,1049
+United Kingdom,2019-12-21,1469,1127
+United Kingdom,2019-12-22,1591,1279
+United Kingdom,2019-12-23,474,1181
+United Kingdom,2019-12-24,1417,1210
+United Kingdom,2019-12-25,1043,1230
+United Kingdom,2019-12-26,1086,1163
+United Kingdom,2019-12-27,1201,1183
+United Kingdom,2019-12-28,1528,1191
+United Kingdom,2019-12-29,1509,1179
+United Kingdom,2019-12-30,1306,1298
+United Kingdom,2019-12-31,746,1202
+United Kingdom,2020-01-01,1418,1256
+United Kingdom,2020-01-02,1700,1344
+United Kingdom,2020-01-03,1554,1394
+United Kingdom,2020-01-04,1667,1414
+United Kingdom,2020-01-05,1508,1414
+United Kingdom,2020-01-06,929,1360
+United Kingdom,2020-01-07,976,1393
+United Kingdom,2020-01-08,616,1278
+United Kingdom,2020-01-09,1446,1242
+United Kingdom,2020-01-10,1602,1249
+United Kingdom,2020-01-11,909,1140
+United Kingdom,2020-01-12,1373,1121
+United Kingdom,2020-01-13,521,1063
+United Kingdom,2020-01-14,1175,1091
+United Kingdom,2020-01-15,1214,1177
+United Kingdom,2020-01-16,1560,1193
+United Kingdom,2020-01-17,1459,1173
+United Kingdom,2020-01-18,915,1173
+United Kingdom,2020-01-19,1920,1252
+United Kingdom,2020-01-20,924,1309
+United Kingdom,2020-01-21,1047,1291
+United Kingdom,2020-01-22,1364,1312
+United Kingdom,2020-01-23,1336,1280
+United Kingdom,2020-01-24,1590,1299
+United Kingdom,2020-01-25,1271,1350
+United Kingdom,2020-01-26,1087,1231
+United Kingdom,2020-01-27,1638,1333
+United Kingdom,2020-01-28,1364,1378
+United Kingdom,2020-01-29,941,1318
+United Kingdom,2020-01-30,1280,1310
+United Kingdom,2020-01-31,766,1192
+United Kingdom,2020-02-01,1378,1207
+United Kingdom,2020-02-02,1328,1242
+United Kingdom,2020-02-03,752,1115
+United Kingdom,2020-02-04,554,999
+United Kingdom,2020-02-05,759,973
+United Kingdom,2020-02-06,686,889
+United Kingdom,2020-02-07,1283,962
+United Kingdom,2020-02-08,801,880
+United Kingdom,2020-02-09,1448,897
+United Kingdom,2020-02-10,1677,1029
+United Kingdom,2020-02-11,1339,1141
+United Kingdom,2020-02-12,1800,1290
+United Kingdom,2020-02-13,1263,1373
+United Kingdom,2020-02-14,859,1312
+United Kingdom,2020-02-15,918,1329
+United Kingdom,2020-02-16,1140,1285
+United Kingdom,2020-02-17,523,1120
+United Kingdom,2020-02-18,1121,1089
+United Kingdom,2020-02-19,1254,1011
+United Kingdom,2020-02-20,1141,993
+United Kingdom,2020-02-21,1189,1040
+United Kingdom,2020-02-22,1222,1084
+United Kingdom,2020-02-23,1720,1167
+United Kingdom,2020-02-24,1046,1241
+United Kingdom,2020-02-25,1186,1251
+United Kingdom,2020-02-26,1061,1223
+United Kingdom,2020-02-27,1309,1247
+United Kingdom,2020-02-28,399,1134
+United Kingdom,2020-02-29,1183,1129
+United Kingdom,2020-03-01,1032,1030
+United Kingdom,2020-03-02,1270,1062
+United Kingdom,2020-03-03,1274,1075
+United Kingdom,2020-03-04,1398,1123
+United Kingdom,2020-03-05,1264,1117
+United Kingdom,2020-03-06,1103,1217
+United Kingdom,2020-03-07,1178,1217
+United Kingdom,2020-03-08,866,1193
+United Kingdom,2020-03-09,1659,1248
+United Kingdom,2020-03-10,1003,1210
+United Kingdom,2020-03-11,1584,1236
+United Kingdom,2020-03-12,1067,1208
+United Kingdom,2020-03-13,945,1186
+United Kingdom,2020-03-14,1097,1174
+United Kingdom,2020-03-15,1004,1194
+United Kingdom,2020-03-16,1326,1146
+United Kingdom,2020-03-17,861,1126
+United Kingdom,2020-03-18,771,1010
+United Kingdom,2020-03-19,763,966
+United Kingdom,2020-03-20,645,923
+United Kingdom,2020-03-21,1129,928
+United Kingdom,2020-03-22,1063,936
+United Kingdom,2020-03-23,1242,924
+United Kingdom,2020-03-24,593,886
+United Kingdom,2020-03-25,997,918
+United Kingdom,2020-03-26,1702,1053
+United Kingdom,2020-03-27,1189,1130
+United Kingdom,2020-03-28,1121,1129
+United Kingdom,2020-03-29,645,1069
+United Kingdom,2020-03-30,1083,1047
+United Kingdom,2020-03-31,1220,1136
+United Kingdom,2020-04-01,1139,1157
+United Kingdom,2020-04-02,723,1017
+United Kingdom,2020-04-03,1722,1093
+United Kingdom,2020-04-04,1041,1081
+United Kingdom,2020-04-05,1676,1229
+United Kingdom,2020-04-06,1091,1230
+United Kingdom,2020-04-07,1201,1227
+United Kingdom,2020-04-08,1384,1262
+United Kingdom,2020-04-09,939,1293
+United Kingdom,2020-04-10,1008,1191
+United Kingdom,2020-04-11,1354,1236
+United Kingdom,2020-04-12,910,1126
+United Kingdom,2020-04-13,617,1059
+United Kingdom,2020-04-14,1466,1096
+United Kingdom,2020-04-15,1467,1108
+United Kingdom,2020-04-16,1502,1189
+United Kingdom,2020-04-17,809,1160
+United Kingdom,2020-04-18,1630,1200
+United Kingdom,2020-04-19,1349,1262
+United Kingdom,2020-04-20,769,1284
+United Kingdom,2020-04-21,1054,1225
+United Kingdom,2020-04-22,1213,1189
+United Kingdom,2020-04-23,1246,1152
+United Kingdom,2020-04-24,1216,1211
+United Kingdom,2020-04-25,1200,1149
+United Kingdom,2020-04-26,1570,1181
+United Kingdom,2020-04-27,1251,1250
+United Kingdom,2020-04-28,1376,1296
+United Kingdom,2020-04-29,1817,1382
+United Kingdom,2020-04-30,1164,1370
+United Kingdom,2020-05-01,1020,1342
+United Kingdom,2020-05-02,910,1301
+United Kingdom,2020-05-03,1297,1262
+United Kingdom,2020-05-04,1391,1282
+United Kingdom,2020-05-05,545,1163
+United Kingdom,2020-05-06,906,1033
+United Kingdom,2020-05-07,1215,1040
+United Kingdom,2020-05-08,995,1037
+United Kingdom,2020-05-09,1785,1162
+United Kingdom,2020-05-10,1168,1143
+United Kingdom,2020-05-11,959,1081
+United Kingdom,2020-05-12,983,1144
+United Kingdom,2020-05-13,1369,1210
+United Kingdom,2020-05-14,368,1089
+United Kingdom,2020-05-15,1308,1134
+United Kingdom,2020-05-16,443,942
+United Kingdom,2020-05-17,1088,931
+United Kingdom,2020-05-18,860,917
+United Kingdom,2020-05-19,813,892
+United Kingdom,2020-05-20,766,806
+United Kingdom,2020-05-21,1059,905
+United Kingdom,2020-05-22,1544,939
+United Kingdom,2020-05-23,1399,1075
+United Kingdom,2020-05-24,1411,1121
+United Kingdom,2020-05-25,1238,1175
+United Kingdom,2020-05-26,1557,1282
+United Kingdom,2020-05-27,1217,1346
+United Kingdom,2020-05-28,1280,1378
+United Kingdom,2020-05-29,1168,1324
+United Kingdom,2020-05-30,1152,1289
+United Kingdom,2020-05-31,1057,1238
+United Kingdom,2020-06-01,1116,1221
+United Kingdom,2020-06-02,1196,1169
+United Kingdom,2020-06-03,1726,1242
+United Kingdom,2020-06-04,774,1169
+United Kingdom,2020-06-05,1538,1222
+United Kingdom,2020-06-06,1108,1216
+United Kingdom,2020-06-07,1096,1222
+United Kingdom,2020-06-08,1296,1247
+United Kingdom,2020-06-09,601,1162
+United Kingdom,2020-06-10,1325,1105
+United Kingdom,2020-06-11,499,1066
+United Kingdom,2020-06-12,1372,1042
+United Kingdom,2020-06-13,745,990
+United Kingdom,2020-06-14,943,968
+United Kingdom,2020-06-15,966,921
+United Kingdom,2020-06-16,1668,1074
+United Kingdom,2020-06-17,1498,1098
+United Kingdom,2020-06-18,1405,1228
+United Kingdom,2020-06-19,792,1145
+United Kingdom,2020-06-20,443,1102
+United Kingdom,2020-06-21,577,1049
+United Kingdom,2020-06-22,399,968
+United Kingdom,2020-06-23,767,840
+United Kingdom,2020-06-24,947,761
+United Kingdom,2020-06-25,1072,713
+United Kingdom,2020-06-26,783,712
+United Kingdom,2020-06-27,1046,798
+United Kingdom,2020-06-28,1420,919
+United Kingdom,2020-06-29,755,970
+United Kingdom,2020-06-30,1425,1064
+United Kingdom,2020-07-01,1351,1121
+United Kingdom,2020-07-02,777,1079
+United Kingdom,2020-07-03,1216,1141
+United Kingdom,2020-07-04,1311,1179
+United Kingdom,2020-07-05,446,1040
+United Kingdom,2020-07-06,655,1025
+United Kingdom,2020-07-07,1672,1061
+United Kingdom,2020-07-08,1104,1025
+United Kingdom,2020-07-09,697,1014
+United Kingdom,2020-07-10,760,949
+United Kingdom,2020-07-11,583,845
+United Kingdom,2020-07-12,881,907
+United Kingdom,2020-07-13,1201,985
+United Kingdom,2020-07-14,1696,988
+United Kingdom,2020-07-15,720,934
+United Kingdom,2020-07-16,1488,1047
+United Kingdom,2020-07-17,941,1072
+United Kingdom,2020-07-18,522,1064
+United Kingdom,2020-07-19,1366,1133
+United Kingdom,2020-07-20,1167,1128
+United Kingdom,2020-07-21,848,1007
+United Kingdom,2020-07-22,1334,1095
+United Kingdom,2020-07-23,1724,1128
+United Kingdom,2020-07-24,785,1106
+United Kingdom,2020-07-25,968,1170
+United Kingdom,2020-07-26,609,1062
+United Kingdom,2020-07-27,630,985
+United Kingdom,2020-07-28,1066,1016
+United Kingdom,2020-07-29,782,937
+United Kingdom,2020-07-30,893,819
+United Kingdom,2020-07-31,1669,945
+United Kingdom,2020-08-01,1479,1018
+United Kingdom,2020-08-02,340,979
+United Kingdom,2020-08-03,769,999
+United Kingdom,2020-08-04,1230,1023
+United Kingdom,2020-08-05,1076,1065
+United Kingdom,2020-08-06,539,1014
+United Kingdom,2020-08-07,504,848
+United Kingdom,2020-08-08,823,754
+United Kingdom,2020-08-09,1401,906
+United Kingdom,2020-08-10,1357,990
+United Kingdom,2020-08-11,736,919
+United Kingdom,2020-08-12,727,869
+United Kingdom,2020-08-13,1613,1023
+United Kingdom,2020-08-14,997,1093
+United Kingdom,2020-08-15,1232,1151
+United Kingdom,2020-08-16,1088,1107
+United Kingdom,2020-08-17,1148,1077
+United Kingdom,2020-08-18,1094,1128
+United Kingdom,2020-08-19,943,1159
+United Kingdom,2020-08-20,957,1065
+United Kingdom,2020-08-21,491,993
+United Kingdom,2020-08-22,1362,1011
+United Kingdom,2020-08-23,808,971
+United Kingdom,2020-08-24,1051,958
+United Kingdom,2020-08-25,748,908
+United Kingdom,2020-08-26,1303,960
+United Kingdom,2020-08-27,781,934
+United Kingdom,2020-08-28,1412,1066
+United Kingdom,2020-08-29,795,985
+United Kingdom,2020-08-30,1027,1016
+United Kingdom,2020-08-31,1255,1045
+United Kingdom,2020-09-01,1247,1117
+United Kingdom,2020-09-02,872,1055
+United Kingdom,2020-09-03,888,1070
+United Kingdom,2020-09-04,1233,1045
+United Kingdom,2020-09-05,1157,1097
+United Kingdom,2020-09-06,1307,1137
+United Kingdom,2020-09-07,957,1094
+United Kingdom,2020-09-08,1060,1067
+United Kingdom,2020-09-09,1430,1147
+United Kingdom,2020-09-10,1012,1165
+United Kingdom,2020-09-11,495,1059
+United Kingdom,2020-09-12,515,968
+United Kingdom,2020-09-13,498,852
+United Kingdom,2020-09-14,1013,860
+United Kingdom,2020-09-15,547,787
+United Kingdom,2020-09-16,1247,761
+United Kingdom,2020-09-17,507,688
+United Kingdom,2020-09-18,987,759
+United Kingdom,2020-09-19,1029,832
+United Kingdom,2020-09-20,1107,919
+United Kingdom,2020-09-21,1376,971
+United Kingdom,2020-09-22,584,976
+United Kingdom,2020-09-23,424,859
+United Kingdom,2020-09-24,1247,964
+United Kingdom,2020-09-25,925,956
+United Kingdom,2020-09-26,1107,967
+United Kingdom,2020-09-27,1318,997
+United Kingdom,2020-09-28,1384,998
+United Kingdom,2020-09-29,908,1044
+United Kingdom,2020-09-30,845,1104
+United Kingdom,2020-10-01,1100,1083
+United Kingdom,2020-10-02,551,1030
+United Kingdom,2020-10-03,776,983
+United Kingdom,2020-10-04,862,918
+United Kingdom,2020-10-05,825,838
+United Kingdom,2020-10-06,1625,940
+United Kingdom,2020-10-07,906,949
+United Kingdom,2020-10-08,763,901
+United Kingdom,2020-10-09,717,924
+United Kingdom,2020-10-10,1120,974
+United Kingdom,2020-10-11,1219,1025
+United Kingdom,2020-10-12,938,1041
+United Kingdom,2020-10-13,1010,953
+United Kingdom,2020-10-14,643,915
+United Kingdom,2020-10-15,1135,968
+United Kingdom,2020-10-16,975,1005
+United Kingdom,2020-10-17,1511,1061
+United Kingdom,2020-10-18,348,937
+United Kingdom,2020-10-19,1219,977
+United Kingdom,2020-10-20,496,903
+United Kingdom,2020-10-21,634,902
+United Kingdom,2020-10-22,1167,907
+United Kingdom,2020-10-23,1266,948
+United Kingdom,2020-10-24,1358,926
+United Kingdom,2020-10-25,507,949
+United Kingdom,2020-10-26,804,890
+United Kingdom,2020-10-27,1314,1007
+United Kingdom,2020-10-28,1285,1100
+United Kingdom,2020-10-29,1174,1101
+United Kingdom,2020-10-30,753,1027
+United Kingdom,2020-10-31,1023,980
+United Kingdom,2020-11-01,783,1019
+United Kingdom,2020-11-02,1360,1098
+United Kingdom,2020-11-03,618,999
+United Kingdom,2020-11-04,750,923
+United Kingdom,2020-11-05,392,811
+United Kingdom,2020-11-06,1162,869
+United Kingdom,2020-11-07,1059,874
+United Kingdom,2020-11-08,903,892
+United Kingdom,2020-11-09,1525,915
+United Kingdom,2020-11-10,1172,994
+United Kingdom,2020-11-11,1646,1122
+United Kingdom,2020-11-12,705,1167
+United Kingdom,2020-11-13,945,1136
+United Kingdom,2020-11-14,1864,1251
+United Kingdom,2020-11-15,1358,1316
+United Kingdom,2020-11-16,1181,1267
+United Kingdom,2020-11-17,782,1211
+United Kingdom,2020-11-18,691,1075
+United Kingdom,2020-11-19,1415,1176
+United Kingdom,2020-11-20,1096,1198
+United Kingdom,2020-11-21,935,1065
+United Kingdom,2020-11-22,866,995
+United Kingdom,2020-11-23,1124,987
+United Kingdom,2020-11-24,661,969
+United Kingdom,2020-11-25,518,945
+United Kingdom,2020-11-26,248,778
+United Kingdom,2020-11-27,612,709
+United Kingdom,2020-11-28,222,607
+United Kingdom,2020-11-29,514,557
+United Kingdom,2020-11-30,952,532
+United Kingdom,2020-12-01,769,547
+United Kingdom,2020-12-02,1200,645
+United Kingdom,2020-12-03,654,703
+United Kingdom,2020-12-04,1187,785
+United Kingdom,2020-12-05,1664,991
+United Kingdom,2020-12-06,627,1007
+United Kingdom,2020-12-07,665,966
+United Kingdom,2020-12-08,1339,1048
+United Kingdom,2020-12-09,1691,1118
+United Kingdom,2020-12-10,1184,1193
+United Kingdom,2020-12-11,927,1156
+United Kingdom,2020-12-12,501,990
+United Kingdom,2020-12-13,1399,1100
+United Kingdom,2020-12-14,811,1121
+United Kingdom,2020-12-15,1086,1085
+United Kingdom,2020-12-16,272,882
+United Kingdom,2020-12-17,932,846
+United Kingdom,2020-12-18,1288,898
+United Kingdom,2020-12-19,637,917
+United Kingdom,2020-12-20,797,831
+United Kingdom,2020-12-21,952,852
+United Kingdom,2020-12-22,1049,846
+United Kingdom,2020-12-23,784,919
+United Kingdom,2020-12-24,1317,974
+United Kingdom,2020-12-25,1272,972
+United Kingdom,2020-12-26,1759,1132
+United Kingdom,2020-12-27,1150,1183
+United Kingdom,2020-12-28,1172,1214
+United Kingdom,2020-12-29,415,1124
+United Kingdom,2020-12-30,650,1105
+United Kingdom,2020-12-31,986,1057
+United Kingdom,2021-01-01,920,1007
+United Kingdom,2021-01-02,1412,957
+United Kingdom,2021-01-03,297,836
+United Kingdom,2021-01-04,548,746
+United Kingdom,2021-01-05,1673,926
+United Kingdom,2021-01-06,1644,1068
+United Kingdom,2021-01-07,216,958
+United Kingdom,2021-01-08,1465,1036
+United Kingdom,2021-01-09,811,950
+United Kingdom,2021-01-10,1228,1083
+United Kingdom,2021-01-11,1467,1214
+United Kingdom,2021-01-12,741,1081
+United Kingdom,2021-01-13,386,902
+United Kingdom,2021-01-14,755,979
+United Kingdom,2021-01-15,529,845
+United Kingdom,2021-01-16,1987,1013
+United Kingdom,2021-01-17,1365,1032
+United Kingdom,2021-01-18,1172,990
+United Kingdom,2021-01-19,720,987
+United Kingdom,2021-01-20,956,1069
+United Kingdom,2021-01-21,615,1049
+United Kingdom,2021-01-22,682,1071
+United Kingdom,2021-01-23,656,880
+United Kingdom,2021-01-24,570,767
+United Kingdom,2021-01-25,1046,749
+United Kingdom,2021-01-26,1228,821
+United Kingdom,2021-01-27,517,759
+United Kingdom,2021-01-28,1286,855
+United Kingdom,2021-01-29,553,836
+United Kingdom,2021-01-30,981,883
+United Kingdom,2021-01-31,412,860
+United Kingdom,2021-02-01,1124,871
+United Kingdom,2021-02-02,381,750
+United Kingdom,2021-02-03,916,807
+United Kingdom,2021-02-04,878,749
+United Kingdom,2021-02-05,999,813
+United Kingdom,2021-02-06,1086,828
+United Kingdom,2021-02-07,668,864
+United Kingdom,2021-02-08,1484,916
+United Kingdom,2021-02-09,960,998
+United Kingdom,2021-02-10,1167,1034
+United Kingdom,2021-02-11,969,1047
+United Kingdom,2021-02-12,781,1016
+United Kingdom,2021-02-13,786,973
+United Kingdom,2021-02-14,832,997
+United Kingdom,2021-02-15,1196,955
+United Kingdom,2021-02-16,1266,999
+United Kingdom,2021-02-17,1368,1028
+United Kingdom,2021-02-18,740,995
+United Kingdom,2021-02-19,483,953
+United Kingdom,2021-02-20,1380,1037
+United Kingdom,2021-02-21,421,979
+United Kingdom,2021-02-22,1142,971
+United Kingdom,2021-02-23,1084,945
+United Kingdom,2021-02-24,906,879
+United Kingdom,2021-02-25,1396,973
+United Kingdom,2021-02-26,883,1030
+United Kingdom,2021-02-27,583,916
+United Kingdom,2021-02-28,506,928
+United Kingdom,2021-03-01,1412,967
+United Kingdom,2021-03-02,1179,980
+United Kingdom,2021-03-03,814,967
+United Kingdom,2021-03-04,1125,928
+United Kingdom,2021-03-05,1135,964
+United Kingdom,2021-03-06,768,991
+United Kingdom,2021-03-07,884,1045
+United Kingdom,2021-03-08,811,959
+United Kingdom,2021-03-09,531,866
+United Kingdom,2021-03-10,1810,1009
+United Kingdom,2021-03-11,642,940
+United Kingdom,2021-03-12,931,911
+United Kingdom,2021-03-13,674,897
+United Kingdom,2021-03-14,937,905
+United Kingdom,2021-03-15,552,868
+United Kingdom,2021-03-16,1299,977
+United Kingdom,2021-03-17,1378,916
+United Kingdom,2021-03-18,865,948
+United Kingdom,2021-03-19,1221,989
+United Kingdom,2021-03-20,961,1030
+United Kingdom,2021-03-21,884,1022
+United Kingdom,2021-03-22,527,1019
+United Kingdom,2021-03-23,1077,987
+United Kingdom,2021-03-24,919,922
+United Kingdom,2021-03-25,1010,942
+United Kingdom,2021-03-26,534,844
+United Kingdom,2021-03-27,1127,868
+United Kingdom,2021-03-28,847,863
+United Kingdom,2021-03-29,916,918
+United Kingdom,2021-03-30,470,831
+United Kingdom,2021-03-31,1418,903
+United Kingdom,2021-04-01,1126,919
+United Kingdom,2021-04-02,1438,1048
+United Kingdom,2021-04-03,864,1011
+United Kingdom,2021-04-04,518,964
+United Kingdom,2021-04-05,254,869
+United Kingdom,2021-04-06,1296,987
+United Kingdom,2021-04-07,1252,964
+United Kingdom,2021-04-08,883,929
+United Kingdom,2021-04-09,678,820
+United Kingdom,2021-04-10,741,803
+United Kingdom,2021-04-11,1518,946
+United Kingdom,2021-04-12,832,1028
+United Kingdom,2021-04-13,1278,1026
+United Kingdom,2021-04-14,30,851
+United Kingdom,2021-04-15,962,862
+United Kingdom,2021-04-16,1061,917
+United Kingdom,2021-04-17,1117,971
+United Kingdom,2021-04-18,1474,964
+United Kingdom,2021-04-19,387,901
+United Kingdom,2021-04-20,464,785
+United Kingdom,2021-04-21,1073,934
+United Kingdom,2021-04-22,479,865
+United Kingdom,2021-04-23,1313,901
+United Kingdom,2021-04-24,777,852
+United Kingdom,2021-04-25,999,784
+United Kingdom,2021-04-26,1122,889
+United Kingdom,2021-04-27,637,914
+United Kingdom,2021-04-28,409,819
+United Kingdom,2021-04-29,614,838
+United Kingdom,2021-04-30,443,714
+United Kingdom,2021-05-01,1233,779
+United Kingdom,2021-05-02,412,695
+United Kingdom,2021-05-03,520,609
+United Kingdom,2021-05-04,1002,661
+United Kingdom,2021-05-05,1377,800
+United Kingdom,2021-05-06,711,814
+United Kingdom,2021-05-07,555,830
+United Kingdom,2021-05-08,1285,837
+United Kingdom,2021-05-09,1401,978
+United Kingdom,2021-05-10,846,1025
+United Kingdom,2021-05-11,1171,1049
+United Kingdom,2021-05-12,944,987
+United Kingdom,2021-05-13,1199,1057
+United Kingdom,2021-05-14,821,1095
+United Kingdom,2021-05-15,546,989
+United Kingdom,2021-05-16,362,841
+United Kingdom,2021-05-17,617,808
+United Kingdom,2021-05-18,1042,790
+United Kingdom,2021-05-19,1217,829
+United Kingdom,2021-05-20,1250,836
+United Kingdom,2021-05-21,877,844
+United Kingdom,2021-05-22,894,894
+United Kingdom,2021-05-23,963,980
+United Kingdom,2021-05-24,1369,1087
+United Kingdom,2021-05-25,777,1049
+United Kingdom,2021-05-26,646,968
+United Kingdom,2021-05-27,1062,941
+United Kingdom,2021-05-28,287,856
+United Kingdom,2021-05-29,701,829
+United Kingdom,2021-05-30,650,784
+United Kingdom,2021-05-31,1446,795
+United Kingdom,2021-06-01,1287,868
+United Kingdom,2021-06-02,337,824
+United Kingdom,2021-06-03,852,794
+United Kingdom,2021-06-04,310,797
+United Kingdom,2021-06-05,962,834
+United Kingdom,2021-06-06,1034,889
+United Kingdom,2021-06-07,254,719
+United Kingdom,2021-06-08,775,646
+United Kingdom,2021-06-09,745,704
+United Kingdom,2021-06-10,861,705
+United Kingdom,2021-06-11,424,722
+United Kingdom,2021-06-12,746,691
+United Kingdom,2021-06-13,1018,689
+United Kingdom,2021-06-14,1155,817
+United Kingdom,2021-06-15,351,757
+United Kingdom,2021-06-16,1165,817
+United Kingdom,2021-06-17,857,816
+United Kingdom,2021-06-18,883,882
+United Kingdom,2021-06-19,1365,970
+United Kingdom,2021-06-20,796,938
+United Kingdom,2021-06-21,1390,972
+United Kingdom,2021-06-22,747,1029
+United Kingdom,2021-06-23,1089,1018
+United Kingdom,2021-06-24,332,943
+United Kingdom,2021-06-25,762,925
+United Kingdom,2021-06-26,714,832
+United Kingdom,2021-06-27,1174,886
+United Kingdom,2021-06-28,1117,847
+United Kingdom,2021-06-29,508,813
+United Kingdom,2021-06-30,1004,801
+United Kingdom,2021-07-01,1124,914
+United Kingdom,2021-07-02,702,906
+United Kingdom,2021-07-03,1128,965
+United Kingdom,2021-07-04,1387,995
+United Kingdom,2021-07-05,954,972
+United Kingdom,2021-07-06,884,1026
+United Kingdom,2021-07-07,1213,1056
+United Kingdom,2021-07-08,1433,1100
+United Kingdom,2021-07-09,857,1122
+United Kingdom,2021-07-10,862,1084
+United Kingdom,2021-07-11,1223,1060
+United Kingdom,2021-07-12,958,1061
+United Kingdom,2021-07-13,798,1049
+United Kingdom,2021-07-14,1133,1037
+United Kingdom,2021-07-15,1454,1040
+United Kingdom,2021-07-16,634,1008
+United Kingdom,2021-07-17,553,964
+United Kingdom,2021-07-18,912,920
+United Kingdom,2021-07-19,372,836
+United Kingdom,2021-07-20,775,833
+United Kingdom,2021-07-21,641,763
+United Kingdom,2021-07-22,1357,749
+United Kingdom,2021-07-23,1210,831
+United Kingdom,2021-07-24,591,836
+United Kingdom,2021-07-25,839,826
+United Kingdom,2021-07-26,912,903
+United Kingdom,2021-07-27,643,884
+United Kingdom,2021-07-28,1460,1001
+United Kingdom,2021-07-29,729,912
+United Kingdom,2021-07-30,1260,919
+United Kingdom,2021-07-31,0,834
+United Kingdom,2021-08-01,715,817
+United Kingdom,2021-08-02,1061,838
+United Kingdom,2021-08-03,1268,927
+United Kingdom,2021-08-04,766,828
+United Kingdom,2021-08-05,873,849
+United Kingdom,2021-08-06,1057,820
+United Kingdom,2021-08-07,783,931
+United Kingdom,2021-08-08,478,898
+United Kingdom,2021-08-09,1248,924
+United Kingdom,2021-08-10,1052,893
+United Kingdom,2021-08-11,981,924
+United Kingdom,2021-08-12,314,844
+United Kingdom,2021-08-13,875,818
+United Kingdom,2021-08-14,225,739
+United Kingdom,2021-08-15,1148,834
+United Kingdom,2021-08-16,881,782
+United Kingdom,2021-08-17,1249,810
+United Kingdom,2021-08-18,693,769
+United Kingdom,2021-08-19,1143,887
+United Kingdom,2021-08-20,373,816
+United Kingdom,2021-08-21,1020,929
+United Kingdom,2021-08-22,728,869
+United Kingdom,2021-08-23,1279,926
+United Kingdom,2021-08-24,893,875
+United Kingdom,2021-08-25,1152,941
+United Kingdom,2021-08-26,1159,943
+United Kingdom,2021-08-27,1453,1097
+United Kingdom,2021-08-28,1165,1118
+United Kingdom,2021-08-29,264,1052
+United Kingdom,2021-08-30,671,965
+United Kingdom,2021-08-31,440,900
+United Kingdom,2021-09-01,647,828
+United Kingdom,2021-09-02,451,727
+United Kingdom,2021-09-03,937,653
+United Kingdom,2021-09-04,863,610
+United Kingdom,2021-09-05,1419,775
+United Kingdom,2021-09-06,410,738
+United Kingdom,2021-09-07,802,789
+United Kingdom,2021-09-08,688,795
+United Kingdom,2021-09-09,1043,880
+United Kingdom,2021-09-10,993,888
+United Kingdom,2021-09-11,1428,969
+United Kingdom,2021-09-12,804,881
+United Kingdom,2021-09-13,958,959
+United Kingdom,2021-09-14,919,976
+United Kingdom,2021-09-15,376,931
+United Kingdom,2021-09-16,670,878
+United Kingdom,2021-09-17,1263,916
+United Kingdom,2021-09-18,1069,865
+United Kingdom,2021-09-19,945,885
+United Kingdom,2021-09-20,820,866
+United Kingdom,2021-09-21,752,842
+United Kingdom,2021-09-22,657,882
+United Kingdom,2021-09-23,417,846
+United Kingdom,2021-09-24,696,765
+United Kingdom,2021-09-25,948,747
+United Kingdom,2021-09-26,798,726
+United Kingdom,2021-09-27,659,703
+United Kingdom,2021-09-28,649,689
+United Kingdom,2021-09-29,986,736
+United Kingdom,2021-09-30,628,766
+United Kingdom,2021-10-01,832,785
+United Kingdom,2021-10-02,725,753
+United Kingdom,2021-10-03,1045,789
+United Kingdom,2021-10-04,1095,851
+United Kingdom,2021-10-05,725,862
+United Kingdom,2021-10-06,869,845
+United Kingdom,2021-10-07,730,860
+United Kingdom,2021-10-08,599,826
+United Kingdom,2021-10-09,794,836
+United Kingdom,2021-10-10,649,780
+United Kingdom,2021-10-11,968,762
+United Kingdom,2021-10-12,1157,823
+United Kingdom,2021-10-13,655,793
+United Kingdom,2021-10-14,400,746
+United Kingdom,2021-10-15,1219,834
+United Kingdom,2021-10-16,849,842
+United Kingdom,2021-10-17,1014,894
+United Kingdom,2021-10-18,735,861
+United Kingdom,2021-10-19,562,776
+United Kingdom,2021-10-20,740,788
+United Kingdom,2021-10-21,613,818
+United Kingdom,2021-10-22,352,695
+United Kingdom,2021-10-23,1225,748
+United Kingdom,2021-10-24,707,704
+United Kingdom,2021-10-25,860,722
+United Kingdom,2021-10-26,960,779
+United Kingdom,2021-10-27,946,809
+United Kingdom,2021-10-28,1332,911
+United Kingdom,2021-10-29,1264,1042
+United Kingdom,2021-10-30,1481,1078
+United Kingdom,2021-10-31,453,1042
+United Kingdom,2021-11-01,972,1058
+United Kingdom,2021-11-02,632,1011
+United Kingdom,2021-11-03,958,1013
+United Kingdom,2021-11-04,395,879
+United Kingdom,2021-11-05,270,737
+United Kingdom,2021-11-06,968,664
+United Kingdom,2021-11-07,431,660
+United Kingdom,2021-11-08,937,655
+United Kingdom,2021-11-09,769,675
+United Kingdom,2021-11-10,221,570
+United Kingdom,2021-11-11,623,602
+United Kingdom,2021-11-12,1396,763
+United Kingdom,2021-11-13,732,729
+United Kingdom,2021-11-14,707,769
+United Kingdom,2021-11-15,1069,788
+United Kingdom,2021-11-16,836,797
+United Kingdom,2021-11-17,588,850
+United Kingdom,2021-11-18,208,790
+United Kingdom,2021-11-19,250,627
+United Kingdom,2021-11-20,900,651
+United Kingdom,2021-11-21,476,618
+United Kingdom,2021-11-22,1050,615
+United Kingdom,2021-11-23,669,591
+United Kingdom,2021-11-24,144,528
+United Kingdom,2021-11-25,1187,668
+United Kingdom,2021-11-26,1403,832
+United Kingdom,2021-11-27,726,807
+United Kingdom,2021-11-28,463,806
+United Kingdom,2021-11-29,879,781
+United Kingdom,2021-11-30,44,692
+United Kingdom,2021-12-01,42,677
+United Kingdom,2021-12-02,364,560
+United Kingdom,2021-12-03,735,464
+United Kingdom,2021-12-04,1015,506
+United Kingdom,2021-12-05,912,570
+United Kingdom,2021-12-06,844,565
+United Kingdom,2021-12-07,1134,720
+United Kingdom,2021-12-08,298,757
+United Kingdom,2021-12-09,1127,866
+United Kingdom,2021-12-10,658,855
+United Kingdom,2021-12-11,858,833
+United Kingdom,2021-12-12,434,764
+United Kingdom,2021-12-13,672,740
+United Kingdom,2021-12-14,1258,757
+United Kingdom,2021-12-15,1154,880
+United Kingdom,2021-12-16,1110,877
+United Kingdom,2021-12-17,854,905
+United Kingdom,2021-12-18,815,899
+United Kingdom,2021-12-19,806,952
+United Kingdom,2021-12-20,630,946
+United Kingdom,2021-12-21,935,900
+United Kingdom,2021-12-22,444,799
+United Kingdom,2021-12-23,773,751
+United Kingdom,2021-12-24,530,704
+United Kingdom,2021-12-25,1571,812
+United Kingdom,2021-12-26,487,767
+United Kingdom,2021-12-27,661,771
+United Kingdom,2021-12-28,742,744
+United Kingdom,2021-12-29,1056,831
+United Kingdom,2021-12-30,179,746
+United Kingdom,2021-12-31,139,690
+United Kingdom,2022-01-01,1044,615
+United Kingdom,2022-01-02,658,639
+United Kingdom,2022-01-03,83,557
+United Kingdom,2022-01-04,491,521
+United Kingdom,2022-01-05,518,444
+United Kingdom,2022-01-06,848,540
+United Kingdom,2022-01-07,974,659
+United Kingdom,2022-01-08,1277,692
+United Kingdom,2022-01-09,830,717
+United Kingdom,2022-01-10,542,782
+United Kingdom,2022-01-11,290,754
+United Kingdom,2022-01-12,970,818
+United Kingdom,2022-01-13,1043,846
+United Kingdom,2022-01-14,1092,863
+United Kingdom,2022-01-15,1594,908
+United Kingdom,2022-01-16,1220,964
+United Kingdom,2022-01-17,727,990
+United Kingdom,2022-01-18,1059,1100
+United Kingdom,2022-01-19,1524,1179
+United Kingdom,2022-01-20,922,1162
+United Kingdom,2022-01-21,1207,1179
+United Kingdom,2022-01-22,1245,1129
+United Kingdom,2022-01-23,947,1090
+United Kingdom,2022-01-24,251,1022
+United Kingdom,2022-01-25,708,972
+United Kingdom,2022-01-26,963,891
+United Kingdom,2022-01-27,940,894
+United Kingdom,2022-01-28,619,810
+United Kingdom,2022-01-29,475,700
+United Kingdom,2022-01-30,818,682
+United Kingdom,2022-01-31,309,690
+United Kingdom,2022-02-01,213,619
+United Kingdom,2022-02-02,759,590
+United Kingdom,2022-02-03,156,478
+United Kingdom,2022-02-04,1205,562
+United Kingdom,2022-02-05,789,607
+United Kingdom,2022-02-06,894,617
+United Kingdom,2022-02-07,875,698
+United Kingdom,2022-02-08,1156,833
+United Kingdom,2022-02-09,823,842
+United Kingdom,2022-02-10,826,938
+United Kingdom,2022-02-11,311,810
+United Kingdom,2022-02-12,1056,848
+United Kingdom,2022-02-13,1392,919
+United Kingdom,2022-02-14,673,891
+United Kingdom,2022-02-15,776,836
+United Kingdom,2022-02-16,227,751
+United Kingdom,2022-02-17,1411,835
+United Kingdom,2022-02-18,1145,954
+United Kingdom,2022-02-19,358,854
+United Kingdom,2022-02-20,978,795
+United Kingdom,2022-02-21,1239,876
+United Kingdom,2022-02-22,415,824
+United Kingdom,2022-02-23,482,861
+United Kingdom,2022-02-24,932,792
+United Kingdom,2022-02-25,673,725
+United Kingdom,2022-02-26,421,734
+United Kingdom,2022-02-27,623,683
+United Kingdom,2022-02-28,1129,667
+United Kingdom,2022-03-01,1201,780
+United Kingdom,2022-03-02,302,754
+United Kingdom,2022-03-03,869,745
+United Kingdom,2022-03-04,1090,805
+United Kingdom,2022-03-05,1155,909
+United Kingdom,2022-03-06,337,869
+United Kingdom,2022-03-07,747,814
+United Kingdom,2022-03-08,1383,840
+United Kingdom,2022-03-09,479,865
+United Kingdom,2022-03-10,844,862
+United Kingdom,2022-03-11,220,737
+United Kingdom,2022-03-12,1252,751
+United Kingdom,2022-03-13,1287,887
+United Kingdom,2022-03-14,1122,941
+United Kingdom,2022-03-15,93,756
+United Kingdom,2022-03-16,45,694
+United Kingdom,2022-03-17,925,706
+United Kingdom,2022-03-18,664,769
+United Kingdom,2022-03-19,967,729
+United Kingdom,2022-03-20,409,603
+United Kingdom,2022-03-21,623,532
+United Kingdom,2022-03-22,658,613
+United Kingdom,2022-03-23,282,646
+United Kingdom,2022-03-24,450,579
+United Kingdom,2022-03-25,737,589
+United Kingdom,2022-03-26,720,554
+United Kingdom,2022-03-27,299,538
+United Kingdom,2022-03-28,845,570
+United Kingdom,2022-03-29,795,589
+United Kingdom,2022-03-30,610,636
+United Kingdom,2022-03-31,320,618
+United Kingdom,2022-04-01,820,629
+United Kingdom,2022-04-02,476,595
+United Kingdom,2022-04-03,630,642
+United Kingdom,2022-04-04,1007,665
+United Kingdom,2022-04-05,708,653
+United Kingdom,2022-04-06,495,636
+United Kingdom,2022-04-07,661,685
+United Kingdom,2022-04-08,67,577
+United Kingdom,2022-04-09,599,595
+United Kingdom,2022-04-10,873,630
+United Kingdom,2022-04-11,366,538
+United Kingdom,2022-04-12,1025,583
+United Kingdom,2022-04-13,659,607
+United Kingdom,2022-04-14,391,568
+United Kingdom,2022-04-15,1117,718
+United Kingdom,2022-04-16,1249,811
+United Kingdom,2022-04-17,844,807
+United Kingdom,2022-04-18,1008,899
+United Kingdom,2022-04-19,929,885
+United Kingdom,2022-04-20,869,915
+United Kingdom,2022-04-21,333,907
+United Kingdom,2022-04-22,841,867
+United Kingdom,2022-04-23,553,768
+United Kingdom,2022-04-24,285,688
+United Kingdom,2022-04-25,907,673
+United Kingdom,2022-04-26,1261,721
+United Kingdom,2022-04-27,896,725
+United Kingdom,2022-04-28,255,714
+United Kingdom,2022-04-29,867,717
+United Kingdom,2022-04-30,1304,825
+United Kingdom,2022-05-01,237,818
+United Kingdom,2022-05-02,1154,853
+United Kingdom,2022-05-03,1072,826
+United Kingdom,2022-05-04,1312,885
+United Kingdom,2022-05-05,675,945
+United Kingdom,2022-05-06,515,895
+United Kingdom,2022-05-07,517,783
+United Kingdom,2022-05-08,759,857
+United Kingdom,2022-05-09,606,779
+United Kingdom,2022-05-10,560,706
+United Kingdom,2022-05-11,440,581
+United Kingdom,2022-05-12,264,523
+United Kingdom,2022-05-13,500,520
+United Kingdom,2022-05-14,766,556
+United Kingdom,2022-05-15,434,510
+United Kingdom,2022-05-16,465,489
+United Kingdom,2022-05-17,706,510
+United Kingdom,2022-05-18,348,497
+United Kingdom,2022-05-19,770,569
+United Kingdom,2022-05-20,1322,687
+United Kingdom,2022-05-21,159,600
+United Kingdom,2022-05-22,559,618
+United Kingdom,2022-05-23,649,644
+United Kingdom,2022-05-24,869,668
+United Kingdom,2022-05-25,1080,772
+United Kingdom,2022-05-26,1146,826
+United Kingdom,2022-05-27,258,674
+United Kingdom,2022-05-28,300,694
+United Kingdom,2022-05-29,568,695
+United Kingdom,2022-05-30,384,657
+United Kingdom,2022-05-31,484,602
+United Kingdom,2022-06-01,679,545
+United Kingdom,2022-06-02,835,501
+United Kingdom,2022-06-03,682,561
+United Kingdom,2022-06-04,585,602
+United Kingdom,2022-06-05,1065,673
+United Kingdom,2022-06-06,817,735
+United Kingdom,2022-06-07,398,723
+United Kingdom,2022-06-08,430,687
+United Kingdom,2022-06-09,830,686
+United Kingdom,2022-06-10,857,711
+United Kingdom,2022-06-11,770,738
+United Kingdom,2022-06-12,816,702
+United Kingdom,2022-06-13,601,671
+United Kingdom,2022-06-14,1097,771
+United Kingdom,2022-06-15,1008,854
+United Kingdom,2022-06-16,1173,903
+United Kingdom,2022-06-17,261,818
+United Kingdom,2022-06-18,489,777
+United Kingdom,2022-06-19,1020,807
+United Kingdom,2022-06-20,1035,869
+United Kingdom,2022-06-21,94,725
+United Kingdom,2022-06-22,371,634
+United Kingdom,2022-06-23,291,508
+United Kingdom,2022-06-24,1319,659
+United Kingdom,2022-06-25,303,633
+United Kingdom,2022-06-26,634,578
+United Kingdom,2022-06-27,755,538
+United Kingdom,2022-06-28,155,546
+United Kingdom,2022-06-29,896,621
+United Kingdom,2022-06-30,772,690
+United Kingdom,2022-07-01,1071,655
+United Kingdom,2022-07-02,668,707
+United Kingdom,2022-07-03,296,659
+United Kingdom,2022-07-04,553,630
+United Kingdom,2022-07-05,1078,762
+United Kingdom,2022-07-06,1192,804
+United Kingdom,2022-07-07,972,832
+United Kingdom,2022-07-08,1155,844
+United Kingdom,2022-07-09,795,863
+United Kingdom,2022-07-10,1173,988
+United Kingdom,2022-07-11,345,958
+United Kingdom,2022-07-12,1079,958
+United Kingdom,2022-07-13,1078,942
+United Kingdom,2022-07-14,1343,995
+United Kingdom,2022-07-15,967,968
+United Kingdom,2022-07-16,687,953
+United Kingdom,2022-07-17,227,818
+United Kingdom,2022-07-18,567,849
+United Kingdom,2022-07-19,864,819
+United Kingdom,2022-07-20,775,775
+United Kingdom,2022-07-21,682,681
+United Kingdom,2022-07-22,565,623
+United Kingdom,2022-07-23,912,656
+United Kingdom,2022-07-24,342,672
+United Kingdom,2022-07-25,388,646
+United Kingdom,2022-07-26,522,598
+United Kingdom,2022-07-27,601,573
+United Kingdom,2022-07-28,851,597
+United Kingdom,2022-07-29,276,556
+United Kingdom,2022-07-30,0,425
+United Kingdom,2022-07-31,748,483
+United Kingdom,2022-08-01,514,501
+United Kingdom,2022-08-02,960,564
+United Kingdom,2022-08-03,261,515
+United Kingdom,2022-08-04,786,506
+United Kingdom,2022-08-05,488,536
+United Kingdom,2022-08-06,809,652
+United Kingdom,2022-08-07,1100,702
+United Kingdom,2022-08-08,128,647
+United Kingdom,2022-08-09,643,602
+United Kingdom,2022-08-10,328,611
+United Kingdom,2022-08-11,856,621
+United Kingdom,2022-08-12,822,669
+United Kingdom,2022-08-13,566,634
+United Kingdom,2022-08-14,470,544
+United Kingdom,2022-08-15,814,642
+United Kingdom,2022-08-16,871,675
+United Kingdom,2022-08-17,1342,820
+United Kingdom,2022-08-18,767,807
+United Kingdom,2022-08-19,366,742
+United Kingdom,2022-08-20,65,670
+United Kingdom,2022-08-21,1026,750
+United Kingdom,2022-08-22,177,659
+United Kingdom,2022-08-23,683,632
+United Kingdom,2022-08-24,689,539
+United Kingdom,2022-08-25,237,463
+United Kingdom,2022-08-26,946,546
+United Kingdom,2022-08-27,695,636
+United Kingdom,2022-08-28,365,541
+United Kingdom,2022-08-29,98,530
+United Kingdom,2022-08-30,696,532
+United Kingdom,2022-08-31,226,466
+United Kingdom,2022-09-01,842,552
+United Kingdom,2022-09-02,514,490
+United Kingdom,2022-09-03,899,520
+United Kingdom,2022-09-04,132,486
+United Kingdom,2022-09-05,0,472
+United Kingdom,2022-09-06,0,373
+United Kingdom,2022-09-07,1022,487
+United Kingdom,2022-09-08,698,466
+United Kingdom,2022-09-09,761,501
+United Kingdom,2022-09-10,1163,539
+United Kingdom,2022-09-11,1128,681
+United Kingdom,2022-09-12,940,816
+United Kingdom,2022-09-13,768,925
+United Kingdom,2022-09-14,443,843
+United Kingdom,2022-09-15,701,843
+United Kingdom,2022-09-16,339,783
+United Kingdom,2022-09-17,89,629
+United Kingdom,2022-09-18,1017,613
+United Kingdom,2022-09-19,818,596
+United Kingdom,2022-09-20,175,511
+United Kingdom,2022-09-21,985,589
+United Kingdom,2022-09-22,312,533
+United Kingdom,2022-09-23,664,580
+United Kingdom,2022-09-24,272,606
+United Kingdom,2022-09-25,992,602
+United Kingdom,2022-09-26,955,622
+United Kingdom,2022-09-27,909,727
+United Kingdom,2022-09-28,1177,754
+United Kingdom,2022-09-29,866,833
+United Kingdom,2022-09-30,561,818
+United Kingdom,2022-10-01,838,899
+United Kingdom,2022-10-02,423,818
+United Kingdom,2022-10-03,1023,828
+United Kingdom,2022-10-04,705,799
+United Kingdom,2022-10-05,1070,783
+United Kingdom,2022-10-06,310,704
+United Kingdom,2022-10-07,59,632
+United Kingdom,2022-10-08,1090,668
+United Kingdom,2022-10-09,704,708
+United Kingdom,2022-10-10,681,659
+United Kingdom,2022-10-11,637,650
+United Kingdom,2022-10-12,205,526
+United Kingdom,2022-10-13,892,609
+United Kingdom,2022-10-14,460,667
+United Kingdom,2022-10-15,524,586
+United Kingdom,2022-10-16,491,555
+United Kingdom,2022-10-17,308,502
+United Kingdom,2022-10-18,0,411
+United Kingdom,2022-10-19,332,429
+United Kingdom,2022-10-20,267,340
+United Kingdom,2022-10-21,683,372
+United Kingdom,2022-10-22,595,382
+United Kingdom,2022-10-23,951,448
+United Kingdom,2022-10-24,977,543
+United Kingdom,2022-10-25,209,573
+United Kingdom,2022-10-26,225,558
+United Kingdom,2022-10-27,293,561
+United Kingdom,2022-10-28,1046,613
+United Kingdom,2022-10-29,0,528
+United Kingdom,2022-10-30,1134,554
+United Kingdom,2022-10-31,1243,592
+United Kingdom,2022-11-01,883,689
+United Kingdom,2022-11-02,614,744
+United Kingdom,2022-11-03,813,819
+United Kingdom,2022-11-04,420,729
+United Kingdom,2022-11-05,1070,882
+United Kingdom,2022-11-06,1007,864
+United Kingdom,2022-11-07,842,807
+United Kingdom,2022-11-08,553,759
+United Kingdom,2022-11-09,657,766
+United Kingdom,2022-11-10,315,694
+United Kingdom,2022-11-11,572,716
+United Kingdom,2022-11-12,435,625
+United Kingdom,2022-11-13,1221,656
+United Kingdom,2022-11-14,566,617
+United Kingdom,2022-11-15,146,558
+United Kingdom,2022-11-16,1519,682
+United Kingdom,2022-11-17,759,745
+United Kingdom,2022-11-18,308,707
+United Kingdom,2022-11-19,787,758
+United Kingdom,2022-11-20,193,611
+United Kingdom,2022-11-21,1148,694
+United Kingdom,2022-11-22,1113,832
+United Kingdom,2022-11-23,837,735
+United Kingdom,2022-11-24,247,661
+United Kingdom,2022-11-25,600,703
+United Kingdom,2022-11-26,0,591
+United Kingdom,2022-11-27,1025,710
+United Kingdom,2022-11-28,245,581
+United Kingdom,2022-11-29,1046,571
+United Kingdom,2022-11-30,658,545
+United Kingdom,2022-12-01,181,536
+United Kingdom,2022-12-02,262,488
+United Kingdom,2022-12-03,561,568
+United Kingdom,2022-12-04,465,488
+United Kingdom,2022-12-05,737,558
+United Kingdom,2022-12-06,797,523
+United Kingdom,2022-12-07,1119,588
+United Kingdom,2022-12-08,507,635
+United Kingdom,2022-12-09,620,686
+United Kingdom,2022-12-10,67,616
+United Kingdom,2022-12-11,910,679
+United Kingdom,2022-12-12,945,709
+United Kingdom,2022-12-13,1051,745
+United Kingdom,2022-12-14,1131,747
+United Kingdom,2022-12-15,552,753
+United Kingdom,2022-12-16,74,675
+United Kingdom,2022-12-17,1165,832
+United Kingdom,2022-12-18,480,771
+United Kingdom,2022-12-19,253,672
+United Kingdom,2022-12-20,198,550
+United Kingdom,2022-12-21,481,457
+United Kingdom,2022-12-22,907,508
+United Kingdom,2022-12-23,923,629
+United Kingdom,2022-12-24,287,504
+United Kingdom,2022-12-25,299,478
+United Kingdom,2022-12-26,905,571
+United Kingdom,2022-12-27,804,658
+United Kingdom,2022-12-28,133,608
+United Kingdom,2022-12-29,246,513
+United Kingdom,2022-12-30,650,474
+United Kingdom,2022-12-31,244,468
+United Kingdom,2023-01-01,119,443
+United Kingdom,2023-01-02,973,452
+United Kingdom,2023-01-03,0,337
+United Kingdom,2023-01-04,299,361
+United Kingdom,2023-01-05,310,370
+United Kingdom,2023-01-06,440,340
+United Kingdom,2023-01-07,165,329
+United Kingdom,2023-01-08,536,389
+United Kingdom,2023-01-09,1171,417
+United Kingdom,2023-01-10,1254,596
+United Kingdom,2023-01-11,1248,732
+United Kingdom,2023-01-12,0,687
+United Kingdom,2023-01-13,347,674
+United Kingdom,2023-01-14,829,769
+United Kingdom,2023-01-15,843,813
+United Kingdom,2023-01-16,593,730
+United Kingdom,2023-01-17,215,582
+United Kingdom,2023-01-18,580,486
+United Kingdom,2023-01-19,152,508
+United Kingdom,2023-01-20,452,523
+United Kingdom,2023-01-21,0,405
+United Kingdom,2023-01-22,346,334
+United Kingdom,2023-01-23,591,333
+United Kingdom,2023-01-24,227,335
+United Kingdom,2023-01-25,766,362
+United Kingdom,2023-01-26,571,421
+United Kingdom,2023-01-27,504,429
+United Kingdom,2023-01-28,795,542
+United Kingdom,2023-01-29,420,553
+United Kingdom,2023-01-30,274,508
+United Kingdom,2023-01-31,814,592
+United Kingdom,2023-02-01,265,520
+United Kingdom,2023-02-02,709,540
+United Kingdom,2023-02-03,234,501
+United Kingdom,2023-02-04,423,448
+United Kingdom,2023-02-05,791,501
+United Kingdom,2023-02-06,468,529
+United Kingdom,2023-02-07,666,508
+United Kingdom,2023-02-08,583,553
+United Kingdom,2023-02-09,735,557
+United Kingdom,2023-02-10,586,607
+United Kingdom,2023-02-11,124,564
+United Kingdom,2023-02-12,532,527
+United Kingdom,2023-02-13,810,576
+United Kingdom,2023-02-14,974,620
+United Kingdom,2023-02-15,822,654
+United Kingdom,2023-02-16,239,583
+United Kingdom,2023-02-17,492,570
+United Kingdom,2023-02-18,898,681
+United Kingdom,2023-02-19,601,690
+United Kingdom,2023-02-20,802,689
+United Kingdom,2023-02-21,403,608
+United Kingdom,2023-02-22,0,490
+United Kingdom,2023-02-23,230,489
+United Kingdom,2023-02-24,694,518
+United Kingdom,2023-02-25,394,446
+United Kingdom,2023-02-26,868,484
+United Kingdom,2023-02-27,1117,529
+United Kingdom,2023-02-28,152,493
+United Kingdom,2023-03-01,951,629
+Germany,2019-12-01,1361,1361
+Germany,2019-12-02,1452,1406
+Germany,2019-12-03,1578,1463
+Germany,2019-12-04,884,1318
+Germany,2019-12-05,1006,1256
+Germany,2019-12-06,1190,1245
+Germany,2019-12-07,986,1208
+Germany,2019-12-08,1403,1214
+Germany,2019-12-09,1403,1207
+Germany,2019-12-10,1344,1173
+Germany,2019-12-11,1006,1191
+Germany,2019-12-12,1765,1299
+Germany,2019-12-13,1359,1323
+Germany,2019-12-14,539,1259
+Germany,2019-12-15,1241,1236
+Germany,2019-12-16,1108,1194
+Germany,2019-12-17,1228,1178
+Germany,2019-12-18,1012,1178
+Germany,2019-12-19,954,1063
+Germany,2019-12-20,1654,1105
+Germany,2019-12-21,1046,1177
+Germany,2019-12-22,1455,1208
+Germany,2019-12-23,955,1186
+Germany,2019-12-24,1220,1185
+Germany,2019-12-25,1312,1228
+Germany,2019-12-26,1058,1242
+Germany,2019-12-27,1263,1187
+Germany,2019-12-28,971,1176
+Germany,2019-12-29,863,1091
+Germany,2019-12-30,1417,1157
+Germany,2019-12-31,1575,1208
+Germany,2020-01-01,1631,1254
+Germany,2020-01-02,1380,1300
+Germany,2020-01-03,1144,1283
+Germany,2020-01-04,694,1243
+Germany,2020-01-05,787,1232
+Germany,2020-01-06,1275,1212
+Germany,2020-01-07,1391,1186
+Germany,2020-01-08,1493,1166
+Germany,2020-01-09,1153,1133
+Germany,2020-01-10,1058,1121
+Germany,2020-01-11,1421,1225
+Germany,2020-01-12,1937,1389
+Germany,2020-01-13,1318,1395
+Germany,2020-01-14,1388,1395
+Germany,2020-01-15,961,1319
+Germany,2020-01-16,724,1258
+Germany,2020-01-17,1063,1258
+Germany,2020-01-18,1129,1217
+Germany,2020-01-19,1432,1145
+Germany,2020-01-20,754,1064
+Germany,2020-01-21,1120,1026
+Germany,2020-01-22,1041,1037
+Germany,2020-01-23,569,1015
+Germany,2020-01-24,1064,1015
+Germany,2020-01-25,765,963
+Germany,2020-01-26,786,871
+Germany,2020-01-27,1855,1028
+Germany,2020-01-28,1118,1028
+Germany,2020-01-29,657,973
+Germany,2020-01-30,901,1020
+Germany,2020-01-31,1057,1019
+Germany,2020-02-01,717,1013
+Germany,2020-02-02,719,1003
+Germany,2020-02-03,1312,925
+Germany,2020-02-04,1123,926
+Germany,2020-02-05,365,884
+Germany,2020-02-06,727,860
+Germany,2020-02-07,1037,857
+Germany,2020-02-08,855,876
+Germany,2020-02-09,634,864
+Germany,2020-02-10,1018,822
+Germany,2020-02-11,898,790
+Germany,2020-02-12,832,857
+Germany,2020-02-13,715,855
+Germany,2020-02-14,535,783
+Germany,2020-02-15,1805,919
+Germany,2020-02-16,1473,1039
+Germany,2020-02-17,1491,1107
+Germany,2020-02-18,2053,1272
+Germany,2020-02-19,1015,1298
+Germany,2020-02-20,1195,1366
+Germany,2020-02-21,572,1372
+Germany,2020-02-22,1569,1338
+Germany,2020-02-23,1069,1280
+Germany,2020-02-24,1194,1238
+Germany,2020-02-25,776,1055
+Germany,2020-02-26,1013,1055
+Germany,2020-02-27,996,1027
+Germany,2020-02-28,1134,1107
+Germany,2020-02-29,1474,1093
+Germany,2020-03-01,1106,1099
+Germany,2020-03-02,969,1066
+Germany,2020-03-03,1095,1112
+Germany,2020-03-04,1596,1195
+Germany,2020-03-05,660,1147
+Germany,2020-03-06,738,1091
+Germany,2020-03-07,1382,1078
+Germany,2020-03-08,1303,1106
+Germany,2020-03-09,952,1103
+Germany,2020-03-10,645,1039
+Germany,2020-03-11,782,923
+Germany,2020-03-12,1614,1059
+Germany,2020-03-13,1072,1107
+Germany,2020-03-14,708,1010
+Germany,2020-03-15,1127,985
+Germany,2020-03-16,1116,1009
+Germany,2020-03-17,922,1048
+Germany,2020-03-18,564,1017
+Germany,2020-03-19,622,875
+Germany,2020-03-20,956,859
+Germany,2020-03-21,1468,967
+Germany,2020-03-22,961,944
+Germany,2020-03-23,574,866
+Germany,2020-03-24,1394,934
+Germany,2020-03-25,745,960
+Germany,2020-03-26,767,980
+Germany,2020-03-27,1123,1004
+Germany,2020-03-28,1232,970
+Germany,2020-03-29,975,972
+Germany,2020-03-30,992,1032
+Germany,2020-03-31,1406,1034
+Germany,2020-04-01,1387,1126
+Germany,2020-04-02,1022,1162
+Germany,2020-04-03,1101,1159
+Germany,2020-04-04,816,1099
+Germany,2020-04-05,1317,1148
+Germany,2020-04-06,970,1145
+Germany,2020-04-07,1059,1096
+Germany,2020-04-08,1101,1055
+Germany,2020-04-09,1295,1094
+Germany,2020-04-10,1014,1081
+Germany,2020-04-11,1461,1173
+Germany,2020-04-12,481,1054
+Germany,2020-04-13,1671,1154
+Germany,2020-04-14,724,1106
+Germany,2020-04-15,1404,1150
+Germany,2020-04-16,597,1050
+Germany,2020-04-17,1650,1141
+Germany,2020-04-18,607,1019
+Germany,2020-04-19,1236,1127
+Germany,2020-04-20,1036,1036
+Germany,2020-04-21,1396,1132
+Germany,2020-04-22,1148,1095
+Germany,2020-04-23,1253,1189
+Germany,2020-04-24,922,1085
+Germany,2020-04-25,1370,1194
+Germany,2020-04-26,1388,1216
+Germany,2020-04-27,1233,1244
+Germany,2020-04-28,683,1142
+Germany,2020-04-29,863,1101
+Germany,2020-04-30,1298,1108
+Germany,2020-05-01,288,1017
+Germany,2020-05-02,822,939
+Germany,2020-05-03,1356,934
+Germany,2020-05-04,1404,959
+Germany,2020-05-05,800,975
+Germany,2020-05-06,1184,1021
+Germany,2020-05-07,841,956
+Germany,2020-05-08,1154,1080
+Germany,2020-05-09,1148,1126
+Germany,2020-05-10,688,1031
+Germany,2020-05-11,839,950
+Germany,2020-05-12,1533,1055
+Germany,2020-05-13,1659,1123
+Germany,2020-05-14,1469,1212
+Germany,2020-05-15,111,1063
+Germany,2020-05-16,742,1005
+Germany,2020-05-17,1010,1051
+Germany,2020-05-18,470,999
+Germany,2020-05-19,1142,943
+Germany,2020-05-20,1349,899
+Germany,2020-05-21,1402,889
+Germany,2020-05-22,499,944
+Germany,2020-05-23,655,932
+Germany,2020-05-24,335,836
+Germany,2020-05-25,1368,964
+Germany,2020-05-26,388,856
+Germany,2020-05-27,1224,838
+Germany,2020-05-28,474,706
+Germany,2020-05-29,1139,797
+Germany,2020-05-30,1476,914
+Germany,2020-05-31,1655,1103
+Germany,2020-06-01,1117,1067
+Germany,2020-06-02,1449,1219
+Germany,2020-06-03,795,1157
+Germany,2020-06-04,1267,1271
+Germany,2020-06-05,992,1250
+Germany,2020-06-06,815,1155
+Germany,2020-06-07,607,1006
+Germany,2020-06-08,1030,993
+Germany,2020-06-09,412,845
+Germany,2020-06-10,1213,905
+Germany,2020-06-11,593,808
+Germany,2020-06-12,1716,912
+Germany,2020-06-13,813,912
+Germany,2020-06-14,1542,1045
+Germany,2020-06-15,820,1015
+Germany,2020-06-16,1096,1113
+Germany,2020-06-17,854,1062
+Germany,2020-06-18,1767,1229
+Germany,2020-06-19,1096,1141
+Germany,2020-06-20,1125,1185
+Germany,2020-06-21,930,1098
+Germany,2020-06-22,629,1071
+Germany,2020-06-23,891,1041
+Germany,2020-06-24,618,1008
+Germany,2020-06-25,779,866
+Germany,2020-06-26,1197,881
+Germany,2020-06-27,961,857
+Germany,2020-06-28,1275,907
+Germany,2020-06-29,1025,963
+Germany,2020-06-30,1005,980
+Germany,2020-07-01,1007,1035
+Germany,2020-07-02,1309,1111
+Germany,2020-07-03,795,1053
+Germany,2020-07-04,1039,1065
+Germany,2020-07-05,969,1021
+Germany,2020-07-06,1046,1024
+Germany,2020-07-07,971,1019
+Germany,2020-07-08,1240,1052
+Germany,2020-07-09,1107,1023
+Germany,2020-07-10,1622,1142
+Germany,2020-07-11,771,1103
+Germany,2020-07-12,859,1088
+Germany,2020-07-13,1384,1136
+Germany,2020-07-14,759,1106
+Germany,2020-07-15,1563,1152
+Germany,2020-07-16,1134,1156
+Germany,2020-07-17,1155,1089
+Germany,2020-07-18,1122,1139
+Germany,2020-07-19,1594,1244
+Germany,2020-07-20,1302,1232
+Germany,2020-07-21,967,1262
+Germany,2020-07-22,933,1172
+Germany,2020-07-23,1450,1217
+Germany,2020-07-24,1285,1236
+Germany,2020-07-25,1039,1224
+Germany,2020-07-26,1187,1166
+Germany,2020-07-27,1323,1169
+Germany,2020-07-28,1000,1173
+Germany,2020-07-29,1210,1213
+Germany,2020-07-30,988,1147
+Germany,2020-07-31,1174,1131
+Germany,2020-08-01,537,1059
+Germany,2020-08-02,131,909
+Germany,2020-08-03,1594,947
+Germany,2020-08-04,793,918
+Germany,2020-08-05,752,852
+Germany,2020-08-06,739,817
+Germany,2020-08-07,720,752
+Germany,2020-08-08,1317,863
+Germany,2020-08-09,1548,1066
+Germany,2020-08-10,631,928
+Germany,2020-08-11,1066,967
+Germany,2020-08-12,1445,1066
+Germany,2020-08-13,577,1043
+Germany,2020-08-14,969,1079
+Germany,2020-08-15,1378,1087
+Germany,2020-08-16,727,970
+Germany,2020-08-17,1531,1099
+Germany,2020-08-18,1451,1154
+Germany,2020-08-19,578,1030
+Germany,2020-08-20,453,1012
+Germany,2020-08-21,1147,1037
+Germany,2020-08-22,1411,1042
+Germany,2020-08-23,781,1050
+Germany,2020-08-24,1385,1029
+Germany,2020-08-25,1185,991
+Germany,2020-08-26,1380,1106
+Germany,2020-08-27,1461,1250
+Germany,2020-08-28,903,1215
+Germany,2020-08-29,772,1123
+Germany,2020-08-30,1509,1227
+Germany,2020-08-31,652,1123
+Germany,2020-09-01,1124,1114
+Germany,2020-09-02,1191,1087
+Germany,2020-09-03,947,1014
+Germany,2020-09-04,990,1026
+Germany,2020-09-05,1279,1098
+Germany,2020-09-06,1293,1068
+Germany,2020-09-07,1380,1172
+Germany,2020-09-08,691,1110
+Germany,2020-09-09,1319,1128
+Germany,2020-09-10,1377,1189
+Germany,2020-09-11,1347,1240
+Germany,2020-09-12,732,1162
+Germany,2020-09-13,754,1085
+Germany,2020-09-14,1147,1052
+Germany,2020-09-15,1330,1143
+Germany,2020-09-16,879,1080
+Germany,2020-09-17,1134,1046
+Germany,2020-09-18,1080,1008
+Germany,2020-09-19,389,959
+Germany,2020-09-20,642,943
+Germany,2020-09-21,1220,953
+Germany,2020-09-22,763,872
+Germany,2020-09-23,497,817
+Germany,2020-09-24,1170,823
+Germany,2020-09-25,608,755
+Germany,2020-09-26,1193,870
+Germany,2020-09-27,1828,1039
+Germany,2020-09-28,1320,1054
+Germany,2020-09-29,1043,1094
+Germany,2020-09-30,580,1106
+Germany,2020-10-01,1722,1184
+Germany,2020-10-02,943,1232
+Germany,2020-10-03,1169,1229
+Germany,2020-10-04,1209,1140
+Germany,2020-10-05,1052,1102
+Germany,2020-10-06,830,1072
+Germany,2020-10-07,709,1090
+Germany,2020-10-08,1443,1050
+Germany,2020-10-09,640,1007
+Germany,2020-10-10,1799,1097
+Germany,2020-10-11,1223,1099
+Germany,2020-10-12,595,1034
+Germany,2020-10-13,1136,1077
+Germany,2020-10-14,886,1103
+Germany,2020-10-15,1199,1068
+Germany,2020-10-16,1201,1148
+Germany,2020-10-17,1038,1039
+Germany,2020-10-18,301,908
+Germany,2020-10-19,630,913
+Germany,2020-10-20,978,890
+Germany,2020-10-21,690,862
+Germany,2020-10-22,518,765
+Germany,2020-10-23,1016,738
+Germany,2020-10-24,870,714
+Germany,2020-10-25,1336,862
+Germany,2020-10-26,339,821
+Germany,2020-10-27,715,783
+Germany,2020-10-28,924,816
+Germany,2020-10-29,1079,897
+Germany,2020-10-30,1385,949
+Germany,2020-10-31,1156,990
+Germany,2020-11-01,1051,949
+Germany,2020-11-02,787,1013
+Germany,2020-11-03,1435,1116
+Germany,2020-11-04,913,1115
+Germany,2020-11-05,1819,1220
+Germany,2020-11-06,991,1164
+Germany,2020-11-07,738,1104
+Germany,2020-11-08,1143,1118
+Germany,2020-11-09,1075,1159
+Germany,2020-11-10,1066,1106
+Germany,2020-11-11,626,1065
+Germany,2020-11-12,1163,971
+Germany,2020-11-13,1429,1034
+Germany,2020-11-14,1090,1084
+Germany,2020-11-15,615,1009
+Germany,2020-11-16,890,982
+Germany,2020-11-17,1387,1028
+Germany,2020-11-18,1083,1093
+Germany,2020-11-19,930,1060
+Germany,2020-11-20,1412,1058
+Germany,2020-11-21,512,975
+Germany,2020-11-22,1116,1047
+Germany,2020-11-23,826,1038
+Germany,2020-11-24,577,922
+Germany,2020-11-25,1521,984
+Germany,2020-11-26,741,957
+Germany,2020-11-27,1159,921
+Germany,2020-11-28,1316,1036
+Germany,2020-11-29,643,969
+Germany,2020-11-30,1508,1066
+Germany,2020-12-01,1370,1179
+Germany,2020-12-02,1857,1227
+Germany,2020-12-03,699,1221
+Germany,2020-12-04,883,1182
+Germany,2020-12-05,988,1135
+Germany,2020-12-06,1299,1229
+Germany,2020-12-07,803,1128
+Germany,2020-12-08,900,1061
+Germany,2020-12-09,1086,951
+Germany,2020-12-10,286,892
+Germany,2020-12-11,1567,989
+Germany,2020-12-12,1169,1015
+Germany,2020-12-13,1734,1077
+Germany,2020-12-14,1605,1192
+Germany,2020-12-15,1016,1209
+Germany,2020-12-16,872,1178
+Germany,2020-12-17,489,1207
+Germany,2020-12-18,801,1098
+Germany,2020-12-19,799,1045
+Germany,2020-12-20,924,929
+Germany,2020-12-21,1250,878
+Germany,2020-12-22,495,804
+Germany,2020-12-23,1031,827
+Germany,2020-12-24,1412,958
+Germany,2020-12-25,716,946
+Germany,2020-12-26,795,946
+Germany,2020-12-27,1197,985
+Germany,2020-12-28,819,923
+Germany,2020-12-29,855,975
+Germany,2020-12-30,254,864
+Germany,2020-12-31,704,762
+Germany,2021-01-01,382,715
+Germany,2021-01-02,1306,788
+Germany,2021-01-03,870,741
+Germany,2021-01-04,398,681
+Germany,2021-01-05,1200,730
+Germany,2021-01-06,1286,878
+Germany,2021-01-07,734,882
+Germany,2021-01-08,967,965
+Germany,2021-01-09,824,897
+Germany,2021-01-10,1076,926
+Germany,2021-01-11,334,917
+Germany,2021-01-12,899,874
+Germany,2021-01-13,1322,879
+Germany,2021-01-14,403,832
+Germany,2021-01-15,510,766
+Germany,2021-01-16,245,684
+Germany,2021-01-17,821,647
+Germany,2021-01-18,1496,813
+Germany,2021-01-19,1263,865
+Germany,2021-01-20,829,795
+Germany,2021-01-21,557,817
+Germany,2021-01-22,697,844
+Germany,2021-01-23,1272,990
+Germany,2021-01-24,1032,1020
+Germany,2021-01-25,1082,961
+Germany,2021-01-26,923,913
+Germany,2021-01-27,230,827
+Germany,2021-01-28,942,882
+Germany,2021-01-29,853,904
+Germany,2021-01-30,499,794
+Germany,2021-01-31,535,723
+Germany,2021-02-01,914,699
+Germany,2021-02-02,1166,734
+Germany,2021-02-03,1241,878
+Germany,2021-02-04,1595,971
+Germany,2021-02-05,367,902
+Germany,2021-02-06,677,927
+Germany,2021-02-07,694,950
+Germany,2021-02-08,1643,1054
+Germany,2021-02-09,822,1005
+Germany,2021-02-10,509,901
+Germany,2021-02-11,1015,818
+Germany,2021-02-12,1401,965
+Germany,2021-02-13,1206,1041
+Germany,2021-02-14,1111,1101
+Germany,2021-02-15,1306,1052
+Germany,2021-02-16,1444,1141
+Germany,2021-02-17,868,1193
+Germany,2021-02-18,965,1185
+Germany,2021-02-19,1432,1190
+Germany,2021-02-20,277,1057
+Germany,2021-02-21,677,995
+Germany,2021-02-22,785,921
+Germany,2021-02-23,469,781
+Germany,2021-02-24,1007,801
+Germany,2021-02-25,705,764
+Germany,2021-02-26,1303,746
+Germany,2021-02-27,930,839
+Germany,2021-02-28,1093,898
+Germany,2021-03-01,1407,987
+Germany,2021-03-02,817,1037
+Germany,2021-03-03,1004,1037
+Germany,2021-03-04,963,1073
+Germany,2021-03-05,937,1021
+Germany,2021-03-06,722,991
+Germany,2021-03-07,1106,993
+Germany,2021-03-08,142,813
+Germany,2021-03-09,1214,869
+Germany,2021-03-10,456,791
+Germany,2021-03-11,1230,829
+Germany,2021-03-12,1259,875
+Germany,2021-03-13,562,852
+Germany,2021-03-14,1564,918
+Germany,2021-03-15,1095,1054
+Germany,2021-03-16,444,944
+Germany,2021-03-17,1057,1030
+Germany,2021-03-18,952,990
+Germany,2021-03-19,431,872
+Germany,2021-03-20,497,862
+Germany,2021-03-21,586,723
+Germany,2021-03-22,505,638
+Germany,2021-03-23,1117,735
+Germany,2021-03-24,473,651
+Germany,2021-03-25,817,632
+Germany,2021-03-26,342,619
+Germany,2021-03-27,617,636
+Germany,2021-03-28,578,635
+Germany,2021-03-29,696,662
+Germany,2021-03-30,1006,647
+Germany,2021-03-31,499,650
+Germany,2021-04-01,899,662
+Germany,2021-04-02,470,680
+Germany,2021-04-03,1166,759
+Germany,2021-04-04,804,791
+Germany,2021-04-05,1008,836
+Germany,2021-04-06,388,747
+Germany,2021-04-07,1455,884
+Germany,2021-04-08,287,796
+Germany,2021-04-09,1482,941
+Germany,2021-04-10,1301,960
+Germany,2021-04-11,1438,1051
+Germany,2021-04-12,985,1048
+Germany,2021-04-13,766,1102
+Germany,2021-04-14,853,1016
+Germany,2021-04-15,730,1079
+Germany,2021-04-16,1360,1061
+Germany,2021-04-17,1260,1056
+Germany,2021-04-18,689,949
+Germany,2021-04-19,1210,981
+Germany,2021-04-20,902,1000
+Germany,2021-04-21,685,976
+Germany,2021-04-22,276,911
+Germany,2021-04-23,1756,968
+Germany,2021-04-24,445,851
+Germany,2021-04-25,311,797
+Germany,2021-04-26,975,764
+Germany,2021-04-27,508,708
+Germany,2021-04-28,1093,766
+Germany,2021-04-29,668,822
+Germany,2021-04-30,1363,766
+Germany,2021-05-01,648,795
+Germany,2021-05-02,1379,947
+Germany,2021-05-03,1361,1002
+Germany,2021-05-04,969,1068
+Germany,2021-05-05,360,964
+Germany,2021-05-06,356,919
+Germany,2021-05-07,639,816
+Germany,2021-05-08,599,809
+Germany,2021-05-09,1113,771
+Germany,2021-05-10,458,642
+Germany,2021-05-11,1612,733
+Germany,2021-05-12,1124,843
+Germany,2021-05-13,1350,985
+Germany,2021-05-14,1129,1055
+Germany,2021-05-15,895,1097
+Germany,2021-05-16,446,1002
+Germany,2021-05-17,829,1055
+Germany,2021-05-18,823,942
+Germany,2021-05-19,1467,991
+Germany,2021-05-20,558,878
+Germany,2021-05-21,795,830
+Germany,2021-05-22,540,779
+Germany,2021-05-23,760,824
+Germany,2021-05-24,1083,860
+Germany,2021-05-25,96,757
+Germany,2021-05-26,1031,694
+Germany,2021-05-27,1492,828
+Germany,2021-05-28,405,772
+Germany,2021-05-29,697,794
+Germany,2021-05-30,1190,856
+Germany,2021-05-31,508,774
+Germany,2021-06-01,358,811
+Germany,2021-06-02,325,710
+Germany,2021-06-03,351,547
+Germany,2021-06-04,752,597
+Germany,2021-06-05,556,577
+Germany,2021-06-06,779,518
+Germany,2021-06-07,1517,662
+Germany,2021-06-08,757,719
+Germany,2021-06-09,272,712
+Germany,2021-06-10,822,779
+Germany,2021-06-11,435,734
+Germany,2021-06-12,1360,848
+Germany,2021-06-13,1602,966
+Germany,2021-06-14,1070,902
+Germany,2021-06-15,417,854
+Germany,2021-06-16,939,949
+Germany,2021-06-17,1545,1052
+Germany,2021-06-18,702,1090
+Germany,2021-06-19,1184,1065
+Germany,2021-06-20,869,960
+Germany,2021-06-21,1251,986
+Germany,2021-06-22,477,995
+Germany,2021-06-23,672,957
+Germany,2021-06-24,1013,881
+Germany,2021-06-25,480,849
+Germany,2021-06-26,1010,824
+Germany,2021-06-27,614,788
+Germany,2021-06-28,1246,787
+Germany,2021-06-29,465,785
+Germany,2021-06-30,319,735
+Germany,2021-07-01,954,726
+Germany,2021-07-02,1189,828
+Germany,2021-07-03,684,781
+Germany,2021-07-04,370,746
+Germany,2021-07-05,1405,769
+Germany,2021-07-06,1025,849
+Germany,2021-07-07,1109,962
+Germany,2021-07-08,625,915
+Germany,2021-07-09,889,872
+Germany,2021-07-10,930,907
+Germany,2021-07-11,977,994
+Germany,2021-07-12,1234,969
+Germany,2021-07-13,1549,1044
+Germany,2021-07-14,894,1014
+Germany,2021-07-15,873,1049
+Germany,2021-07-16,1009,1066
+Germany,2021-07-17,998,1076
+Germany,2021-07-18,1391,1135
+Germany,2021-07-19,621,1047
+Germany,2021-07-20,580,909
+Germany,2021-07-21,1181,950
+Germany,2021-07-22,1327,1015
+Germany,2021-07-23,1526,1089
+Germany,2021-07-24,202,975
+Germany,2021-07-25,945,911
+Germany,2021-07-26,555,902
+Germany,2021-07-27,431,881
+Germany,2021-07-28,0,712
+Germany,2021-07-29,244,557
+Germany,2021-07-30,1153,504
+Germany,2021-07-31,856,597
+Germany,2021-08-01,1024,609
+Germany,2021-08-02,1142,692
+Germany,2021-08-03,1223,806
+Germany,2021-08-04,649,898
+Germany,2021-08-05,1250,1042
+Germany,2021-08-06,1513,1093
+Germany,2021-08-07,796,1085
+Germany,2021-08-08,592,1023
+Germany,2021-08-09,1534,1079
+Germany,2021-08-10,1378,1101
+Germany,2021-08-11,838,1128
+Germany,2021-08-12,466,1016
+Germany,2021-08-13,1004,944
+Germany,2021-08-14,536,906
+Germany,2021-08-15,587,906
+Germany,2021-08-16,960,824
+Germany,2021-08-17,637,718
+Germany,2021-08-18,595,683
+Germany,2021-08-19,1023,763
+Germany,2021-08-20,866,743
+Germany,2021-08-21,1238,843
+Germany,2021-08-22,1197,930
+Germany,2021-08-23,1125,954
+Germany,2021-08-24,1041,1012
+Germany,2021-08-25,1008,1071
+Germany,2021-08-26,654,1018
+Germany,2021-08-27,1104,1052
+Germany,2021-08-28,439,938
+Germany,2021-08-29,1091,923
+Germany,2021-08-30,897,890
+Germany,2021-08-31,806,857
+Germany,2021-09-01,1268,894
+Germany,2021-09-02,1040,949
+Germany,2021-09-03,934,925
+Germany,2021-09-04,880,988
+Germany,2021-09-05,1481,1043
+Germany,2021-09-06,209,945
+Germany,2021-09-07,908,960
+Germany,2021-09-08,813,895
+Germany,2021-09-09,319,792
+Germany,2021-09-10,387,713
+Germany,2021-09-11,973,727
+Germany,2021-09-12,1075,669
+Germany,2021-09-13,1004,782
+Germany,2021-09-14,666,748
+Germany,2021-09-15,845,752
+Germany,2021-09-16,950,842
+Germany,2021-09-17,522,862
+Germany,2021-09-18,738,828
+Germany,2021-09-19,396,731
+Germany,2021-09-20,459,653
+Germany,2021-09-21,451,623
+Germany,2021-09-22,1085,657
+Germany,2021-09-23,988,662
+Germany,2021-09-24,461,654
+Germany,2021-09-25,685,646
+Germany,2021-09-26,869,714
+Germany,2021-09-27,1474,859
+Germany,2021-09-28,0,794
+Germany,2021-09-29,363,691
+Germany,2021-09-30,546,628
+Germany,2021-10-01,1021,708
+Germany,2021-10-02,324,656
+Germany,2021-10-03,540,609
+Germany,2021-10-04,922,530
+Germany,2021-10-05,1401,731
+Germany,2021-10-06,301,722
+Germany,2021-10-07,340,692
+Germany,2021-10-08,456,612
+Germany,2021-10-09,537,642
+Germany,2021-10-10,251,601
+Germany,2021-10-11,373,522
+Germany,2021-10-12,1015,467
+Germany,2021-10-13,1049,574
+Germany,2021-10-14,921,657
+Germany,2021-10-15,774,702
+Germany,2021-10-16,1637,860
+Germany,2021-10-17,274,863
+Germany,2021-10-18,223,841
+Germany,2021-10-19,1259,876
+Germany,2021-10-20,648,819
+Germany,2021-10-21,815,804
+Germany,2021-10-22,541,771
+Germany,2021-10-23,548,615
+Germany,2021-10-24,882,702
+Germany,2021-10-25,190,697
+Germany,2021-10-26,1117,677
+Germany,2021-10-27,973,723
+Germany,2021-10-28,544,685
+Germany,2021-10-29,1262,788
+Germany,2021-10-30,302,752
+Germany,2021-10-31,1305,813
+Germany,2021-11-01,859,908
+Germany,2021-11-02,377,803
+Germany,2021-11-03,1324,853
+Germany,2021-11-04,536,852
+Germany,2021-11-05,595,756
+Germany,2021-11-06,811,829
+Germany,2021-11-07,981,783
+Germany,2021-11-08,549,739
+Germany,2021-11-09,1334,875
+Germany,2021-11-10,971,825
+Germany,2021-11-11,1237,925
+Germany,2021-11-12,1140,1003
+Germany,2021-11-13,425,948
+Germany,2021-11-14,918,939
+Germany,2021-11-15,1098,1017
+Germany,2021-11-16,137,846
+Germany,2021-11-17,1117,867
+Germany,2021-11-18,518,764
+Germany,2021-11-19,449,666
+Germany,2021-11-20,607,692
+Germany,2021-11-21,1254,740
+Germany,2021-11-22,832,702
+Germany,2021-11-23,553,761
+Germany,2021-11-24,1062,753
+Germany,2021-11-25,1028,826
+Germany,2021-11-26,1174,930
+Germany,2021-11-27,635,934
+Germany,2021-11-28,580,837
+Germany,2021-11-29,717,821
+Germany,2021-11-30,683,839
+Germany,2021-12-01,512,761
+Germany,2021-12-02,696,713
+Germany,2021-12-03,1109,704
+Germany,2021-12-04,860,736
+Germany,2021-12-05,1303,840
+Germany,2021-12-06,268,775
+Germany,2021-12-07,1293,863
+Germany,2021-12-08,1087,945
+Germany,2021-12-09,707,946
+Germany,2021-12-10,1263,968
+Germany,2021-12-11,396,902
+Germany,2021-12-12,287,757
+Germany,2021-12-13,1001,862
+Germany,2021-12-14,1041,826
+Germany,2021-12-15,1461,879
+Germany,2021-12-16,435,840
+Germany,2021-12-17,321,706
+Germany,2021-12-18,1458,857
+Germany,2021-12-19,1212,989
+Germany,2021-12-20,787,959
+Germany,2021-12-21,268,848
+Germany,2021-12-22,1348,832
+Germany,2021-12-23,685,868
+Germany,2021-12-24,699,922
+Germany,2021-12-25,391,770
+Germany,2021-12-26,1244,774
+Germany,2021-12-27,1351,855
+Germany,2021-12-28,1055,967
+Germany,2021-12-29,559,854
+Germany,2021-12-30,1109,915
+Germany,2021-12-31,733,920
+Germany,2022-01-01,1023,1010
+Germany,2022-01-02,1453,1040
+Germany,2022-01-03,715,949
+Germany,2022-01-04,1283,982
+Germany,2022-01-05,301,945
+Germany,2022-01-06,1115,946
+Germany,2022-01-07,1507,1056
+Germany,2022-01-08,1096,1067
+Germany,2022-01-09,812,975
+Germany,2022-01-10,0,873
+Germany,2022-01-11,830,808
+Germany,2022-01-12,1282,948
+Germany,2022-01-13,360,841
+Germany,2022-01-14,368,678
+Germany,2022-01-15,711,623
+Germany,2022-01-16,783,619
+Germany,2022-01-17,997,761
+Germany,2022-01-18,575,725
+Germany,2022-01-19,784,654
+Germany,2022-01-20,642,694
+Germany,2022-01-21,494,712
+Germany,2022-01-22,405,668
+Germany,2022-01-23,762,665
+Germany,2022-01-24,689,621
+Germany,2022-01-25,1419,742
+Germany,2022-01-26,1348,822
+Germany,2022-01-27,1463,940
+Germany,2022-01-28,960,1006
+Germany,2022-01-29,1019,1094
+Germany,2022-01-30,841,1105
+Germany,2022-01-31,814,1123
+Germany,2022-02-01,249,956
+Germany,2022-02-02,1071,916
+Germany,2022-02-03,684,805
+Germany,2022-02-04,309,712
+Germany,2022-02-05,1012,711
+Germany,2022-02-06,480,659
+Germany,2022-02-07,634,634
+Germany,2022-02-08,548,676
+Germany,2022-02-09,678,620
+Germany,2022-02-10,929,655
+Germany,2022-02-11,900,740
+Germany,2022-02-12,638,686
+Germany,2022-02-13,1233,794
+Germany,2022-02-14,815,820
+Germany,2022-02-15,748,848
+Germany,2022-02-16,813,868
+Germany,2022-02-17,1071,888
+Germany,2022-02-18,765,869
+Germany,2022-02-19,608,864
+Germany,2022-02-20,1263,869
+Germany,2022-02-21,1242,930
+Germany,2022-02-22,1151,987
+Germany,2022-02-23,833,990
+Germany,2022-02-24,1097,994
+Germany,2022-02-25,838,1004
+Germany,2022-02-26,611,1005
+Germany,2022-02-27,178,850
+Germany,2022-02-28,59,681
+Germany,2022-03-01,601,602
+Germany,2022-03-02,1064,635
+Germany,2022-03-03,1260,658
+Germany,2022-03-04,982,679
+Germany,2022-03-05,589,676
+Germany,2022-03-06,484,719
+Germany,2022-03-07,550,790
+Germany,2022-03-08,630,794
+Germany,2022-03-09,653,735
+Germany,2022-03-10,1079,709
+Germany,2022-03-11,813,685
+Germany,2022-03-12,479,669
+Germany,2022-03-13,1014,745
+Germany,2022-03-14,246,702
+Germany,2022-03-15,679,709
+Germany,2022-03-16,476,683
+Germany,2022-03-17,1235,706
+Germany,2022-03-18,330,637
+Germany,2022-03-19,454,633
+Germany,2022-03-20,388,544
+Germany,2022-03-21,1008,652
+Germany,2022-03-22,905,685
+Germany,2022-03-23,1156,782
+Germany,2022-03-24,1214,779
+Germany,2022-03-25,290,773
+Germany,2022-03-26,1073,862
+Germany,2022-03-27,1618,1037
+Germany,2022-03-28,767,1003
+Germany,2022-03-29,557,953
+Germany,2022-03-30,843,908
+Germany,2022-03-31,981,875
+Germany,2022-04-01,992,975
+Germany,2022-04-02,344,871
+Germany,2022-04-03,638,731
+Germany,2022-04-04,1075,775
+Germany,2022-04-05,724,799
+Germany,2022-04-06,219,710
+Germany,2022-04-07,815,686
+Germany,2022-04-08,227,577
+Germany,2022-04-09,1319,716
+Germany,2022-04-10,1064,777
+Germany,2022-04-11,693,723
+Germany,2022-04-12,721,722
+Germany,2022-04-13,662,785
+Germany,2022-04-14,860,792
+Germany,2022-04-15,558,839
+Germany,2022-04-16,422,711
+Germany,2022-04-17,822,676
+Germany,2022-04-18,473,645
+Germany,2022-04-19,620,631
+Germany,2022-04-20,839,656
+Germany,2022-04-21,1055,684
+Germany,2022-04-22,387,659
+Germany,2022-04-23,1341,791
+Germany,2022-04-24,114,689
+Germany,2022-04-25,275,661
+Germany,2022-04-26,767,682
+Germany,2022-04-27,829,681
+Germany,2022-04-28,782,642
+Germany,2022-04-29,823,704
+Germany,2022-04-30,787,625
+Germany,2022-05-01,138,628
+Germany,2022-05-02,986,730
+Germany,2022-05-03,343,669
+Germany,2022-05-04,306,595
+Germany,2022-05-05,1364,678
+Germany,2022-05-06,1211,733
+Germany,2022-05-07,342,670
+Germany,2022-05-08,1090,806
+Germany,2022-05-09,379,719
+Germany,2022-05-10,950,806
+Germany,2022-05-11,458,827
+Germany,2022-05-12,168,656
+Germany,2022-05-13,182,509
+Germany,2022-05-14,1247,639
+Germany,2022-05-15,1126,644
+Germany,2022-05-16,950,725
+Germany,2022-05-17,1114,749
+Germany,2022-05-18,667,779
+Germany,2022-05-19,806,870
+Germany,2022-05-20,1049,994
+Germany,2022-05-21,252,852
+Germany,2022-05-22,963,828
+Germany,2022-05-23,839,812
+Germany,2022-05-24,488,723
+Germany,2022-05-25,853,750
+Germany,2022-05-26,567,715
+Germany,2022-05-27,913,696
+Germany,2022-05-28,237,694
+Germany,2022-05-29,662,651
+Germany,2022-05-30,372,584
+Germany,2022-05-31,885,641
+Germany,2022-06-01,609,606
+Germany,2022-06-02,382,580
+Germany,2022-06-03,808,565
+Germany,2022-06-04,779,642
+Germany,2022-06-05,907,677
+Germany,2022-06-06,631,714
+Germany,2022-06-07,657,681
+Germany,2022-06-08,782,706
+Germany,2022-06-09,41,657
+Germany,2022-06-10,399,599
+Germany,2022-06-11,1381,685
+Germany,2022-06-12,762,664
+Germany,2022-06-13,909,704
+Germany,2022-06-14,842,730
+Germany,2022-06-15,774,729
+Germany,2022-06-16,1100,881
+Germany,2022-06-17,20,826
+Germany,2022-06-18,0,629
+Germany,2022-06-19,424,581
+Germany,2022-06-20,863,574
+Germany,2022-06-21,1220,628
+Germany,2022-06-22,511,591
+Germany,2022-06-23,323,480
+Germany,2022-06-24,1448,684
+Germany,2022-06-25,564,764
+Germany,2022-06-26,783,816
+Germany,2022-06-27,1107,850
+Germany,2022-06-28,580,759
+Germany,2022-06-29,739,792
+Germany,2022-06-30,902,874
+Germany,2022-07-01,1206,840
+Germany,2022-07-02,497,830
+Germany,2022-07-03,762,827
+Germany,2022-07-04,308,713
+Germany,2022-07-05,186,657
+Germany,2022-07-06,350,601
+Germany,2022-07-07,827,590
+Germany,2022-07-08,470,485
+Germany,2022-07-09,37,420
+Germany,2022-07-10,42,317
+Germany,2022-07-11,1143,436
+Germany,2022-07-12,567,490
+Germany,2022-07-13,804,555
+Germany,2022-07-14,560,517
+Germany,2022-07-15,1114,609
+Germany,2022-07-16,635,695
+Germany,2022-07-17,1002,832
+Germany,2022-07-18,65,678
+Germany,2022-07-19,0,597
+Germany,2022-07-20,107,497
+Germany,2022-07-21,58,425
+Germany,2022-07-22,345,316
+Germany,2022-07-23,920,356
+Germany,2022-07-24,212,243
+Germany,2022-07-25,806,349
+Germany,2022-07-26,509,422
+Germany,2022-07-27,501,478
+Germany,2022-07-28,724,573
+Germany,2022-07-29,308,568
+Germany,2022-07-30,1082,591
+Germany,2022-07-31,372,614
+Germany,2022-08-01,448,563
+Germany,2022-08-02,0,490
+Germany,2022-08-03,994,561
+Germany,2022-08-04,182,483
+Germany,2022-08-05,656,533
+Germany,2022-08-06,715,481
+Germany,2022-08-07,981,568
+Germany,2022-08-08,509,576
+Germany,2022-08-09,334,624
+Germany,2022-08-10,761,591
+Germany,2022-08-11,939,699
+Germany,2022-08-12,1119,765
+Germany,2022-08-13,897,791
+Germany,2022-08-14,376,705
+Germany,2022-08-15,763,741
+Germany,2022-08-16,874,818
+Germany,2022-08-17,334,757
+Germany,2022-08-18,441,686
+Germany,2022-08-19,869,650
+Germany,2022-08-20,758,630
+Germany,2022-08-21,754,684
+Germany,2022-08-22,100,590
+Germany,2022-08-23,199,493
+Germany,2022-08-24,634,536
+Germany,2022-08-25,855,595
+Germany,2022-08-26,559,551
+Germany,2022-08-27,224,475
+Germany,2022-08-28,1184,536
+Germany,2022-08-29,356,573
+Germany,2022-08-30,891,671
+Germany,2022-08-31,1349,774
+Germany,2022-09-01,757,760
+Germany,2022-09-02,419,740
+Germany,2022-09-03,1226,883
+Germany,2022-09-04,1094,870
+Germany,2022-09-05,346,868
+Germany,2022-09-06,762,850
+Germany,2022-09-07,429,719
+Germany,2022-09-08,133,629
+Germany,2022-09-09,491,640
+Germany,2022-09-10,690,563
+Germany,2022-09-11,340,455
+Germany,2022-09-12,235,440
+Germany,2022-09-13,597,416
+Germany,2022-09-14,1028,502
+Germany,2022-09-15,812,599
+Germany,2022-09-16,1060,680
+Germany,2022-09-17,705,682
+Germany,2022-09-18,1424,837
+Germany,2022-09-19,850,925
+Germany,2022-09-20,724,943
+Germany,2022-09-21,1122,956
+Germany,2022-09-22,524,915
+Germany,2022-09-23,1010,908
+Germany,2022-09-24,630,897
+Germany,2022-09-25,793,807
+Germany,2022-09-26,1060,837
+Germany,2022-09-27,299,776
+Germany,2022-09-28,862,739
+Germany,2022-09-29,467,731
+Germany,2022-09-30,1187,756
+Germany,2022-10-01,484,736
+Germany,2022-10-02,255,659
+Germany,2022-10-03,436,570
+Germany,2022-10-04,769,637
+Germany,2022-10-05,691,612
+Germany,2022-10-06,237,579
+Germany,2022-10-07,446,474
+Germany,2022-10-08,408,463
+Germany,2022-10-09,845,547
+Germany,2022-10-10,122,502
+Germany,2022-10-11,948,528
+Germany,2022-10-12,353,479
+Germany,2022-10-13,774,556
+Germany,2022-10-14,1166,659
+Germany,2022-10-15,784,713
+Germany,2022-10-16,97,606
+Germany,2022-10-17,1009,733
+Germany,2022-10-18,901,726
+Germany,2022-10-19,539,752
+Germany,2022-10-20,815,758
+Germany,2022-10-21,908,721
+Germany,2022-10-22,878,735
+Germany,2022-10-23,330,768
+Germany,2022-10-24,548,702
+Germany,2022-10-25,653,667
+Germany,2022-10-26,328,637
+Germany,2022-10-27,1242,698
+Germany,2022-10-28,1058,719
+Germany,2022-10-29,353,644
+Germany,2022-10-30,651,690
+Germany,2022-10-31,832,731
+Germany,2022-11-01,709,739
+Germany,2022-11-02,972,831
+Germany,2022-11-03,688,751
+Germany,2022-11-04,0,600
+Germany,2022-11-05,447,614
+Germany,2022-11-06,240,555
+Germany,2022-11-07,561,516
+Germany,2022-11-08,803,530
+Germany,2022-11-09,484,460
+Germany,2022-11-10,721,465
+Germany,2022-11-11,1415,667
+Germany,2022-11-12,814,719
+Germany,2022-11-13,622,774
+Germany,2022-11-14,229,726
+Germany,2022-11-15,592,696
+Germany,2022-11-16,1279,810
+Germany,2022-11-17,731,811
+Germany,2022-11-18,472,677
+Germany,2022-11-19,1034,708
+Germany,2022-11-20,0,619
+Germany,2022-11-21,902,715
+Germany,2022-11-22,813,747
+Germany,2022-11-23,466,631
+Germany,2022-11-24,1329,716
+Germany,2022-11-25,1073,802
+Germany,2022-11-26,1048,804
+Germany,2022-11-27,1141,967
+Germany,2022-11-28,500,910
+Germany,2022-11-29,642,885
+Germany,2022-11-30,935,952
+Germany,2022-12-01,1050,912
+Germany,2022-12-02,519,833
+Germany,2022-12-03,329,730
+Germany,2022-12-04,299,610
+Germany,2022-12-05,1088,694
+Germany,2022-12-06,1315,790
+Germany,2022-12-07,863,780
+Germany,2022-12-08,103,645
+Germany,2022-12-09,172,595
+Germany,2022-12-10,1210,721
+Germany,2022-12-11,668,774
+Germany,2022-12-12,620,707
+Germany,2022-12-13,0,519
+Germany,2022-12-14,764,505
+Germany,2022-12-15,480,559
+Germany,2022-12-16,1145,698
+Germany,2022-12-17,808,640
+Germany,2022-12-18,517,619
+Germany,2022-12-19,682,628
+Germany,2022-12-20,1373,824
+Germany,2022-12-21,316,760
+Germany,2022-12-22,662,786
+Germany,2022-12-23,737,727
+Germany,2022-12-24,730,716
+Germany,2022-12-25,690,741
+Germany,2022-12-26,681,741
+Germany,2022-12-27,452,609
+Germany,2022-12-28,792,677
+Germany,2022-12-29,953,719
+Germany,2022-12-30,178,639
+Germany,2022-12-31,852,656
+Germany,2023-01-01,0,558
+Germany,2023-01-02,725,564
+Germany,2023-01-03,476,568
+Germany,2023-01-04,1267,635
+Germany,2023-01-05,1033,647
+Germany,2023-01-06,1091,777
+Germany,2023-01-07,728,760
+Germany,2023-01-08,1158,925
+Germany,2023-01-09,730,926
+Germany,2023-01-10,874,983
+Germany,2023-01-11,671,897
+Germany,2023-01-12,582,833
+Germany,2023-01-13,1405,878
+Germany,2023-01-14,166,798
+Germany,2023-01-15,0,632
+Germany,2023-01-16,486,597
+Germany,2023-01-17,134,492
+Germany,2023-01-18,345,445
+Germany,2023-01-19,165,385
+Germany,2023-01-20,724,288
+Germany,2023-01-21,332,312
+Germany,2023-01-22,552,391
+Germany,2023-01-23,81,333
+Germany,2023-01-24,363,366
+Germany,2023-01-25,725,420
+Germany,2023-01-26,1229,572
+Germany,2023-01-27,629,558
+Germany,2023-01-28,650,604
+Germany,2023-01-29,80,536
+Germany,2023-01-30,868,649
+Germany,2023-01-31,655,690
+Germany,2023-02-01,417,646
+Germany,2023-02-02,144,491
+Germany,2023-02-03,666,497
+Germany,2023-02-04,409,462
+Germany,2023-02-05,999,594
+Germany,2023-02-06,697,569
+Germany,2023-02-07,689,574
+Germany,2023-02-08,696,614
+Germany,2023-02-09,796,707
+Germany,2023-02-10,632,702
+Germany,2023-02-11,743,750
+Germany,2023-02-12,290,649
+Germany,2023-02-13,55,557
+Germany,2023-02-14,987,599
+Germany,2023-02-15,23,503
+Germany,2023-02-16,721,493
+Germany,2023-02-17,211,432
+Germany,2023-02-18,829,445
+Germany,2023-02-19,222,435
+Germany,2023-02-20,1024,573
+Germany,2023-02-21,646,525
+Germany,2023-02-22,0,521
+Germany,2023-02-23,301,461
+Germany,2023-02-24,850,553
+Germany,2023-02-25,216,465
+Germany,2023-02-26,803,548
+Germany,2023-02-27,703,502
+Germany,2023-02-28,349,460
+Germany,2023-03-01,86,472
